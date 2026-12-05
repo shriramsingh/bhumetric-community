@@ -1,0 +1,62 @@
+name: "🐛 Bug Report"
+description: "Report an issue, crash, PDF rendering bug, or calculation discrepancy in BhuMetric"
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve **BhuMetric**! Please do **not** attach private client revenue documents containing sensitive personal information.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "What happened?"
+      description: "Describe the bug clearly and concisely."
+      placeholder: "e.g., When tapping Edit on a secondary plot while in View mode, the canvas stayed locked."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: feature_area
+    attributes:
+      label: "Feature Area"
+      options:
+        - "PDF Map Viewer & Zoom"
+        - "Scale Calibration"
+        - "Plot Drawing & Precision Loupe"
+        - "Batwara (Plot Split / Partition)"
+        - "Units & Regional Lagga Conversion"
+        - "Amin Calculators / Unit Converter"
+        - "PDF Report / .landproj Export & Backup"
+        - "Hindi / English Localization"
+        - "Other"
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: "App Version"
+      placeholder: "e.g., v1.0.0 (from Settings Drawer footer)"
+    validations:
+      required: true
+
+  - type: input
+    id: device_os
+    attributes:
+      label: "Phone Model & Android Version"
+      placeholder: "e.g., Redmi Note 11 · Android 13"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to Reproduce"
+      placeholder: |
+        1. Open Project / Sample Naksha
+        2. Tap ...
+        3. See unexpected behavior
+    validations:
+      required: true

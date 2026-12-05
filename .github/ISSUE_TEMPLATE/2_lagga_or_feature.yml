@@ -1,0 +1,32 @@
+name: "💡 Regional Lagga / Feature Request"
+description: "Request a district Lagga standard, regional unit, or new BhuMetric capability"
+title: "[Request]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: "Request Type"
+      options:
+        - "Regional Lagga / District Standard"
+        - "Measurement / CAD Canvas Tool"
+        - "Batwara Partition Enhancement"
+        - "Report / Export Improvement"
+        - "Other Enhancement"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: "Describe Your Request"
+      description: "For regional units, please include District, State, Haath per Lagga, and official local Dhur/Katha/Bigha conversion formula."
+      placeholder: "e.g., District: Madhubani (Bihar) — 6.5 Haath Lagga, or support for UP Biswa/Bigha conversion..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: "Why is this helpful in the field?"
+      placeholder: "Explain how this saves time during field surveys or calculations."

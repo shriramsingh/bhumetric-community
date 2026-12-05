@@ -1,0 +1,12 @@
+name: "💬 Field Feedback"
+description: "Share workflow feedback or usability suggestions from field surveying"
+title: "[Feedback]: "
+labels: ["feedback"]
+body:
+  - type: textarea
+    id: feedback
+    attributes:
+      label: "Your Feedback"
+      placeholder: "What works great, and what feels slow or confusing during field use?"
+    validations:
+      required: true

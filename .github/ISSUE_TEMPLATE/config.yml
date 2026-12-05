@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "💬 Community Discussions & Q&A"
+    url: "https://github.com/shriramsingh/bhumetric-community/discussions"
+    about: "Ask field surveying questions, share Lagga tips, or discuss BhuMetric workflows."
+  - name: "📄 Privacy Policy"
+    url: "https://shriramsingh.github.io/bhumetric-community/privacy.html"
+    about: "Read BhuMetric's offline-first privacy commitments and permissions disclosure."
+  - name: "🛡️ Report a Security or Privacy Concern"
+    url: "mailto:dev.shriramsingh@gmail.com"
+    about: "Privately email the developer regarding security, privacy, or licensing."
