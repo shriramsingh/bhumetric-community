@@ -10,7 +10,7 @@
 - **Terms & Disclaimer:** [https://shriramsingh.github.io/bhumetric-community/terms.html](https://shriramsingh.github.io/bhumetric-community/terms.html)
 - **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/shriramsingh/bhumetric-community/issues)
 - **Q&A & Field Tips:** [GitHub Discussions](https://github.com/shriramsingh/bhumetric-community/discussions)
-- **Latest Signed APK (GitHub Releases):** `v1.0.1` (`VersionCode: 2`, same signing key as Indus Appstore; `v1.0.2` staged)
+- **Latest Signed APK (GitHub Releases):** `v1.0.2` (`VersionCode: 3`, same signing key as Indus Appstore)
 - **Supported App Languages:** English, हिन्दी (Hindi)
 
 ---
