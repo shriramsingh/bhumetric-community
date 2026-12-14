@@ -4,17 +4,17 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FAQ — BhuMetric: Naksha &amp; Plot Area</title>
-  <meta name="description" content="Frequently asked questions about BhuMetric offline privacy, 16 inch = 1 mile &amp; paper-ruler calibration, Hindi language, regional Bihar Lagga units, .bhumetric WhatsApp sharing, and .bhumetricbackup vaults." />
-  <meta name="keywords" content="BhuMetric FAQ, offline Naksha app, BhuMetric privacy, .bhumetric file, .bhumetricbackup restore, Bihar Lagga calculator FAQ" />
+  <meta name="description" content="Frequently asked questions about BhuMetric offline privacy, signed GitHub APKs, 16 inch = 1 mile &amp; paper-ruler calibration, Hindi language, regional Bihar Lagga units, and .bhumetricbackup vaults." />
+  <meta name="keywords" content="BhuMetric FAQ, offline Naksha app, BhuMetric privacy, .bhumetric file, .bhumetricbackup restore, Bihar Lagga calculator FAQ, signed APK" />
   <meta name="author" content="Shriram Singh" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
-  <meta name="theme-color" content="#312e81" />
+  <meta name="theme-color" content="#022c22" />
   <link rel="manifest" href="manifest.webmanifest" />
   <link rel="canonical" href="https://shriramsingh.github.io/bhumetric-community/faq.html" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="BhuMetric" />
   <meta property="og:title" content="Frequently Asked Questions — BhuMetric" />
-  <meta property="og:description" content="Answers on offline land surveying, scale calibration, Hindi UI, regional Lagga units, and .bhumetric / .bhumetricbackup files." />
+  <meta property="og:description" content="Answers on offline land surveying, signed APK verification, scale calibration, Hindi UI, regional Lagga units, and .bhumetric / .bhumetricbackup files." />
   <meta property="og:url" content="https://shriramsingh.github.io/bhumetric-community/faq.html" />
   <meta property="og:image" content="https://shriramsingh.github.io/bhumetric-community/assets/feature_graphic.png" />
   <meta property="og:image:width" content="1024" />
@@ -22,11 +22,14 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://shriramsingh.github.io/bhumetric-community/faq.html" />
   <meta name="twitter:title" content="Frequently Asked Questions — BhuMetric" />
-  <meta name="twitter:description" content="Answers on offline land surveying, scale calibration, Hindi UI, regional Lagga units, and .bhumetric / .bhumetricbackup files." />
+  <meta name="twitter:description" content="Answers on offline land surveying, signed APK verification, scale calibration, Hindi UI, regional Lagga units, and .bhumetric / .bhumetricbackup files." />
   <meta name="twitter:image" content="https://shriramsingh.github.io/bhumetric-community/assets/feature_graphic.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/favicon.png" />
-  <link rel="stylesheet" href="styles/styles.css?v=1.3" />
+  <link rel="stylesheet" href="styles/styles.css?v=2.0" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -42,6 +45,14 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Are the GitHub Release APKs signed with the exact same key as PhonePe Indus Appstore?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Official GitHub Release APKs and PhonePe Indus Appstore builds are signed with the same V2/V3 release certificate (SHA-256: b417f28df2d960942a2f5bc35f5081a09d094a28c7d10be6554a1e82cbc4538f)."
+        }
+      },
       {
         "@type": "Question",
         "name": "Does BhuMetric require an internet connection?",
@@ -106,20 +117,19 @@
   <header class="site-header">
     <div class="shell nav-bar">
       <a class="brand" href="index.html">
-        <img src="assets/favicon.png" alt="BhuMetric App Icon" width="34" height="34" />
+        <img src="assets/favicon.png" alt="BhuMetric App Icon" width="36" height="36" />
         <span>BhuMetric<span class="brand-sub">Naksha &amp; Plot Area</span></span>
       </a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="index.html">Home</a>
-        <a href="guide.html">Field Guides</a>
-        <a href="faq.html" class="active">FAQ</a>
+        <a href="index.html#calculator">Lagga Calculator</a>
+        <a href="guide.html">Guides</a>
+        <a href="releases.html">Releases</a>
         <a href="changelog.html">Changelog</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="contact.html">Support</a>
+        <a href="faq.html" class="active">FAQ</a>
       </nav>
       <div class="nav-cta">
-        <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Get App</a>
+        <a class="btn btn-indus btn-sm" href="releases.html">Get App</a>
         <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
       </div>
     </div>
@@ -133,33 +143,101 @@
       <div class="doc-top">
         <div>
           <h1>Frequently Asked Questions</h1>
-          <span class="meta-chip">Offline Surveying, Accuracy &amp; Data Safety</span>
+          <span class="meta-chip">Offline Surveying, Signed APKs, Accuracy &amp; Data Safety</span>
         </div>
       </div>
 
-      <h2>Does BhuMetric require an internet connection?</h2>
-      <p>No. Rendering Naksha PDFs, cropping or straightening photos, calibrating scales, measuring plots, running Amin calculators, generating PDF reports, and backing up <code>.bhumetric</code> or <code>.bhumetricbackup</code> files all work <strong>100% offline</strong>.</p>
+      <div class="faq-list" style="max-width: 100%;">
+        <div class="faq-item active">
+          <button type="button" class="faq-question">
+            <span>Are the GitHub Release APKs signed with the exact same key as PhonePe Indus Appstore?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. Official GitHub Release APKs and PhonePe Indus Appstore builds are signed with the same V2/V3 release certificate (SHA-256: <code>b417f28df2d960942a2f5bc35f5081a09d094a28c7d10be6554a1e82cbc4538f</code>). You can compare per-APK SHA-256 hashes on the <a href="releases.html">Release Hub</a>.</p>
+          </div>
+        </div>
 
-      <h2>Can I measure a tilted camera photo or screenshot of a Naksha map?</h2>
-      <p>Yes. When you import an image, BhuMetric offers <strong>Rect Crop</strong> (to remove status bars or margins) and <strong>4-Corner Perspective Fix</strong> (to flatten skewed paper map photos). Afterwards, calibrate with <strong>2-Point Ruler Calibration</strong> or <strong>Paper Ruler + Scale</strong> (<a href="naksha-scale-16-inch-to-1-mile-guide.html">read calibration guide</a>).</p>
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>Does BhuMetric require an internet connection?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>No. Rendering Naksha PDFs, cropping or straightening photos, calibrating scales, measuring plots, running Amin calculators, generating PDF reports, and backing up <code>.bhumetric</code> or <code>.bhumetricbackup</code> files all work <strong>100% offline</strong>.</p>
+          </div>
+        </div>
 
-      <h2>Will future automation or cloud backup lock out offline field use?</h2>
-      <p>Never. BhuMetric follows an <strong>Offline-First Hybrid architecture</strong>: core manual surveying, scale calibration, Batwara, and local project storage always work without internet or login. Any future automated features remain strictly optional.</p>
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>Can I measure a tilted camera photo or screenshot of a Naksha map?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. When you import an image, BhuMetric offers <strong>Rect Crop</strong> (to remove status bars or margins) and <strong>4-Corner Perspective Fix</strong> (to flatten skewed paper map photos). Afterwards, calibrate with <strong>2-Point Ruler Calibration</strong> or <strong>Paper Ruler + Scale</strong> (<a href="naksha-scale-16-inch-to-1-mile-guide.html">read calibration guide</a>).</p>
+          </div>
+        </div>
 
-      <h2>Can I change the unit shown on plot sides (Feet, Meters, Kadi, Haath)?</h2>
-      <p>Yes. Tap the green <strong>Linear Unit pill</strong> directly in the map bottom toolbar (or change <em>Linear Edge Unit</em> in the Settings Drawer) to switch between Feet, Meters, Kadi, Chains (Jarib), and Haath without changing your app language.</p>
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>Will future automation or cloud backup lock out offline field use?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Never. BhuMetric follows an <strong>Offline-First Hybrid architecture</strong>: core manual surveying, scale calibration, Batwara, and local project storage always work without internet or login. Any future automated features remain strictly optional.</p>
+          </div>
+        </div>
 
-      <h2>What happens if I share a .bhumetric file to someone with a different Lagga?</h2>
-      <p>Each <code>.bhumetric</code> project embeds the survey Lagga used during measurement. When another user opens the file from WhatsApp or Files, BhuMetric displays a safety prompt to either <strong>Keep Project Lagga</strong> or <strong>Switch to Their Local Lagga</strong> (<a href="bhumetric-file-whatsapp-backup-guide.html">learn more</a>).</p>
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>Can I change the unit shown on plot sides (Feet, Meters, Kadi, Haath)?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. Tap the green <strong>Linear Unit pill</strong> directly in the map bottom toolbar (or change <em>Linear Edge Unit</em> in the Settings Drawer) to switch between Feet, Meters, Kadi, Chains (Jarib), and Haath without changing your app language.</p>
+          </div>
+        </div>
 
-      <h2>Why must I select or calibrate a scale first?</h2>
-      <p>BhuMetric never fabricates dimensions or guesses paper print ratios. Every PDF scan or camera photo must either match a standard revenue preset (16&quot;/32&quot;/64&quot; = 1 Mile) or a 2-point ground / paper-ruler reference for reliable area math.</p>
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>What happens if I share a .bhumetric file to someone with a different Lagga?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Each <code>.bhumetric</code> project embeds the survey Lagga used during measurement. When another user opens the file from WhatsApp or Files, BhuMetric displays a safety prompt to either <strong>Keep Project Lagga</strong> or <strong>Switch to Their Local Lagga</strong> (<a href="bhumetric-file-whatsapp-backup-guide.html">learn more</a>).</p>
+          </div>
+        </div>
 
-      <h2>Is BhuMetric an official government portal app?</h2>
-      <p>No. BhuMetric is an independent calculation utility and is not affiliated with Bihar Bhumi, Bhu-Naksha, Bhulekh, or any government agency.</p>
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>Why must I select or calibrate a scale first?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>BhuMetric never fabricates dimensions or guesses paper print ratios. Every PDF scan or camera photo must either match a standard revenue preset (16&quot;/32&quot;/64&quot; = 1 Mile) or a 2-point ground / paper-ruler reference for reliable area math.</p>
+          </div>
+        </div>
 
-      <h2>How do I back up my projects before changing phones?</h2>
-      <p>Open the <strong>Settings Drawer</strong> &rarr; <strong>Backup &amp; Restore Center</strong> to save a <strong>Full Vault (<code>.bhumetricbackup</code>)</strong> including PDFs and photos, or a fast <strong>Lightweight Data Backup</strong>, plus export individual projects as <code>.bhumetric</code> files. Legacy <code>.landproj</code> and <code>.landbackup</code> files are also supported.</p>
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>Is BhuMetric an official government portal app?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>No. BhuMetric is an independent calculation utility and is not affiliated with Bihar Bhumi, Bhu-Naksha, Bhulekh, or any government agency.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question">
+            <span>How do I back up my projects before changing phones?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Open the <strong>Settings Drawer</strong> &rarr; <strong>Backup &amp; Restore Center</strong> to save a <strong>Full Vault (<code>.bhumetricbackup</code>)</strong> including PDFs and photos, or a fast <strong>Lightweight Data Backup</strong>, plus export individual projects as <code>.bhumetric</code> files. Legacy <code>.landproj</code> and <code>.landbackup</code> files are also supported.</p>
+          </div>
+        </div>
+      </div>
 
       <div class="cta-strip">
         <p>Still have a question or district Lagga request?</p>
@@ -170,18 +248,49 @@
 
   <footer class="site-footer">
     <div class="shell">
-      <div class="footer-grid">
-        <strong>&copy; 2026 Shriram Singh &middot; BhuMetric</strong>
-        <div class="footer-links">
-          <a href="index.html">Home</a>
-          <a href="guide.html">Field Guides</a>
-          <a href="privacy.html">Privacy Policy</a>
-          <a href="terms.html">Terms</a>
-          <a href="contact.html">Support</a>
+      <div class="footer-cols">
+        <div>
+          <div class="footer-brand-title">
+            <img src="assets/favicon.png" alt="BhuMetric Icon" width="30" height="30" />
+            <span>BhuMetric</span>
+          </div>
+          <p class="footer-brand-desc">100% offline CAD land measurement, Naksha PDF scale calibration, Bihar Lagga converter, and Batwara partition suite for Android.</p>
         </div>
+        <div class="footer-col">
+          <h4>Downloads</h4>
+          <ul>
+            <li><a href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Indus Appstore</a></li>
+            <li><a href="https://github.com/shriramsingh/bhumetric-community/releases" target="_blank" rel="noopener">GitHub Signed APK</a></li>
+            <li><a href="releases.html">Release Hub</a></li>
+            <li><a href="changelog.html">Changelog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Guides</h4>
+          <ul>
+            <li><a href="guide.html">Quick Field Guide</a></li>
+            <li><a href="bihari-bigha-katha-lagga-calculator.html">Bihar Lagga Calculator</a></li>
+            <li><a href="naksha-scale-16-inch-to-1-mile-guide.html">16&quot; = 1 Mile &amp; Paper Ruler</a></li>
+            <li><a href="batwara-land-division-guide.html">Batwara Split Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust &amp; Support</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms &amp; Disclaimer</a></li>
+            <li><a href="contact.html">Support</a></li>
+            <li><a href="https://github.com/shriramsingh/bhumetric-community/discussions" target="_blank" rel="noopener">Discussions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Shriram Singh &middot; BhuMetric</span>
+        <span>Support: <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a></span>
       </div>
     </div>
   </footer>
-  <script src="scripts/site.js"></script>
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top">&uarr;</button>
+  <script src="scripts/site.js?v=2.0"></script>
 </body>
 </html>

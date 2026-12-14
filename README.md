@@ -1,14 +1,16 @@
-# BhuMetric — Community Hub, Legal & Release Portal
+# BhuMetric — Community Hub, Signed Releases & Field Portal
 
 > **BhuMetric: Naksha & Plot Area (`com.bhumetric.app`)** — Offline-first CAD land measurement, scale calibration, regional *Lagga* area conversion, and *Batwara* partition calculator for surveyors, *Amins*, landowners, and engineers.
 
 - **Download Free on PhonePe Indus Appstore:** [BhuMetric on Indus Appstore](https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app)
-- **Official Website:** [https://shriramsingh.github.io/bhumetric-community/](https://shriramsingh.github.io/bhumetric-community/)
+- **Download Signed Universal APK:** [GitHub Releases](https://github.com/shriramsingh/bhumetric-community/releases)
+- **Release Hub & SHA-256 Checksums:** [releases.html](https://shriramsingh.github.io/bhumetric-community/releases.html)
+- **Official Website & Live Lagga Calculator:** [https://shriramsingh.github.io/bhumetric-community/](https://shriramsingh.github.io/bhumetric-community/)
 - **Privacy Policy:** [https://shriramsingh.github.io/bhumetric-community/privacy.html](https://shriramsingh.github.io/bhumetric-community/privacy.html)
 - **Terms & Disclaimer:** [https://shriramsingh.github.io/bhumetric-community/terms.html](https://shriramsingh.github.io/bhumetric-community/terms.html)
 - **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/shriramsingh/bhumetric-community/issues)
 - **Q&A & Field Tips:** [GitHub Discussions](https://github.com/shriramsingh/bhumetric-community/discussions)
-- **Latest Code Release:** `v1.0.2` (Live on Indus Appstore `v1.0.0+`)
+- **Latest Signed APK (GitHub Releases):** `v1.0.1` (`VersionCode: 2`, same signing key as Indus Appstore; `v1.0.2` staged)
 - **Supported App Languages:** English, हिन्दी (Hindi)
 
 ---
@@ -23,12 +25,20 @@
 
 ---
 
+## Release History & Verification
+
+- **Signing Certificate SHA-256:** `b417f28df2d960942a2f5bc35f5081a09d094a28c7d10be6554a1e82cbc4538f`
+- [v1.0.2 Release Notes](https://shriramsingh.github.io/bhumetric-community/release-v1.0.2.html) · [v1.0.1 Release Notes](https://shriramsingh.github.io/bhumetric-community/release-v1.0.1.html) · [v1.0.0 Release Notes](https://shriramsingh.github.io/bhumetric-community/release-v1.0.0.html) · [Filterable Changelog](https://shriramsingh.github.io/bhumetric-community/changelog.html)
+
+---
+
 ## About This Repository
 
-This is the **public community, documentation, and legal portal** for **BhuMetric**.  
+This is the **public community, release binary, documentation, and legal portal** for **BhuMetric**.  
 The core mobile application, high-DPI PDF/Skia rendering modules, and Batwara geometry engine are **proprietary software** maintained privately (`All Rights Reserved`). This public repository hosts:
 
-- **Product Website, SEO Guides & Offline Privacy Documentation** (`./site`, deployed via GitHub Pages)
+- **Product Website, Live Lagga Calculator, SEO Guides & Release Hub** (`./site`, deployed via GitHub Pages)
+- **Cryptographically Signed Universal Android Releases** (`GitHub Releases`)
 - **Structured Bug Tracker & Regional Lagga Requests** (`.github/ISSUE_TEMPLATE/`)
 - **Field Surveyor Community Discussions & Changelogs**
 

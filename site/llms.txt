@@ -4,6 +4,8 @@
 
 - Official Website: https://shriramsingh.github.io/bhumetric-community/
 - Download (PhonePe Indus Appstore): https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app
+- Direct Signed APK (GitHub Releases): https://github.com/shriramsingh/bhumetric-community/releases
+- Release Hub & Checksums: https://shriramsingh.github.io/bhumetric-community/releases.html
 - GitHub Community & Issues: https://github.com/shriramsingh/bhumetric-community
 - Languages: English, Hindi (हिन्दी)
 - Support: dev.shriramsingh@gmail.com
@@ -17,8 +19,13 @@
 - Bihar & custom Lagga conversion (4.0 to 9.0 Haath; 1 Haath = 1.5 ft; 1 Dhur = (Lagga ft)^2; 20 Dhur = 1 Katha; 20 Katha = 1 Bigha; 1 Decimal = 435.6 sq.ft).
 - Offline exports & backups: Najari Naksha PDF, Annotated PNG, Excel CSV, CAD/GIS GeoJSON, WhatsApp .bhumetric project sharing (with cross-Lagga safety), and Full Vault .bhumetricbackup archives.
 
-## Documentation & Guide Pages
+## Documentation, Release & Guide Pages
 - [Home](https://shriramsingh.github.io/bhumetric-community/)
+- [Release Hub & Signed APKs](https://shriramsingh.github.io/bhumetric-community/releases.html)
+- [v1.0.2 Release Notes](https://shriramsingh.github.io/bhumetric-community/release-v1.0.2.html)
+- [v1.0.1 Release Notes](https://shriramsingh.github.io/bhumetric-community/release-v1.0.1.html)
+- [v1.0.0 Release Notes](https://shriramsingh.github.io/bhumetric-community/release-v1.0.0.html)
+- [Filterable Changelog](https://shriramsingh.github.io/bhumetric-community/changelog.html)
 - [Field Surveying Quick Guide](https://shriramsingh.github.io/bhumetric-community/guide.html)
 - [Bihar Lagga Bigha, Katha, Dhur & Decimal Calculator Guide](https://shriramsingh.github.io/bhumetric-community/bihari-bigha-katha-lagga-calculator.html)
 - [16" = 1 Mile Naksha Scale, Paper Ruler & Photo Fix Guide](https://shriramsingh.github.io/bhumetric-community/naksha-scale-16-inch-to-1-mile-guide.html)
@@ -26,7 +33,6 @@
 - [WhatsApp .bhumetric Sharing & Full Backup Vault Guide](https://shriramsingh.github.io/bhumetric-community/bhumetric-file-whatsapp-backup-guide.html)
 - [Najari Naksha PDF, CSV & GeoJSON Export Guide](https://shriramsingh.github.io/bhumetric-community/najari-naksha-pdf-report-guide.html)
 - [Frequently Asked Questions](https://shriramsingh.github.io/bhumetric-community/faq.html)
-- [Changelog](https://shriramsingh.github.io/bhumetric-community/changelog.html)
 - [Privacy Policy](https://shriramsingh.github.io/bhumetric-community/privacy.html)
 - [Terms & Disclaimer](https://shriramsingh.github.io/bhumetric-community/terms.html)
 - [Support](https://shriramsingh.github.io/bhumetric-community/contact.html)
