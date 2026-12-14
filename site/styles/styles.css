@@ -517,6 +517,7 @@ a:hover {
 
 .shot-card img {
   width: 100%;
+  height: auto;
   aspect-ratio: 9 / 16;
   object-fit: cover;
   display: block;
@@ -754,6 +755,7 @@ a:hover {
 
 .inline-shot img {
   width: 100%;
+  height: auto;
   display: block;
 }
 

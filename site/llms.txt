@@ -1,0 +1,35 @@
+# BhuMetric: Naksha & Plot Area
+
+> BhuMetric (`com.bhumetric.app`) is a 100% offline Android land measurement, Naksha PDF scale calibration, Bihar/regional Lagga area conversion, and Batwara plot partition app built by Shriram Singh.
+
+- Official Website: https://shriramsingh.github.io/bhumetric-community/
+- Download (PhonePe Indus Appstore): https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app
+- GitHub Community & Issues: https://github.com/shriramsingh/bhumetric-community
+- Languages: English, Hindi (हिन्दी)
+- Support: dev.shriramsingh@gmail.com
+
+## Core Capabilities (v1.0.0 – v1.0.2)
+- High-DPI offline Naksha PDF viewer (60fps Skia GPU canvas + Universal SVG fallback), sunlight contrast boost, and 90-degree rotation.
+- Image prep for paper maps and screenshots: Rect Crop and 4-Corner Perspective Fix.
+- Scale calibration: 16" = 1 Mile (1:3960), 32" = 1 Mile (1:1980), 64" = 1 Mile (1:990) presets, 2-Point Ruler Calibration, Paper Ruler + Scale (cm/inches), and Scale Lock.
+- Precision Magnifying Loupe (2x/3x/4x) with magnetic vertex snapping and live diagonal (Vikarn) distances.
+- Batwara plot splitting: Equal Shares, Hissa Ratio, Custom Target Area, Road Frontage priority, Cut Tilt, and Batwara Partition PDF reports.
+- Bihar & custom Lagga conversion (4.0 to 9.0 Haath; 1 Haath = 1.5 ft; 1 Dhur = (Lagga ft)^2; 20 Dhur = 1 Katha; 20 Katha = 1 Bigha; 1 Decimal = 435.6 sq.ft).
+- Offline exports & backups: Najari Naksha PDF, Annotated PNG, Excel CSV, CAD/GIS GeoJSON, WhatsApp .bhumetric project sharing (with cross-Lagga safety), and Full Vault .bhumetricbackup archives.
+
+## Documentation & Guide Pages
+- [Home](https://shriramsingh.github.io/bhumetric-community/)
+- [Field Surveying Quick Guide](https://shriramsingh.github.io/bhumetric-community/guide.html)
+- [Bihar Lagga Bigha, Katha, Dhur & Decimal Calculator Guide](https://shriramsingh.github.io/bhumetric-community/bihari-bigha-katha-lagga-calculator.html)
+- [16" = 1 Mile Naksha Scale, Paper Ruler & Photo Fix Guide](https://shriramsingh.github.io/bhumetric-community/naksha-scale-16-inch-to-1-mile-guide.html)
+- [Batwara Land Division & Road Frontage Split Guide](https://shriramsingh.github.io/bhumetric-community/batwara-land-division-guide.html)
+- [WhatsApp .bhumetric Sharing & Full Backup Vault Guide](https://shriramsingh.github.io/bhumetric-community/bhumetric-file-whatsapp-backup-guide.html)
+- [Najari Naksha PDF, CSV & GeoJSON Export Guide](https://shriramsingh.github.io/bhumetric-community/najari-naksha-pdf-report-guide.html)
+- [Frequently Asked Questions](https://shriramsingh.github.io/bhumetric-community/faq.html)
+- [Changelog](https://shriramsingh.github.io/bhumetric-community/changelog.html)
+- [Privacy Policy](https://shriramsingh.github.io/bhumetric-community/privacy.html)
+- [Terms & Disclaimer](https://shriramsingh.github.io/bhumetric-community/terms.html)
+- [Support](https://shriramsingh.github.io/bhumetric-community/contact.html)
+
+## Disclaimer
+BhuMetric is an independent calculation utility and is not affiliated with Bihar Bhumi, Bhu-Naksha, Bhulekh, or any government department. Calculated areas are estimation aids; official government revenue records and authorized physical surveys prevail.
