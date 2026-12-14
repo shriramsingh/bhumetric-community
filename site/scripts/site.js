@@ -106,8 +106,10 @@
       tab.addEventListener('click', function () {
         phoneTabs.forEach(function (t) {
           t.classList.remove('active');
+          t.setAttribute('aria-selected', 'false');
         });
         tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
         phoneImg.src = tab.getAttribute('data-phone-src') || phoneImg.src;
         phoneImg.alt = tab.getAttribute('data-phone-alt') || phoneImg.alt;
       });
@@ -280,6 +282,14 @@
         document.querySelectorAll('[data-entry-cat]').forEach(function (entry) {
           const cats = (entry.getAttribute('data-entry-cat') || '').split(' ');
           entry.classList.toggle('hidden', cat !== 'all' && !cats.includes(cat));
+        });
+        document.querySelectorAll('.release-card').forEach(function (card) {
+          const entries = card.querySelectorAll('[data-entry-cat]');
+          if (entries.length === 0) return;
+          const visibleCount = Array.prototype.filter.call(entries, function (el) {
+            return !el.classList.contains('hidden');
+          }).length;
+          card.classList.toggle('hidden', visibleCount === 0);
         });
       });
     });
