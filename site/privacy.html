@@ -5,9 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — BhuMetric: Naksha &amp; Plot Area</title>
   <meta name="description" content="Official Privacy Policy for BhuMetric (com.bhumetric.app). 100% offline land measurement and plot area calculation app with zero tracking or server collection." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="google-site-verification" content="cshEFrV8dywV4AX9gK1TEHg34iQKuWF-KVJAyNYK7R0" />
   <link rel="canonical" href="https://shriramsingh.github.io/bhumetric-community/privacy.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="BhuMetric" />
+  <meta property="og:title" content="Privacy Policy — BhuMetric: Naksha &amp; Plot Area" />
+  <meta property="og:description" content="100% offline-first Privacy Policy for BhuMetric (com.bhumetric.app). Zero telemetry, zero ads, and all Naksha PDFs and projects stay on your device." />
+  <meta property="og:url" content="https://shriramsingh.github.io/bhumetric-community/privacy.html" />
+  <meta property="og:image" content="https://shriramsingh.github.io/bhumetric-community/assets/feature_graphic.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://shriramsingh.github.io/bhumetric-community/assets/feature_graphic.png" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
-  <link rel="stylesheet" href="styles/styles.css?v=1.0" />
+  <link rel="stylesheet" href="styles/styles.css?v=1.2" />
 </head>
 <body>
   <header class="site-header">
@@ -21,14 +31,15 @@
       </a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="index.html">Home</a>
-        <a href="guide.html">Field Guide</a>
+        <a href="guide.html">Field Guides</a>
         <a href="faq.html">FAQ</a>
-        <a href="privacy.html" class="active">Privacy Policy</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="privacy.html" class="active">Privacy</a>
         <a href="terms.html">Terms</a>
         <a href="contact.html">Support</a>
       </nav>
       <div class="nav-cta">
-        <a class="btn btn-primary btn-sm" href="contact.html">Get Support</a>
+        <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Get App</a>
         <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
       </div>
     </div>
@@ -36,12 +47,15 @@
 
   <main class="doc-shell">
     <article class="doc-card">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span>Privacy Policy</span>
+      </nav>
       <div class="doc-top">
         <div class="doc-brand-row">
           <img src="assets/icon.png" alt="BhuMetric Logo" />
           <div>
             <h1>Privacy Policy</h1>
-            <span class="meta-chip">Effective Date: December 5, 2026 · Version 1.0 (com.bhumetric.app)</span>
+            <span class="meta-chip">Updated: December 14, 2026 &middot; com.bhumetric.app</span>
           </div>
         </div>
         <div class="lang-switch" role="group" aria-label="Language switch">
@@ -61,7 +75,7 @@
         <h2>1. Information Stored Strictly on Your Device</h2>
         <p>All data created or imported inside BhuMetric stays exclusively inside your device's private application storage (<code>expo-sqlite</code> database and app sandbox files):</p>
         <ul>
-          <li><strong>Imported Map Sheets &amp; Images:</strong> Naksha PDFs or map images that you explicitly select using your device's file picker are copied locally for offline viewing, zooming, and calibration.</li>
+          <li><strong>Imported Map Sheets &amp; Images:</strong> Naksha PDFs or map photos that you explicitly select or capture are copied locally for offline viewing, cropping, perspective flattening, and calibration.</li>
           <li><strong>Measurement Projects &amp; Metadata:</strong> Project titles, optional <em>Khata</em> and <em>Khesra</em> reference numbers, plot boundary coordinates, calibrated scales, and Batwara splits are saved locally on your device.</li>
           <li><strong>Optional Amin Profile Details:</strong> If you choose to fill in the Settings Profile (name, role, phone number, district, or registration/license number), that information is stored locally solely to display on your drawer card and exported PDF survey reports. Leaving these fields blank never restricts measurement features.</li>
           <li><strong>App Preferences:</strong> Selected language (English / Hindi), regional <em>Lagga</em> value, preferred display units, and magnifier loupe settings.</li>
@@ -71,15 +85,16 @@
         <ul>
           <li><strong>Zero Telemetry &amp; Zero Ads:</strong> BhuMetric contains no third-party advertising SDKs, crash telemetry trackers, or usage analytics tools.</li>
           <li><strong>No Automated Server Uploads:</strong> We never upload, read, mine, or sell your land documents, client details, or measurement history.</li>
-          <li><strong>User-Initiated Exports Only:</strong> When you explicitly tap <em>Share Snapshot</em>, <em>Export PDF Report</em>, <em>Share Project (.landproj)</em>, or <em>Export JSON Backup</em>, Android opens your system share sheet so <strong>you</strong> choose where to send the file (for example, WhatsApp or local storage). The developer never receives a copy.</li>
+          <li><strong>User-Initiated Exports Only:</strong> When you explicitly tap <em>Share Snapshot</em>, <em>Export PDF Report</em>, <em>Share Project (.bhumetric)</em>, <em>CSV / GeoJSON</em>, or <em>Backup Vault (.bhumetricbackup)</em>, Android opens your system share sheet or Storage Access Framework so <strong>you</strong> choose where to save or send the file. The developer never receives a copy.</li>
         </ul>
 
         <h2>3. Device Permissions &amp; Transparency</h2>
         <p>BhuMetric follows data minimization and requests only minimal capabilities:</p>
         <ul>
-          <li><strong>File Picker &amp; Local Storage Access (<code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code> capped at Android API 32):</strong> Used solely so you can import your own Naksha PDFs, map photos, or <code>.landproj</code> / JSON backups and save generated reports via Android's Storage Access Framework. We do not request broad background file-scanning permissions (<code>MANAGE_EXTERNAL_STORAGE</code>).</li>
+          <li><strong>File Picker &amp; Local Storage Access:</strong> Used solely so you can import your own Naksha PDFs, map photos, or <code>.bhumetric</code> / <code>.bhumetricbackup</code> (and legacy <code>.landproj</code> / <code>.landbackup</code>) files and save generated reports via Android's Storage Access Framework. We explicitly block broad media-scanning permissions (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>) and never request <code>MANAGE_EXTERNAL_STORAGE</code>.</li>
+          <li><strong>Optional Camera Capture:</strong> Used strictly when you tap <em>Take Photo</em> to photograph a paper Naksha sheet. Photos stay offline on your device.</li>
           <li><strong>Haptics / Vibration (<code>VIBRATE</code>):</strong> Provides subtle tactile feedback when placing or snapping plot boundary pins.</li>
-          <li><strong>Location, Camera, Contacts, Microphone:</strong> BhuMetric does <strong>not</strong> access GPS/background location, camera, microphone, SMS, or contact lists.</li>
+          <li><strong>Location, Contacts, Microphone:</strong> BhuMetric does <strong>not</strong> access GPS/background location, microphone (explicitly disabled), SMS, or contact lists.</li>
           <li><strong>External Links:</strong> Internet access is never used for telemetry; if you tap a support or policy link inside Settings, your device browser opens that external page at your request.</li>
         </ul>
 
@@ -88,7 +103,7 @@
         <ul>
           <li>Delete individual projects, map sheets, or temporary rendered page caches directly inside the app.</li>
           <li>Clear or edit your optional Amin Profile anytime inside Settings.</li>
-          <li>Uninstalling BhuMetric or clearing App Data in Android System Settings permanently removes all local databases and cached files. Keep offline backups (<code>.landproj</code> or JSON export) if you plan to switch phones.</li>
+          <li>Uninstalling BhuMetric or clearing App Data in Android System Settings permanently removes all local databases and cached files. Keep offline backups (<code>.bhumetric</code> or <code>.bhumetricbackup</code>) if you plan to switch phones.</li>
         </ul>
 
         <h2>5. Children's Privacy</h2>
@@ -118,15 +133,15 @@
 
         <h2>1. आपके फ़ोन में सहेजा जाने वाला डेटा</h2>
         <ul>
-          <li><strong>आयातित नक्शा PDF और इमेज:</strong> जो फ़ाइलें आप स्वयं फ़ोन के पिकर से चुनते हैं, वे केवल ऑफलाइन देखने और नापने के लिए आपके डिवाइस में रहती हैं।</li>
+          <li><strong>आयातित नक्शा PDF और इमेज:</strong> जो फ़ाइलें आप स्वयं फ़ोन के पिकर से चुनते हैं या कागज़ के नक्शे की फ़ोटो लेते हैं, वे केवल ऑफलाइन देखने, क्रॉप करने और नापने के लिए आपके डिवाइस में रहती हैं।</li>
           <li><strong>प्रोजेक्ट और विवरण:</strong> प्रोजेक्ट का नाम, वैकल्पिक खाता/खेसरा संख्या, प्लॉट के कोने, पैमाना (Scale) और बंटवारा डेटा केवल आपके फ़ोन के स्थानीय SQLite डेटाबेस में सुरक्षित रहता है।</li>
           <li><strong>वैकल्पिक अमीन प्रोफ़ाइल:</strong> यदि आप सेटिंग्स में अपना नाम, पद, जिला, फ़ोन नंबर या लाइसेंस नंबर दर्ज करते हैं, तो वह केवल आपके फ़ोन में PDF रिपोर्ट पर दिखाने के लिए उपयोग होता है।</li>
         </ul>
 
         <h2>2. कोई सर्वर संग्रह या तृतीय-पक्ष साझाकरण नहीं</h2>
         <ul>
-          <li>ऐप में कोई विज्ञापन SDK, लोकेशन/GPS ट्रैकिंग, कैमरा/माइक एक्सेस या बैकग्राउंड इंटरनेट डेटा संग्रह नहीं है।</li>
-          <li>फ़ाइलें केवल तभी बाहर जाती हैं जब आप स्वयं <em>शेयर</em> या <em>PDF / .landproj / बैकअप निर्यात</em> चुनते हैं।</li>
+          <li>ऐप में कोई विज्ञापन SDK, लोकेशन/GPS ट्रैकिंग, माइक्रोफोन या संपर्क सूची (Contacts) एक्सेस और बैकग्राउंड इंटरनेट डेटा संग्रह नहीं है।</li>
+          <li>फ़ाइलें केवल तभी बाहर जाती हैं जब आप स्वयं <em>शेयर</em> या <em>PDF / .bhumetric / .bhumetricbackup</em> निर्यात चुनते हैं।</li>
         </ul>
 
         <h2>3. डेटा नियंत्रण और हटाना</h2>
@@ -150,10 +165,10 @@
   <footer class="site-footer">
     <div class="shell">
       <div class="footer-grid">
-        <strong>© 2026 Shriram Singh · BhuMetric</strong>
+        <strong>&copy; 2026 Shriram Singh &middot; BhuMetric</strong>
         <div class="footer-links">
           <a href="index.html">Home</a>
-          <a href="privacy.html">Privacy Policy</a>
+          <a href="guide.html">Field Guides</a>
           <a href="terms.html">Terms</a>
           <a href="changelog.html">Changelog</a>
           <a href="contact.html">Support</a>

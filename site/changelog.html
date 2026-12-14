@@ -4,10 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Changelog — BhuMetric: Naksha &amp; Plot Area</title>
-  <meta name="description" content="Release history and updates for BhuMetric (com.bhumetric.app)." />
+  <meta name="description" content="Release history and updates for BhuMetric (com.bhumetric.app): v1.0.2 photo crop &amp; paper-ruler scale, v1.0.1 .bhumetric WhatsApp bundles &amp; Backup Vault, and v1.0.0 launch." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="google-site-verification" content="cshEFrV8dywV4AX9gK1TEHg34iQKuWF-KVJAyNYK7R0" />
   <link rel="canonical" href="https://shriramsingh.github.io/bhumetric-community/changelog.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="BhuMetric" />
+  <meta property="og:title" content="Release Changelog — BhuMetric" />
+  <meta property="og:description" content="Full version history of BhuMetric (com.bhumetric.app) from v1.0.0 through v1.0.2." />
+  <meta property="og:url" content="https://shriramsingh.github.io/bhumetric-community/changelog.html" />
+  <meta property="og:image" content="https://shriramsingh.github.io/bhumetric-community/assets/feature_graphic.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://shriramsingh.github.io/bhumetric-community/assets/feature_graphic.png" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
-  <link rel="stylesheet" href="styles/styles.css?v=1.0" />
+  <link rel="stylesheet" href="styles/styles.css?v=1.2" />
 </head>
 <body>
   <header class="site-header">
@@ -18,14 +28,15 @@
       </a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="index.html">Home</a>
-        <a href="guide.html">Field Guide</a>
+        <a href="guide.html">Field Guides</a>
         <a href="faq.html">FAQ</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="changelog.html" class="active">Changelog</a>
+        <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
         <a href="contact.html">Support</a>
       </nav>
       <div class="nav-cta">
-        <a class="btn btn-primary btn-sm" href="contact.html">Support</a>
+        <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Get App</a>
         <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
       </div>
     </div>
@@ -33,20 +44,38 @@
 
   <main class="doc-shell">
     <article class="doc-card">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span>Changelog</span>
+      </nav>
       <div class="doc-top">
         <div>
           <h1>Release Changelog</h1>
-          <span class="meta-chip">Tag: v1.0.0-stable · Android</span>
+          <span class="meta-chip">Package: com.bhumetric.app &middot; Android</span>
         </div>
       </div>
 
-      <h2>Version 1.0.0 — Initial Public Release</h2>
+      <h2>Version 1.0.2 — Photo Crop, Paper-Ruler Scale &amp; Hardened Permissions</h2>
+      <ul>
+        <li><strong>Rect Crop &amp; Re-Crop Guardrails:</strong> Added rectangular photo/screenshot cropping alongside 4-corner perspective flattening to trim status bars and margins cleanly before measuring.</li>
+        <li><strong>Paper Ruler + Scale Calibration:</strong> Calibrate physical printed map photos directly using measured cm or inches against <code>16&quot; / 32&quot; / 64&quot; = 1 Mile</code> survey ratios with live scale-check proof.</li>
+        <li><strong>Guided Photo Capture &amp; Clean Permissions:</strong> Interactive photo capture guide modal plus strict minimal camera/photo permission handling (zero broad storage permissions).</li>
+      </ul>
+
+      <h2>Version 1.0.1 — .bhumetric Bundles, Backup Vault &amp; Lagga Safety</h2>
+      <ul>
+        <li><strong>Branded <code>.bhumetric</code> &amp; WhatsApp Incoming Share:</strong> Share and open self-contained <code>.bhumetric</code> projects directly via WhatsApp, Files, and Gmail (<code>ACTION_VIEW</code> &amp; <code>ACTION_SEND</code>), with full legacy <code>.landproj</code> support.</li>
+        <li><strong>Backup &amp; Restore Center:</strong> Full Vault (<code>.bhumetricbackup</code> with PDFs/photos) and Lightweight Data Backup, featuring <em>Safe Merge</em> and <em>Clean Replace</em> restore modes.</li>
+        <li><strong>Per-Project Lagga Isolation:</strong> Cross-Lagga guard asks whether to keep the shared survey Lagga or convert to your local Lagga, preventing mismatched Katha/Dhur numbers.</li>
+        <li><strong>CSV, GeoJSON &amp; Downloads Exports:</strong> Export spreadsheets (<code>.csv</code>), CAD/GIS geometry (<code>.geojson</code>), text summaries, PNG snapshots, and Najari Naksha / Batwara PDFs.</li>
+      </ul>
+
+      <h2>Version 1.0.0 — Initial Public Release (Live on PhonePe Indus Appstore)</h2>
       <ul>
         <li><strong>High-DPI Naksha Canvas:</strong> Dual Skia GPU &amp; Universal SVG fallback engine, sunlight ink contrast sharpening, 90° sheet rotation, and 4-corner perspective correction.</li>
         <li><strong>Precision Drawing &amp; Loupe:</strong> Relative corner dragging inside zoomable magnifier loupe, magnetic vertex snapping, midpoint insertion, and diagonal (Vikarn) guides.</li>
         <li><strong>Multi-Plot Project Manager:</strong> Searchable plot list, instant camera auto-focus (<em>Locate</em>), direct <em>Edit</em> switching from View mode, custom plot colors, and visibility toggles.</li>
-        <li><strong>Scale Calibration &amp; Batwara:</strong> Standard 16"/32"/64" = 1 Mile presets, manual 2-point scale calibration with Scale Lock, and Equal / Target Area / Ratio (Hissa) Batwara partitioning.</li>
-        <li><strong>Regional Units &amp; Offline Toolkit:</strong> Configurable Bihar &amp; custom village Lagga (4.0–9.0 Haath), Amin Calculators, Unit Converter, formatted PDF reports, <code>.landproj</code> bundles, and full English &amp; Hindi support.</li>
+        <li><strong>Scale Calibration &amp; Batwara:</strong> Standard 16&quot;/32&quot;/64&quot; = 1 Mile presets, manual 2-point scale calibration with Scale Lock, and Equal / Target Area / Ratio (Hissa) / Road Frontage Batwara partitioning.</li>
+        <li><strong>Regional Units &amp; Offline Toolkit:</strong> Configurable Bihar &amp; custom village Lagga (4.0–9.0 Haath), Amin Calculators, Unit Converter, formatted PDF reports, and full English &amp; Hindi support.</li>
       </ul>
     </article>
   </main>
@@ -54,9 +83,10 @@
   <footer class="site-footer">
     <div class="shell">
       <div class="footer-grid">
-        <strong>© 2026 Shriram Singh · BhuMetric</strong>
+        <strong>&copy; 2026 Shriram Singh &middot; BhuMetric</strong>
         <div class="footer-links">
           <a href="index.html">Home</a>
+          <a href="guide.html">Field Guides</a>
           <a href="privacy.html">Privacy Policy</a>
           <a href="terms.html">Terms</a>
           <a href="contact.html">Support</a>

@@ -1,14 +1,25 @@
 # BhuMetric — Community Hub, Legal & Release Portal
 
-> **BhuMetric: Naksha & Plot Area (`com.bhumetric.app`)** — Offline-first CAD land measurement, scale calibration, regional Lagga area conversion, and Batwara partition calculator for surveyors, Amins, landowners, and engineers.
+> **BhuMetric: Naksha & Plot Area (`com.bhumetric.app`)** — Offline-first CAD land measurement, scale calibration, regional *Lagga* area conversion, and *Batwara* partition calculator for surveyors, *Amins*, landowners, and engineers.
 
+- **Download Free on PhonePe Indus Appstore:** [BhuMetric on Indus Appstore](https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app)
 - **Official Website:** [https://shriramsingh.github.io/bhumetric-community/](https://shriramsingh.github.io/bhumetric-community/)
 - **Privacy Policy:** [https://shriramsingh.github.io/bhumetric-community/privacy.html](https://shriramsingh.github.io/bhumetric-community/privacy.html)
 - **Terms & Disclaimer:** [https://shriramsingh.github.io/bhumetric-community/terms.html](https://shriramsingh.github.io/bhumetric-community/terms.html)
 - **Bug Reports & Feature Requests:** [GitHub Issues](https://github.com/shriramsingh/bhumetric-community/issues)
 - **Q&A & Field Tips:** [GitHub Discussions](https://github.com/shriramsingh/bhumetric-community/discussions)
-- **Latest Stable Release:** `v1.0.0-stable` (`VersionCode: 1`)
+- **Latest Code Release:** `v1.0.2` (Live on Indus Appstore `v1.0.0+`)
 - **Supported App Languages:** English, हिन्दी (Hindi)
+
+---
+
+## Field Surveying & Formula Guides
+
+- [Bihar Lagga Bigha, Katha, Dhur & Decimal Calculator Guide](https://shriramsingh.github.io/bhumetric-community/bihari-bigha-katha-lagga-calculator.html)
+- [16" = 1 Mile Naksha Scale, Paper Ruler & Photo Fix Guide](https://shriramsingh.github.io/bhumetric-community/naksha-scale-16-inch-to-1-mile-guide.html)
+- [Batwara Land Division & Road Frontage Split Guide](https://shriramsingh.github.io/bhumetric-community/batwara-land-division-guide.html)
+- [WhatsApp .bhumetric Sharing & Full Backup Vault Guide](https://shriramsingh.github.io/bhumetric-community/bhumetric-file-whatsapp-backup-guide.html)
+- [Najari Naksha PDF, CSV & GeoJSON Export Guide](https://shriramsingh.github.io/bhumetric-community/najari-naksha-pdf-report-guide.html)
 
 ---
 
@@ -17,20 +28,20 @@
 This is the **public community, documentation, and legal portal** for **BhuMetric**.  
 The core mobile application, high-DPI PDF/Skia rendering modules, and Batwara geometry engine are **proprietary software** maintained privately (`All Rights Reserved`). This public repository hosts:
 
-- **Product Website & Offline Privacy Documentation** (`./site`, deployed via GitHub Pages)
+- **Product Website, SEO Guides & Offline Privacy Documentation** (`./site`, deployed via GitHub Pages)
 - **Structured Bug Tracker & Regional Lagga Requests** (`.github/ISSUE_TEMPLATE/`)
 - **Field Surveyor Community Discussions & Changelogs**
 
 ---
 
-## Key Capabilities (v1.0.0)
+## Key Capabilities (`v1.0.0` – `v1.0.2`)
 
-- **High-DPI Offline Naksha Viewer:** Smooth GPU/Skia pinch-to-zoom, 4-corner perspective correction, sunlight contrast sharpening, and sheet rotation (`0° / 90° / 180° / 270°`).
+- **High-DPI Offline Naksha Viewer & Photo Prep:** Smooth GPU/Skia pinch-to-zoom, Rect photo crop, 4-corner perspective correction, sunlight contrast sharpening, and sheet rotation (`0° / 90° / 180° / 270°`).
 - **Survey-Grade Precision Drawing:** Interactive zoomable magnifier loupe, magnetic vertex snapping, live diagonal (*Vikarn*) & side measurements, and multi-plot project layers with camera auto-focus.
-- **Scale Calibration & Lock:** Standard Naksha scale presets (`16" = 1 Mile`, `32" = 1 Mile`, `64" = 1 Mile`) plus manual 2-point ground distance calibration with accidental-edit lock.
-- **Regional Lagga & Amin Toolkit:** Adjustable village Lagga (`4.0 – 9.0 Haath` with district presets) calculating `Bigha · Katha · Dhur · Dhurki · Decimal · Acre · Hectare · Sq. Ft · Sq. M`, plus standalone Heron, Rectangle, Right Triangle, Trapezium, and Circle calculators.
-- **Batwara (Plot Partition):** Carve equal shares, exact target areas, or *Hissa* ratio splits along configurable cut directions or road frontage edges.
-- **100% Offline & Self-Contained Exports:** Local SQLite persistence, formatted PDF survey reports, PNG map snapshots, and portable `.landproj` project bundles.
+- **Scale Calibration & Paper Ruler:** Standard Naksha scale presets (`16" = 1 Mile`, `32" = 1 Mile`, `64" = 1 Mile`), physical **Paper Ruler + Scale (`cm` / `inches`)**, and manual 2-point ground distance calibration with accidental-edit Scale Lock.
+- **Regional Lagga & Amin Toolkit:** Adjustable village *Lagga* (`4.0 – 9.0 Haath` with district presets) calculating `Bigha · Katha · Dhur · Dhurki · Decimal · Acre · Hectare · Sq. Ft · Sq. M`, plus standalone Heron, Rectangle, Right Triangle, Trapezium, and Circle calculators.
+- **Batwara (Plot Partition):** Carve equal shares, exact target areas, or *Hissa* ratio splits along configurable cut directions, tilt angle, or road frontage edges.
+- **100% Offline Exports & Backup Vault:** Local SQLite persistence, *Najari Naksha* & *Batwara* PDF reports, PNG snapshots, CSV/GeoJSON exports, portable `.bhumetric` WhatsApp bundles (with per-project Lagga protection), and Full Vault `.bhumetricbackup` archives (with legacy `.landproj` / `.landbackup` compatibility).
 
 ---
 

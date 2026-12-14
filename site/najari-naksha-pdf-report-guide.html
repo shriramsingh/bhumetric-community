@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Najari Naksha PDF, CSV &amp; GeoJSON Export Guide — BhuMetric</title>
+  <meta name="description" content="Generate clean Najari Naksha PDF reports, Batwara Partition PDFs, Annotated PNG images, Excel CSV tables, and CAD GeoJSON coordinates offline in BhuMetric." />
+  <meta name="keywords" content="najari naksha pdf format, khata khesra area report with dimensions, plot measurement csv export, geojson land map, नजरी नक्शा PDF कैसे बनाएं, BhuMetric" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="google-site-verification" content="cshEFrV8dywV4AX9gK1TEHg34iQKuWF-KVJAyNYK7R0" />
+  <link rel="canonical" href="https://shriramsingh.github.io/bhumetric-community/najari-naksha-pdf-report-guide.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="BhuMetric" />
+  <meta property="og:title" content="Najari Naksha PDF, CSV &amp; GeoJSON Export Guide — BhuMetric" />
+  <meta property="og:description" content="Export vector Najari Naksha PDFs with North arrow, Khata/Khesra metadata, side lengths, Vikarn diagonals, and CSV/GeoJSON files offline." />
+  <meta property="og:url" content="https://shriramsingh.github.io/bhumetric-community/najari-naksha-pdf-report-guide.html" />
+  <meta property="og:image" content="https://shriramsingh.github.io/bhumetric-community/assets/screenshots/01_canvas_measure.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://shriramsingh.github.io/bhumetric-community/assets/screenshots/01_canvas_measure.png" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles/styles.css?v=1.2" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://shriramsingh.github.io/bhumetric-community/" },
+      { "@type": "ListItem", "position": 2, "name": "Field Guides", "item": "https://shriramsingh.github.io/bhumetric-community/guide.html" },
+      { "@type": "ListItem", "position": 3, "name": "Najari Naksha PDF & CAD Export", "item": "https://shriramsingh.github.io/bhumetric-community/najari-naksha-pdf-report-guide.html" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="shell nav-bar">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="BhuMetric App Icon" />
+        <span>BhuMetric<span class="brand-sub">Naksha &amp; Plot Area</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="guide.html" class="active">Field Guides</a>
+        <a href="faq.html">FAQ</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="contact.html">Support</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Get App</a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="doc-shell">
+    <article class="doc-card">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <a href="guide.html">Field Guides</a> <span>/</span> <span>Najari Naksha PDF &amp; Exports</span>
+      </nav>
+      <div class="doc-top">
+        <div>
+          <h1>Najari Naksha PDF, CSV &amp; GeoJSON Export Guide</h1>
+          <span class="meta-chip">Vector PDF Reports &middot; Excel CSV &middot; CAD GeoJSON &middot; PNG</span>
+        </div>
+      </div>
+
+      <h2>What Goes Inside a BhuMetric Najari Naksha PDF?</h2>
+      <p>Once a plot is closed and saved (optionally with Khata and Khesra numbers), tap <strong>Share &rarr; Najari Naksha PDF Report</strong> to generate an offline printable sheet containing:</p>
+      <ul>
+        <li><strong>Scaled Vector Plot Sketch:</strong> Crisp corner labels (<code>A, B, C, D...</code>), edge dimensions, optional diagonal (<em>Vikarn</em>) lines, and a North compass arrow.</li>
+        <li><strong>Multi-Unit Area Breakdown:</strong> Full conversion across Bigha, Katha, Dhur, Dhurki, Decimal, Acre, Hectare, Sq. Ft, and Sq. Meters locked to the project's Lagga.</li>
+        <li><strong>Optional Surveyor Header &amp; Legal Footer:</strong> Displays your local Amin Profile details (if filled in Settings) plus the standard non-government estimation disclaimer.</li>
+      </ul>
+
+      <h2>All Offline Export Formats Supported</h2>
+      <ul>
+        <li><strong>Najari Naksha PDF &amp; Batwara Partition PDF:</strong> Print-ready single-plot or multi-heir partition reports.</li>
+        <li><strong>Annotated PNG Snapshot:</strong> High-resolution visual summary ideal for quick WhatsApp previews.</li>
+        <li><strong>Measurement Spreadsheet (<code>.csv</code>):</strong> Opens cleanly in Excel or Google Sheets with side lengths, diagonals, and regional units.</li>
+        <li><strong>CAD / GIS Coordinates (<code>.geojson</code>):</strong> Scaled plot geometry for engineers and GIS tools.</li>
+        <li><strong>Save Directly to Downloads:</strong> Use Android's Storage Access Framework to store PDF, PNG, CSV, GeoJSON, or <code>.bhumetric</code> files offline without broad storage permissions.</li>
+      </ul>
+
+      <figure class="inline-shot">
+        <img src="assets/screenshots/06_hindi_report.png" alt="BhuMetric bilingual Hindi project dashboard and report workflow" loading="lazy" />
+        <figcaption>Switch seamlessly between English and हिन्दी across projects and reports.</figcaption>
+      </figure>
+
+      <h2>हिन्दी सारांश: नजरी नक्शा PDF, Excel CSV और GeoJSON एक्सपोर्ट</h2>
+      <div lang="hi">
+        <p>प्लॉट की माप सेव करने के बाद <strong>शेयर (Share)</strong> दबाकर <strong>नजरी नक्शा PDF रिपोर्ट</strong> या <strong>बँटवारा विभाजन रिपोर्ट</strong> तैयार करें—जिसमें स्केल नक्शा, उत्तर दिशा, खाता-खेसरा, सभी भुजाएं, विकर्ण और कट्ठा-धुर तालिका शामिल होती है। साथ ही आप <strong>CSV (Excel)</strong>, <strong>GeoJSON (CAD/GIS)</strong>, <strong>PNG</strong> या <code>.bhumetric</code> फ़ाइल सीधे <strong>Downloads</strong> में सेव या WhatsApp कर सकते हैं।</p>
+      </div>
+
+      <div class="cta-strip">
+        <p>Generate professional Najari Naksha PDFs offline in seconds.</p>
+        <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Download BhuMetric &nearr;</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <strong>&copy; 2026 Shriram Singh &middot; BhuMetric</strong>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="batwara-land-division-guide.html">Batwara Guide</a>
+          <a href="bhumetric-file-whatsapp-backup-guide.html">Backup &amp; Share</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="scripts/site.js"></script>
+</body>
+</html>

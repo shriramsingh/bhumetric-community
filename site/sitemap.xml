@@ -2,43 +2,73 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://shriramsingh.github.io/bhumetric-community/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://shriramsingh.github.io/bhumetric-community/privacy.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://shriramsingh.github.io/bhumetric-community/guide.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://shriramsingh.github.io/bhumetric-community/bihari-bigha-katha-lagga-calculator.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://shriramsingh.github.io/bhumetric-community/terms.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://shriramsingh.github.io/bhumetric-community/naksha-scale-16-inch-to-1-mile-guide.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://shriramsingh.github.io/bhumetric-community/batwara-land-division-guide.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://shriramsingh.github.io/bhumetric-community/bhumetric-file-whatsapp-backup-guide.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://shriramsingh.github.io/bhumetric-community/guide.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <loc>https://shriramsingh.github.io/bhumetric-community/najari-naksha-pdf-report-guide.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://shriramsingh.github.io/bhumetric-community/faq.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://shriramsingh.github.io/bhumetric-community/changelog.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://shriramsingh.github.io/bhumetric-community/privacy.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://shriramsingh.github.io/bhumetric-community/terms.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://shriramsingh.github.io/bhumetric-community/contact.html</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
