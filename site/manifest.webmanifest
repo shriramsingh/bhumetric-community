@@ -1,0 +1,22 @@
+{
+  "name": "BhuMetric: Naksha & Plot Area",
+  "short_name": "BhuMetric",
+  "description": "100% offline Android land measurement, Naksha PDF scale calibration, Bihar Lagga Bigha-Katha-Dhur converter, and Batwara partition utility.",
+  "start_url": "/bhumetric-community/",
+  "scope": "/bhumetric-community/",
+  "display": "standalone",
+  "background_color": "#f8f9fc",
+  "theme_color": "#312e81",
+  "icons": [
+    {
+      "src": "assets/favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
