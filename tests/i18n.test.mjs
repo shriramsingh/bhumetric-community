@@ -49,6 +49,13 @@ describe('Website i18n parity and HTML key coverage', () => {
   const enKeys = flattenLocaleKeys(en);
   const hiKeys = flattenLocaleKeys(hi);
 
+  it('contains plain UTF-8 text without encoded \\uXXXX escape sequences', () => {
+    for (const relPath of ['../site/scripts/locales/en.js', '../site/scripts/locales/hi.js']) {
+      const raw = fs.readFileSync(path.resolve(__dirname, relPath), 'utf8');
+      expect(raw, `${relPath} should use readable UTF-8 instead of \\uXXXX`).not.toMatch(/\\u[0-9a-fA-F]{4}/);
+    }
+  });
+
   it('maintains identical key paths across en.js and hi.js', () => {
     const missingInHi = enKeys.filter((k) => !hiKeys.includes(k));
     const missingInEn = hiKeys.filter((k) => !enKeys.includes(k));
