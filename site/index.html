@@ -36,7 +36,7 @@
 
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/favicon.png" />
-  <link rel="stylesheet" href="styles/styles.css?v=2.1" />
+  <link rel="stylesheet" href="styles/styles.css?v=3.0" />
 
   <script type="application/ld+json">
   {
@@ -57,9 +57,10 @@
     "url": "https://shriramsingh.github.io/bhumetric-community/",
     "downloadUrl": "https://github.com/shriramsingh/bhumetric-community/releases",
     "installUrl": "https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app",
-    "releaseNotes": "https://shriramsingh.github.io/bhumetric-community/releases.html",
+    "releaseNotes": "https://shriramsingh.github.io/bhumetric-community/release-v1.0.3.html",
     "sameAs": [
       "https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app",
+      "https://www.youtube.com/@BhuMetric",
       "https://github.com/shriramsingh/bhumetric-community",
       "https://github.com/shriramsingh/bhumetric-community/releases",
       "https://shriramsingh-devvercel.vercel.app/projects/bhumetric"
@@ -81,7 +82,7 @@
       "price": "0",
       "priceCurrency": "INR"
     },
-    "softwareVersion": "1.0.2",
+    "softwareVersion": "1.0.3",
     "featureList": [
       "High-DPI Offline Naksha PDF & Photo Viewer",
       "Rect Photo Crop & 4-Corner Perspective Fix",
@@ -111,6 +112,7 @@
         </span>
       </a>
       <nav class="nav-links" aria-label="Main navigation">
+        <a href="#workflow-tour">Workflow Tour</a>
         <a href="#capabilities">Capabilities</a>
         <a href="#calculator">Lagga Calculator</a>
         <a href="guide.html">Guides</a>
@@ -334,47 +336,140 @@
       </div>
     </section>
 
-    <!-- INTERACTIVE 4-CORNER PERSPECTIVE FIX DEMO -->
+    <!-- INTERACTIVE 4-CORNER PERSPECTIVE FIX DEMO (ACTUAL IN-APP CAPTURE) -->
     <section class="section shell" id="perspective-demo">
       <div class="ba-box">
         <div class="section-header" style="margin-bottom: 16px;">
           <span class="eyebrow">4-Corner Homography Demo</span>
           <h2 class="section-title">Tilted Paper Photo &rarr; Flat Calibrated Sheet (Offline)</h2>
-          <p class="section-sub">Drag the slider to preview how BhuMetric warps a skewed camera photo of a paper map into an orthogonal sheet before measuring.</p>
+          <p class="section-sub">Actual <code>v1.0.3</code> capture using a tilted simulation of <em>Sample Naksha (Saran, Bihar)</em>: drag the slider to compare 4-Corner pin alignment before flattening vs. the orthogonal calibrated sheet.</p>
         </div>
         <div class="ba-stage">
-          <span class="ba-label left">Before: Angled Camera Photo</span>
-          <span class="ba-label right">After: Flattened &amp; Calibrated</span>
+          <span class="ba-label left">Before: 4-Corner Pins</span>
+          <span class="ba-label right">After: Orthogonal Sheet</span>
           <div class="ba-layer ba-after">
-            <svg viewBox="0 0 600 260" width="540" height="234" role="img" aria-label="Flattened calibrated orthogonal plot diagram">
-              <defs>
-                <pattern id="gridAfter" width="24" height="24" patternUnits="userSpaceOnUse">
-                  <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#a7f3d0" stroke-width="1"/>
-                </pattern>
-              </defs>
-              <rect x="40" y="20" width="520" height="220" rx="8" fill="#ffffff" stroke="#047857" stroke-width="2.5"/>
-              <rect x="40" y="20" width="520" height="220" fill="url(#gridAfter)"/>
-              <polygon points="150,70 430,70 460,185 130,195" fill="rgba(49,46,129,0.14)" stroke="#312e81" stroke-width="3"/>
-              <line x1="150" y1="70" x2="460" y2="185" stroke="#b45309" stroke-width="1.8" stroke-dasharray="6 4"/>
-              <text x="295" y="138" text-anchor="middle" fill="#022c22" font-size="16" font-weight="800">Scale Calibrated &checkmark; &middot; 2K 14D</text>
-              <text x="290" y="58" text-anchor="middle" fill="#312e81" font-size="13" font-weight="700">112.4 ft</text>
-              <text x="295" y="212" text-anchor="middle" fill="#312e81" font-size="13" font-weight="700">132.8 ft</text>
-            </svg>
+            <img src="assets/perspective/ba_after_flattened.webp" alt="BhuMetric flattened orthogonal Naksha sheet ready for scale calibration" width="720" height="978" loading="lazy" />
           </div>
           <div class="ba-layer ba-before" id="baBefore">
-            <svg viewBox="0 0 600 260" width="540" height="234" role="img" aria-label="Skewed angled paper map photo before perspective fix">
-              <polygon points="110,45 505,28 555,228 55,205" fill="#ffffff" stroke="#b45309" stroke-width="2.5"/>
-              <polygon points="180,82 425,68 470,182 145,178" fill="rgba(180,83,9,0.12)" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="5 4"/>
-              <circle cx="110" cy="45" r="7" fill="#ef4444" stroke="#fff" stroke-width="2"/>
-              <circle cx="505" cy="28" r="7" fill="#ef4444" stroke="#fff" stroke-width="2"/>
-              <circle cx="555" cy="228" r="7" fill="#ef4444" stroke="#fff" stroke-width="2"/>
-              <circle cx="55" cy="205" r="7" fill="#ef4444" stroke="#fff" stroke-width="2"/>
-              <text x="305" y="135" text-anchor="middle" fill="#92400e" font-size="15" font-weight="800">Skewed Paper Trap &middot; Drag 4 Pins</text>
-            </svg>
+            <img src="assets/perspective/ba_before_4corner.webp" alt="Tilted sheet with 4 orange corner handles in BhuMetric 4-Corner Perspective Fix" width="720" height="980" loading="lazy" />
           </div>
           <div class="ba-divider" id="baDivider"></div>
         </div>
         <input id="baRange" class="ba-range" type="range" min="10" max="90" value="50" aria-label="Before and after perspective flattening slider" />
+      </div>
+    </section>
+
+    <!-- 7-STEP INTERACTIVE START-TO-END FIELD WORKFLOW TOUR -->
+    <section class="section shell" id="workflow-tour">
+      <div class="section-header centered">
+        <span class="eyebrow">Start-to-End Field Tour</span>
+        <h2 class="section-title">From Raw Naksha PDF or Crooked Photo to Signed Report</h2>
+        <p class="section-sub">Recorded directly on BhuMetric v1.0.3 (Android Release). Tap any step below to watch the live phone workflow clip.</p>
+      </div>
+      <div class="workflow-shell">
+        <div class="workflow-grid">
+          <div class="workflow-steps" role="tablist" aria-label="7-Step BhuMetric Workflow">
+            <button type="button" class="wf-step active" role="tab" aria-selected="true"
+              data-wf-video="assets/workflows/step1_pdf_contrast.mp4"
+              data-wf-poster="assets/workflows/step1_pdf_contrast.webp"
+              data-wf-label="Step 1 / 7 &middot; Open Naksha PDF &amp; Boost Sunlight Contrast">
+              <span class="wf-num">01</span>
+              <span>
+                <span class="wf-title">Open Naksha PDF &amp; Sunlight Contrast</span>
+                <span class="wf-desc">Load Saran sample or revenue PDFs offline, zoom via + / &minus;, and toggle sunlight ink boost outdoors.</span>
+              </span>
+              <span class="wf-time">0:00</span>
+            </button>
+
+            <button type="button" class="wf-step" role="tab" aria-selected="false"
+              data-wf-video="assets/workflows/step2_photo_fix.mp4"
+              data-wf-poster="assets/workflows/step2_photo_fix.webp"
+              data-wf-label="Step 2 / 7 &middot; Rect Photo Crop &amp; 4-Corner Perspective Fix">
+              <span class="wf-num">02</span>
+              <span>
+                <span class="wf-title">Rect Photo Crop &amp; 4-Corner Fix</span>
+                <span class="wf-desc">Trim screenshot bars with Rect Crop or flatten tilted sheets by dragging 4 corner handles offline.</span>
+              </span>
+              <span class="wf-time">0:45</span>
+            </button>
+
+            <button type="button" class="wf-step" role="tab" aria-selected="false"
+              data-wf-video="assets/workflows/step3_scale_lock.mp4"
+              data-wf-poster="assets/workflows/step3_scale_lock.webp"
+              data-wf-label="Step 3 / 7 &middot; 16&quot; = 1 Mile Calibration &amp; Scale Lock">
+              <span class="wf-num">03</span>
+              <span>
+                <span class="wf-title">Scale Presets, Paper Ruler &amp; Lock</span>
+                <span class="wf-desc">Select 16&quot;/32&quot;/64&quot; = 1 Mile or Paper Ruler (cm/in), verify the green Scale Calibrated badge, and lock.</span>
+              </span>
+              <span class="wf-time">1:30</span>
+            </button>
+
+            <button type="button" class="wf-step" role="tab" aria-selected="false"
+              data-wf-video="assets/workflows/step4_loupe_vikarn.mp4"
+              data-wf-poster="assets/workflows/step4_loupe_vikarn.webp"
+              data-wf-label="Step 4 / 7 &middot; Deep Zoom Khesra 2255, Snap &amp; Vikarn">
+              <span class="wf-num">04</span>
+              <span>
+                <span class="wf-title">Precision Loupe, Snap &amp; Vikarn</span>
+                <span class="wf-desc">Trace curved corners on Khesra 2255 with magnetic Snap closure, corner diagonals (Vikarn), and Katha/Dhur HUD.</span>
+              </span>
+              <span class="wf-time">2:15</span>
+            </button>
+
+            <button type="button" class="wf-step" role="tab" aria-selected="false"
+              data-wf-video="assets/workflows/step5_batwara_split.mp4"
+              data-wf-poster="assets/workflows/step5_batwara_split.webp"
+              data-wf-label="Step 5 / 7 &middot; Batwara Equal, Hissa &amp; Road Frontage">
+              <span class="wf-num">05</span>
+              <span>
+                <span class="wf-title">Batwara &amp; Road Frontage Split</span>
+                <span class="wf-desc">Partition plots into Equal shares, Ratio (Hissa), or Custom areas along Road Frontage with &plusmn;5&deg; tilt control.</span>
+              </span>
+              <span class="wf-time">2:55</span>
+            </button>
+
+            <button type="button" class="wf-step" role="tab" aria-selected="false"
+              data-wf-video="assets/workflows/step6_lagga_calc.mp4"
+              data-wf-poster="assets/workflows/step6_lagga_calc.webp"
+              data-wf-label="Step 6 / 7 &middot; Regional Lagga (4–9 Haath) &amp; Amin Calculators">
+              <span class="wf-num">06</span>
+              <span>
+                <span class="wf-title">Regional Lagga &amp; Amin Calculators</span>
+                <span class="wf-desc">Switch district Lagga (4.0–9.0 Haath), convert Bigha/Katha/Dhur/Decimal live, and use Heron / Rectangle tools.</span>
+              </span>
+              <span class="wf-time">3:35</span>
+            </button>
+
+            <button type="button" class="wf-step" role="tab" aria-selected="false"
+              data-wf-video="assets/workflows/step7_export_vault.mp4"
+              data-wf-poster="assets/workflows/step7_export_vault.webp"
+              data-wf-label="Step 7 / 7 &middot; Najari Naksha PDF, .bhumetric &amp; Vault Backup">
+              <span class="wf-num">07</span>
+              <span>
+                <span class="wf-title">Najari Naksha PDF &amp; Backup Vault</span>
+                <span class="wf-desc">Export Najari PDFs, CSV/GeoJSON, WhatsApp .bhumetric bundles, and Full/Lightweight .bhumetricbackup files.</span>
+              </span>
+              <span class="wf-time">4:05</span>
+            </button>
+          </div>
+
+          <div class="workflow-stage">
+            <div class="wf-phone-bezel">
+              <div class="wf-video-wrap">
+                <video id="tourVideo" autoplay loop muted playsinline preload="metadata" poster="assets/workflows/step1_pdf_contrast.webp">
+                  <source src="assets/workflows/step1_pdf_contrast.mp4" type="video/mp4" />
+                </video>
+              </div>
+            </div>
+            <strong id="tourStepLabel" style="font-size: 0.88rem; color: var(--indigo); text-align: center;">Step 1 / 7 &middot; Open Naksha PDF &amp; Boost Sunlight Contrast</strong>
+            <div class="wf-controls">
+              <button type="button" class="wf-pill-btn" id="tourPlayToggle">Pause</button>
+              <button type="button" class="wf-pill-btn" id="tourNextStep">Next Step &rarr;</button>
+              <a class="wf-pill-btn" href="https://www.youtube.com/@BhuMetric" target="_blank" rel="noopener">Watch Full Walkthrough on YouTube &nearr;</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -498,12 +593,13 @@
         <div class="release-head">
           <div class="release-title">
             <h2>Releases &amp; Signed Android Builds</h2>
-            <span class="status-tag live">Indus Live: v1.0.0</span>
-            <span class="status-tag github">GitHub Signed APK: v1.0.2</span>
+            <span class="status-tag live">Indus Live: com.bhumetric.app</span>
+            <span class="status-tag github">GitHub Signed APK: v1.0.3 (vc4)</span>
           </div>
           <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-            <a class="btn btn-emerald btn-sm" href="releases.html">Open Release Hub &rarr;</a>
-            <a class="btn btn-secondary btn-sm" href="changelog.html">Filterable Changelog</a>
+            <a class="btn btn-emerald btn-sm" href="release-v1.0.3.html">v1.0.3 Release Notes &rarr;</a>
+            <a class="btn btn-secondary btn-sm" href="releases.html">All Releases &amp; Checksums</a>
+            <a class="btn btn-secondary btn-sm" href="changelog.html">Changelog</a>
           </div>
         </div>
         <p style="color: var(--text-muted); font-size: 0.94rem;">
@@ -512,6 +608,40 @@
         <div class="sha-box">
           <span class="sha-text"><strong>Signing Cert SHA-256:</strong> b417f28df2d960942a2f5bc35f5081a09d094a28c7d10be6554a1e82cbc4538f</span>
           <button type="button" class="copy-btn" data-copy-text="b417f28df2d960942a2f5bc35f5081a09d094a28c7d10be6554a1e82cbc4538f">Copy Cert Hash</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- @BHUMETRIC YOUTUBE SHOWCASE THEATER -->
+    <section class="section shell" id="video-hub">
+      <div class="video-hub-banner">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
+          <div>
+            <span class="eyebrow" style="color: #6ee7b7; background: rgba(255,255,255,0.1); border: 1px solid rgba(110,231,183,0.35);">Official Video Academy &middot; @BhuMetric</span>
+            <h2 class="section-title" style="margin-top: 8px; margin-bottom: 6px;">Hindi Field Tutorials &amp; Complete App Walkthroughs</h2>
+            <p style="color: #d1fae5; max-width: 720px; font-size: 0.94rem;">Step-by-step demonstrations in Hindi &amp; Hinglish covering 16&quot; = 1 Mile Bhu-Naksha measurement, tilted paper photo straightening, road-frontage Batwara, Bihar Lagga units, and `.bhumetricbackup` safety.</p>
+          </div>
+          <a class="btn btn-indus" href="https://www.youtube.com/@BhuMetric" target="_blank" rel="noopener">Open @BhuMetric on YouTube &nearr;</a>
+        </div>
+        <div class="video-cards-grid">
+          <div class="video-pillar-card">
+            <span class="vtag">Walkthrough I &middot; Naksha PDF</span>
+            <h3>10-Second Bhu-Naksha Measure</h3>
+            <p>PDF open, Sunlight Contrast outdoors, 16&quot;=1 Mile lock, Loupe corner snap &amp; Vikarn check.</p>
+            <button type="button" class="wf-pill-btn" style="margin-top: 10px;" data-jump-step="2">Preview Scale Step &uarr;</button>
+          </div>
+          <div class="video-pillar-card">
+            <span class="vtag">Walkthrough II &middot; Photo + Batwara</span>
+            <h3>Crooked Photo &amp; Road Frontage Split</h3>
+            <p>Rect Crop, 4-Corner flattening, Paper Ruler calibration, Bihar Lagga &amp; Najari Naksha PDFs.</p>
+            <button type="button" class="wf-pill-btn" style="margin-top: 10px;" data-jump-step="4">Preview Batwara Step &uarr;</button>
+          </div>
+          <div class="video-pillar-card">
+            <span class="vtag">Walkthrough III &middot; Collaboration</span>
+            <h3>WhatsApp .bhumetric &amp; Backup Vault</h3>
+            <p>Cross-Lagga safety modal on import plus 1-tap Full Vault &amp; ~50 KB lightweight backups.</p>
+            <button type="button" class="wf-pill-btn" style="margin-top: 10px;" data-jump-step="6">Preview Backup Step &uarr;</button>
+          </div>
         </div>
       </div>
     </section>
@@ -554,10 +684,10 @@
           <p>Generate client-ready Najari Naksha and Batwara PDF reports with Khata/Khesra metadata, Vikarn diagonals, and spreadsheets.</p>
           <span class="guide-link-meta">Read Report Export Guide &rarr;</span>
         </a>
-        <a class="guide-link-card" href="releases.html">
+          <a class="guide-link-card" href="releases.html">
           <span class="eyebrow">Downloads</span>
           <h3>Release Center &amp; Signed APK Checksums</h3>
-          <p>Inspect v1.0.2, v1.0.1 &amp; v1.0.0 builds, SHA-256 hashes, signing certificate verification, and GitHub Releases.</p>
+          <p>Inspect v1.0.3, v1.0.2, v1.0.1 &amp; v1.0.0 builds, SHA-256 hashes, signing certificate verification, and GitHub Releases.</p>
           <span class="guide-link-meta">Open Release Hub &rarr;</span>
         </a>
       </div>
@@ -688,6 +818,6 @@
 
   <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top">&uarr;</button>
 
-  <script src="scripts/site.js?v=2.1"></script>
+  <script src="scripts/site.js?v=3.0"></script>
 </body>
 </html>

@@ -13,7 +13,7 @@
   // 2. Bilingual EN / HI switcher (supports block-based pages + homepage data-i18n)
   const HOME_I18N = {
     en: {
-      heroBadge: 'Live on PhonePe Indus Appstore · Signed GitHub APK · 100% Offline',
+      heroBadge: 'Live on PhonePe Indus Appstore · Signed APK v1.0.3 · 100% Offline',
       heroTitle: 'Precision <span class="accent-word">Naksha &amp; Plot Area</span> Measurement in Your Pocket.',
       heroLead:
         'Built for Amins, surveyors, landowners, and civil engineers. Inspect high-DPI village Naksha PDFs, crop &amp; flatten crooked map photos, set 16&quot;/32&quot;/64&quot; = 1 Mile or paper-ruler scales, trace boundaries with a Magnifying Loupe, split via Batwara, and export Najari Naksha PDFs — 100% offline.',
@@ -33,7 +33,7 @@
       faqTitle: 'Offline Privacy, Scale Calibration &amp; Backup FAQ',
     },
     hi: {
-      heroBadge: 'PhonePe Indus Appstore व GitHub APK पर उपलब्ध · 100% ऑफलाइन',
+      heroBadge: 'PhonePe Indus Appstore व GitHub APK v1.0.3 पर उपलब्ध · 100% ऑफलाइन',
       heroTitle: 'मोबाइल से <span class="accent-word">भू-नक्शा व प्लॉट मापन</span> — बिना इंटरनेट, सटीक और आसान।',
       heroLead:
         'अमीन, सर्वेयर, किसान और जमीन मालिकों के लिए विशेष ऐप। सरकारी भू-नक्शा PDF या कागज़ की टेढ़ी फोटो को Crop व सीधा करके नापें, 16&quot;/32&quot;/64&quot; = 1 मील या कागज़ स्केल सेट करें, मैग्निफायर लूप से कोने लॉक करें, सड़क फ्रंटेज से बँटवारा करें और नजरी नक्शा PDF बनाएं — 100% ऑफलाइन।',
@@ -318,6 +318,78 @@
     });
     backBtn.addEventListener('click', function () {
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // 12. 7-Step Interactive Field Workflow Tour
+  const wfButtons = document.querySelectorAll('[data-wf-video]');
+  const wfVideo = document.getElementById('tourVideo');
+  const wfCaption = document.getElementById('tourStepLabel');
+  const wfPlayBtn = document.getElementById('tourPlayToggle');
+  const wfNextBtn = document.getElementById('tourNextStep');
+
+  if (wfButtons.length > 0 && wfVideo) {
+    let activeIdx = 0;
+
+    const selectWorkflowStep = function (idx) {
+      const target = wfButtons[idx];
+      if (!target) return;
+      activeIdx = idx;
+
+      wfButtons.forEach(function (b, i) {
+        const isCurrent = i === idx;
+        b.classList.toggle('active', isCurrent);
+        b.setAttribute('aria-selected', String(isCurrent));
+      });
+
+      const videoSrc = target.getAttribute('data-wf-video');
+      const posterSrc = target.getAttribute('data-wf-poster');
+      const stepLabel = target.getAttribute('data-wf-label') || 'Workflow Step';
+
+      if (posterSrc) wfVideo.setAttribute('poster', posterSrc);
+      if (videoSrc && wfVideo.getAttribute('src') !== videoSrc) {
+        wfVideo.setAttribute('src', videoSrc);
+        wfVideo.load();
+        const p = wfVideo.play();
+        if (p && typeof p.catch === 'function') p.catch(function () {});
+      }
+      if (wfCaption) wfCaption.textContent = stepLabel;
+      if (wfPlayBtn) wfPlayBtn.textContent = 'Pause';
+    };
+
+    wfButtons.forEach(function (btn, idx) {
+      btn.addEventListener('click', function () {
+        selectWorkflowStep(idx);
+      });
+    });
+
+    if (wfPlayBtn) {
+      wfPlayBtn.addEventListener('click', function () {
+        if (wfVideo.paused) {
+          wfVideo.play();
+          wfPlayBtn.textContent = 'Pause';
+        } else {
+          wfVideo.pause();
+          wfPlayBtn.textContent = 'Play';
+        }
+      });
+    }
+
+    if (wfNextBtn) {
+      wfNextBtn.addEventListener('click', function () {
+        selectWorkflowStep((activeIdx + 1) % wfButtons.length);
+      });
+    }
+
+    document.querySelectorAll('[data-jump-step]').forEach(function (jumpBtn) {
+      jumpBtn.addEventListener('click', function () {
+        const stepIdx = parseInt(jumpBtn.getAttribute('data-jump-step') || '0', 10);
+        if (!Number.isNaN(stepIdx)) {
+          selectWorkflowStep(stepIdx);
+          const tourSec = document.getElementById('workflow-tour');
+          if (tourSec) tourSec.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
     });
   }
 })();

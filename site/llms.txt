@@ -8,13 +8,14 @@
 - Release Hub & Checksums: https://shriramsingh.github.io/bhumetric-community/releases.html
 - GitHub Community & Issues: https://github.com/shriramsingh/bhumetric-community
 - Languages: English, Hindi (हिन्दी)
+- YouTube Walkthroughs & Tutorials (@BhuMetric): https://www.youtube.com/@BhuMetric
 - Support: dev.shriramsingh@gmail.com
 
-## Core Capabilities (v1.0.0 – v1.0.2)
-- High-DPI offline Naksha PDF viewer (60fps Skia GPU canvas + Universal SVG fallback), sunlight contrast boost, and 90-degree rotation.
-- Image prep for paper maps and screenshots: Rect Crop and 4-Corner Perspective Fix.
+## Core Capabilities (v1.0.0 – v1.0.3)
+- High-DPI offline Naksha PDF viewer (60fps Skia GPU canvas + Universal SVG fallback), sunlight contrast boost (v1.0.3 ink-sharpened matrix), 90-degree rotation, and single-tap + / - canvas zoom.
+- Image prep for paper maps and screenshots: Rect Crop, 4-Corner Perspective Fix, and verified async sandbox copy (v1.0.3).
 - Scale calibration: 16" = 1 Mile (1:3960), 32" = 1 Mile (1:1980), 64" = 1 Mile (1:990) presets, 2-Point Ruler Calibration, Paper Ruler + Scale (cm/inches), and Scale Lock.
-- Precision Magnifying Loupe (2x/3x/4x) with magnetic vertex snapping and live diagonal (Vikarn) distances.
+- Precision Magnifying Loupe (2x/3x/4x) with magnetic vertex snapping, structural corner Vikarn diagonals on curved fields, and outward-aligned edge labels.
 - Batwara plot splitting: Equal Shares, Hissa Ratio, Custom Target Area, Road Frontage priority, Cut Tilt, and Batwara Partition PDF reports.
 - Bihar & custom Lagga conversion (4.0 to 9.0 Haath; 1 Haath = 1.5 ft; 1 Dhur = (Lagga ft)^2; 20 Dhur = 1 Katha; 20 Katha = 1 Bigha; 1 Decimal = 435.6 sq.ft).
 - Offline exports & backups: Najari Naksha PDF, Annotated PNG, Excel CSV, CAD/GIS GeoJSON, WhatsApp .bhumetric project sharing (with cross-Lagga safety), and Full Vault .bhumetricbackup archives.
@@ -22,6 +23,7 @@
 ## Documentation, Release & Guide Pages
 - [Home](https://shriramsingh.github.io/bhumetric-community/)
 - [Release Hub & Signed APKs](https://shriramsingh.github.io/bhumetric-community/releases.html)
+- [v1.0.3 Release Notes](https://shriramsingh.github.io/bhumetric-community/release-v1.0.3.html)
 - [v1.0.2 Release Notes](https://shriramsingh.github.io/bhumetric-community/release-v1.0.2.html)
 - [v1.0.1 Release Notes](https://shriramsingh.github.io/bhumetric-community/release-v1.0.1.html)
 - [v1.0.0 Release Notes](https://shriramsingh.github.io/bhumetric-community/release-v1.0.0.html)
