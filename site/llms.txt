@@ -3,9 +3,8 @@
 > BhuMetric (`com.bhumetric.app`) is a 100% offline Android land measurement, Naksha PDF scale calibration, Bihar/regional Lagga area conversion, and Batwara plot partition app built by Shriram Singh.
 
 - Official Website: https://shriramsingh.github.io/bhumetric-community/
-- Download (PhonePe Indus Appstore): https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app
-- Direct Signed APK (GitHub Releases): https://github.com/shriramsingh/bhumetric-community/releases
-- Release Hub & Checksums: https://shriramsingh.github.io/bhumetric-community/releases.html
+- Official Android Download (PhonePe Indus Appstore): https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&id=com.bhumetric.app
+- Release Notes & Version History: https://shriramsingh.github.io/bhumetric-community/releases.html
 - GitHub Community & Issues: https://github.com/shriramsingh/bhumetric-community
 - Languages: English, Hindi (हिन्दी)
 - YouTube Walkthroughs & Tutorials (@BhuMetric): https://www.youtube.com/@BhuMetric
@@ -22,7 +21,7 @@
 
 ## Documentation, Release & Guide Pages
 - [Home](https://shriramsingh.github.io/bhumetric-community/)
-- [Release Hub & Signed APKs](https://shriramsingh.github.io/bhumetric-community/releases.html)
+- [Release Notes & Version History](https://shriramsingh.github.io/bhumetric-community/releases.html)
 - [v1.0.3 Release Notes](https://shriramsingh.github.io/bhumetric-community/release-v1.0.3.html)
 - [v1.0.2 Release Notes](https://shriramsingh.github.io/bhumetric-community/release-v1.0.2.html)
 - [v1.0.1 Release Notes](https://shriramsingh.github.io/bhumetric-community/release-v1.0.1.html)

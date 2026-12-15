@@ -13,13 +13,12 @@
   // 2. Bilingual EN / HI switcher (supports block-based pages + homepage data-i18n)
   const HOME_I18N = {
     en: {
-      heroBadge: 'Live on PhonePe Indus Appstore · Signed APK v1.0.3 · 100% Offline',
+      heroBadge: 'v1.0.3 Live · PhonePe Indus Appstore (~21 MB) · 100% Offline',
       heroTitle: 'Precision <span class="accent-word">Naksha &amp; Plot Area</span> Measurement in Your Pocket.',
       heroLead:
         'Built for Amins, surveyors, landowners, and civil engineers. Inspect high-DPI village Naksha PDFs, crop &amp; flatten crooked map photos, set 16&quot;/32&quot;/64&quot; = 1 Mile or paper-ruler scales, trace boundaries with a Magnifying Loupe, split via Batwara, and export Najari Naksha PDFs — 100% offline.',
-      ctaIndus: 'Download on Indus Appstore',
-      ctaApk: 'Signed APK (GitHub)',
-      ctaReleases: 'Releases &amp; Checksums',
+      ctaIndus: 'Install Free on Indus Appstore &nearr;',
+      ctaTour: 'Watch 7-Step Field Tour &rarr;',
       calcEyebrow: 'Live 64-Bit Converter',
       calcTitle: 'Interactive Bihar Lagga &amp; Land Area Calculator',
       calcSub: 'Uses the exact offline math built into BhuMetric (1 Haath = 1.5 ft, 1 Dhur = Lagga², 20 Dhur = 1 Katha, 20 Katha = 1 Bigha).',
@@ -33,13 +32,12 @@
       faqTitle: 'Offline Privacy, Scale Calibration &amp; Backup FAQ',
     },
     hi: {
-      heroBadge: 'PhonePe Indus Appstore व GitHub APK v1.0.3 पर उपलब्ध · 100% ऑफलाइन',
+      heroBadge: 'v1.0.3 लाइव · PhonePe Indus Appstore (~21 MB) · 100% ऑफलाइन',
       heroTitle: 'मोबाइल से <span class="accent-word">भू-नक्शा व प्लॉट मापन</span> — बिना इंटरनेट, सटीक और आसान।',
       heroLead:
         'अमीन, सर्वेयर, किसान और जमीन मालिकों के लिए विशेष ऐप। सरकारी भू-नक्शा PDF या कागज़ की टेढ़ी फोटो को Crop व सीधा करके नापें, 16&quot;/32&quot;/64&quot; = 1 मील या कागज़ स्केल सेट करें, मैग्निफायर लूप से कोने लॉक करें, सड़क फ्रंटेज से बँटवारा करें और नजरी नक्शा PDF बनाएं — 100% ऑफलाइन।',
-      ctaIndus: 'Indus Appstore से डाउनलोड करें',
-      ctaApk: 'Signed APK (GitHub)',
-      ctaReleases: 'रिलीज़ व SHA-256 देखें',
+      ctaIndus: 'Indus Appstore से इंस्टॉल करें &nearr;',
+      ctaTour: '7-चरण कार्यप्रणाली देखें &rarr;',
       calcEyebrow: 'लाइव 64-बिट कैलकुलेटर',
       calcTitle: 'बिहार लग्गी, बीघा, कट्ठा, धुर और डिसमिल कैलकुलेटर',
       calcSub: 'BhuMetric ऐप की सटीक गणना (1 हाथ = 1.5 फीट, 1 धुर = लग्गी², 20 धुर = 1 कट्ठा, 20 कट्ठा = 1 बीघा)।',
