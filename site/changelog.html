@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Changelog — BhuMetric: Naksha &amp; Plot Area</title>
-  <meta name="description" content="Filterable release changelog for BhuMetric (com.bhumetric.app): v1.0.2 photo crop &amp; paper-ruler scale, v1.0.1 .bhumetric WhatsApp bundles &amp; Backup Vault, and v1.0.0 launch." />
-  <meta name="keywords" content="BhuMetric changelog, BhuMetric updates, v1.0.2, .bhumetric, .bhumetricbackup, com.bhumetric.app" />
+  <meta name="description" content="Filterable release changelog for BhuMetric (com.bhumetric.app): v1.0.3 image stability, canvas zoom &amp; curved Vikarn, v1.0.2 photo crop &amp; paper-ruler scale, v1.0.1 .bhumetric WhatsApp bundles &amp; Backup Vault, and v1.0.0 launch." />
+  <meta name="keywords" content="BhuMetric changelog, BhuMetric updates, v1.0.3, v1.0.2, .bhumetric, .bhumetricbackup, com.bhumetric.app" />
   <meta name="author" content="Shriram Singh" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#022c22" />
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="BhuMetric" />
   <meta property="og:title" content="Filterable Changelog — BhuMetric" />
-  <meta property="og:description" content="Full version history of BhuMetric (com.bhumetric.app) from v1.0.0 through v1.0.2." />
+  <meta property="og:description" content="Full version history of BhuMetric (com.bhumetric.app) from v1.0.0 through v1.0.3." />
   <meta property="og:url" content="https://shriramsingh.github.io/bhumetric-community/changelog.html" />
   <meta property="og:image" content="https://shriramsingh.github.io/bhumetric-community/assets/feature_graphic.png" />
   <meta property="og:image:width" content="1024" />
@@ -22,14 +22,14 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://shriramsingh.github.io/bhumetric-community/changelog.html" />
   <meta name="twitter:title" content="Filterable Changelog — BhuMetric" />
-  <meta name="twitter:description" content="Full version history of BhuMetric (com.bhumetric.app) from v1.0.0 through v1.0.2." />
+  <meta name="twitter:description" content="Full version history of BhuMetric (com.bhumetric.app) from v1.0.0 through v1.0.3." />
   <meta name="twitter:image" content="https://shriramsingh.github.io/bhumetric-community/assets/feature_graphic.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/favicon.png" />
-  <link rel="stylesheet" href="styles/styles.css?v=2.1" />
+  <link rel="stylesheet" href="styles/styles.css?v=3.0" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -50,6 +50,7 @@
       </a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="index.html">Home</a>
+        <a href="index.html#workflow-tour">Workflow Tour</a>
         <a href="index.html#calculator">Lagga Calculator</a>
         <a href="guide.html">Guides</a>
         <a href="releases.html">Releases</a>
@@ -84,8 +85,28 @@
     <article class="release-card latest">
       <div class="release-head">
         <div class="release-title">
-          <h2>Version 1.0.2 (vc3)</h2>
+          <h2>Version 1.0.3 (vc4)</h2>
           <span class="status-tag github">Latest Signed APK</span>
+        </div>
+        <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+          <span class="meta-chip">December 15, 2026</span>
+          <a class="btn btn-secondary btn-sm" href="release-v1.0.3.html">Release Notes &amp; APK &rarr;</a>
+        </div>
+      </div>
+      <ul style="padding-left: 20px;">
+        <li data-entry-cat="map fix"><span class="tag-badge tag-fixed">Fixed</span> <strong>Verified Photo &amp; PDF Sandbox Copy:</strong> Awaits async file copy with size verification and legacy fallback, eliminating zero-byte blank-screen imports.</li>
+        <li data-entry-cat="map"><span class="tag-badge tag-new">New</span> <strong>Single-Tap <code>+ / &minus;</code> Canvas Zoom:</strong> Smooth 1.5&times; focal-clamped zoom controls on PDF and photo measurement canvases.</li>
+        <li data-entry-cat="scale map"><span class="tag-badge tag-improved">Improved</span> <strong>Curved-Plot <code>Vikarn</code> Corner Detection:</strong> Uses structural corner indices and staggered <code>V:</code> diagonal labels on multi-vertex curved plots, paired with outward-wound side pills.</li>
+        <li data-entry-cat="map"><span class="tag-badge tag-improved">Improved</span> <strong>Sunlight Contrast Ink Clarity:</strong> Sharpened color matrix darkens faint hairline numerals on scanned/faded sheets without washing out white background.</li>
+        <li data-entry-cat="fix"><span class="tag-badge tag-fixed">Fixed</span> <strong>1080p Modal &amp; Badge Polish:</strong> Compacts 4-Corner header bar so <strong>Before</strong> fits cleanly, removes Skia Snap tofu emoji, and adds safe-area insets to the layer manager.</li>
+      </ul>
+    </article>
+
+    <article class="release-card">
+      <div class="release-head">
+        <div class="release-title">
+          <h2>Version 1.0.2 (vc3)</h2>
+          <span class="status-tag live">Universal APK</span>
         </div>
         <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
           <span class="meta-chip">December 14, 2026</span>
@@ -156,6 +177,7 @@
           <h4>Releases</h4>
           <ul>
             <li><a href="releases.html">Release Hub &amp; APKs</a></li>
+            <li><a href="release-v1.0.3.html">v1.0.3 Release Notes</a></li>
             <li><a href="release-v1.0.2.html">v1.0.2 Release Notes</a></li>
             <li><a href="release-v1.0.1.html">v1.0.1 Release Notes</a></li>
             <li><a href="release-v1.0.0.html">v1.0.0 Release Notes</a></li>
@@ -187,6 +209,6 @@
     </div>
   </footer>
   <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top">&uarr;</button>
-  <script src="scripts/site.js?v=2.1"></script>
+  <script src="scripts/site.js?v=3.0"></script>
 </body>
 </html>
