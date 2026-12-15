@@ -29,7 +29,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/favicon.png" />
-  <link rel="stylesheet" href="styles/styles.css?v=3.1" />
+  <link rel="stylesheet" href="styles/styles.css?v=3.2" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -58,113 +58,173 @@
   </script>
 </head>
 <body>
+<!-- @component:header {"isHome":false,"activeNav":"guides"} -->
   <header class="site-header">
     <div class="shell nav-bar">
       <a class="brand" href="index.html">
         <img src="assets/favicon.png" alt="BhuMetric App Icon" width="36" height="36" />
-        <span>BhuMetric<span class="brand-sub">Naksha &amp; Plot Area</span></span>
+        <span>
+          <span data-i18n="brand.name">BhuMetric</span>
+          <span class="brand-sub" data-i18n="brand.subtitle">Naksha & Plot Area</span>
+        </span>
       </a>
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="index.html#calculator">Lagga Calculator</a>
-        <a href="guide.html" class="active">Guides</a>
-        <a href="releases.html">Releases</a>
-        <a href="changelog.html">Changelog</a>
-        <a href="faq.html">FAQ</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="index.html#calculator" data-i18n="nav.calculator">Lagga Calculator</a>
+        <a href="guide.html" class="active" data-i18n="nav.guides">Guides</a>
+        <a href="releases.html" data-i18n="nav.releases">Releases</a>
+        <a href="changelog.html" data-i18n="nav.changelog">Changelog</a>
+        <a href="faq.html" data-i18n="nav.faq">FAQ</a>
       </nav>
       <div class="nav-cta">
-        <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Get App</a>
-        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="hi" aria-pressed="false">&#x0939;&#x093f;</button>
+        </div>
+        <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="nav.getApp">Get App</a>
+        <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" data-i18n-attr="aria-label:nav.toggleMenuLabel">&#9776;</button>
       </div>
     </div>
   </header>
+<!-- @/component:header -->
 
   <main class="doc-shell">
     <article class="doc-card">
-      <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="index.html">Home</a> <span>/</span> <a href="guide.html">Field Guides</a> <span>/</span> <span>.bhumetric Sharing &amp; Backup Vault</span>
-      </nav>
-      <div class="doc-top">
-        <div>
-          <h1>WhatsApp .bhumetric Sharing &amp; Full Backup Vault Guide</h1>
-          <span class="meta-chip">.bhumetric &middot; .bhumetricbackup &middot; Cross-Lagga Safety</span>
+      <div data-lang-block="en">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <a href="guide.html">Field Guides</a> <span>/</span> <span>.bhumetric Sharing &amp; Backup Vault</span>
+        </nav>
+        <div class="doc-top">
+          <div>
+            <h1>WhatsApp .bhumetric Sharing &amp; Full Backup Vault Guide</h1>
+            <span class="meta-chip">.bhumetric &middot; .bhumetricbackup &middot; Cross-Lagga Safety</span>
+          </div>
         </div>
+
+        <h2>1. Share &amp; Open Editable Projects via WhatsApp (<code>.bhumetric</code>)</h2>
+        <p>Instead of sending static screenshots that cannot be edited later, tap <strong>Share &rarr; Share BhuMetric Project (<code>.bhumetric</code>)</strong>. The bundle packs the calibrated scale, plot vertices, Khata/Khesra metadata, and map sheet reference.</p>
+        <ul>
+          <li><strong>1-Tap Open:</strong> Your colleague can tap the <code>.bhumetric</code> file directly in WhatsApp, Files, or Gmail (or use <em>Share &rarr; BhuMetric</em>) to import and continue editing.</li>
+          <li><strong>Per-Project Lagga Protection:</strong> If the sender surveyed with a <code>5.5 Haath</code> Lagga and the receiver uses <code>6.5 Haath</code>, BhuMetric prompts whether to <strong>Keep Project Lagga</strong> or <strong>Switch to My Lagga</strong>&mdash;preventing silent unit mix-ups.</li>
+        </ul>
+
+        <h2>2. Full Vault vs. Lightweight Backup (<code>.bhumetricbackup</code>)</h2>
+        <p>Because BhuMetric stores zero data on remote servers, use <strong>Settings &rarr; Backup &amp; Restore Center</strong> before switching phones or resetting Android:</p>
+        <ul>
+          <li><strong>Full Vault Backup (<code>.bhumetricbackup</code>):</strong> Bundles all projects, saved village maps, PDFs, photos, and settings into one archive. Ideal before buying a new phone.</li>
+          <li><strong>Lightweight Data Backup:</strong> Saves all project math, plot coordinates, and metadata in a compact file (~50 KB) you can archive daily to WhatsApp or Google Drive.</li>
+          <li><strong>Safe Merge vs. Clean Replace:</strong> On restore, <em>Safe Merge</em> adds incoming surveys without deleting existing work on your device. Legacy <code>.landproj</code> and <code>.landbackup</code> files remain compatible.</li>
+        </ul>
       </div>
 
-      <h2>1. Share &amp; Open Editable Projects via WhatsApp (<code>.bhumetric</code>)</h2>
-      <p>Instead of sending static screenshots that cannot be edited later, tap <strong>Share &rarr; Share BhuMetric Project (<code>.bhumetric</code>)</strong>. The bundle packs the calibrated scale, plot vertices, Khata/Khesra metadata, and map sheet reference.</p>
-      <ul>
-        <li><strong>1-Tap Open:</strong> Your colleague can tap the <code>.bhumetric</code> file directly in WhatsApp, Files, or Gmail (or use <em>Share &rarr; BhuMetric</em>) to import and continue editing.</li>
-        <li><strong>Per-Project Lagga Protection:</strong> If the sender surveyed with a <code>5.5 Haath</code> Lagga and the receiver uses <code>6.5 Haath</code>, BhuMetric prompts whether to <strong>Keep Project Lagga</strong> or <strong>Switch to My Lagga</strong>—preventing silent unit mix-ups.</li>
-      </ul>
+      <div data-lang-block="hi" lang="hi" class="hidden">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">होम</a> <span>/</span> <a href="guide.html">फील्ड गाइड्स</a> <span>/</span> <span>.bhumetric शेयरिंग व बैकअप वॉल्ट</span>
+        </nav>
+        <div class="doc-top">
+          <div>
+            <h1>WhatsApp .bhumetric शेयरिंग व बैकअप वॉल्ट गाइड</h1>
+            <span class="meta-chip">.bhumetric &middot; .bhumetricbackup &middot; क्रॉस-लग्गी सुरक्षा</span>
+          </div>
+        </div>
 
-      <h2>2. Full Vault vs. Lightweight Backup (<code>.bhumetricbackup</code>)</h2>
-      <p>Because BhuMetric stores zero data on remote servers, use <strong>Settings &rarr; Backup &amp; Restore Center</strong> before switching phones or resetting Android:</p>
-      <ul>
-        <li><strong>Full Vault Backup (<code>.bhumetricbackup</code>):</strong> Bundles all projects, saved village maps, PDFs, photos, and settings into one archive. Ideal before buying a new phone.</li>
-        <li><strong>Lightweight Data Backup:</strong> Saves all project math, plot coordinates, and metadata in a compact file (~50 KB) you can archive daily to WhatsApp or Google Drive.</li>
-        <li><strong>Safe Merge vs. Clean Replace:</strong> On restore, <em>Safe Merge</em> adds incoming surveys without deleting existing work on your device. Legacy <code>.landproj</code> and <code>.landbackup</code> files remain compatible.</li>
-      </ul>
+        <h2>1. WhatsApp पर संपादन योग्य .bhumetric प्रोजेक्ट भेजें और खोलें</h2>
+        <p>सिर्फ़ फोटो भेजने के बजाय <strong>Share &rarr; Share BhuMetric Project (<code>.bhumetric</code>)</strong> दबाएँ। इस पैक में आपका स्केल, प्लॉट के सभी कोने, खाता-खेसरा और नक्शा संदर्भ सुरक्षित रहते हैं।</p>
+        <ul>
+          <li><strong>1-टैप में खुलता है:</strong> सामने वाला व्यक्ति WhatsApp या Files में सीधे <code>.bhumetric</code> फ़ाइल पर टैप करके तुरंत प्रोजेक्ट खोल और आगे नाप सकता है।</li>
+          <li><strong>प्रोजेक्ट लग्गी सुरक्षा:</strong> यदि आपकी लग्गी <code>5.5 हाथ</code> है और पाने वाले की <code>6.5 हाथ</code>, तो ऐप खोलते समय पहले पूछता है कि वे <strong>प्रोजेक्ट लग्गी रखें</strong> या <strong>अपनी लग्गी पर बदलें</strong>।</li>
+        </ul>
 
-      <h2>हिन्दी सारांश: WhatsApp शेयर और फ़ोन बदलने से पहले बैकअप</h2>
-      <div lang="hi">
-        <p><strong>BhuMetric</strong> में आप <code>.bhumetric</code> प्रोजेक्ट फ़ाइल सीधे WhatsApp पर भेज सकते हैं—सामने वाले की लग्गी अलग होने पर ऐप पहले पूछकर हिसाब सुरक्षित रखता है। नया फ़ोन लेने से पहले <strong>बैकअप और रीस्टोर केंद्र</strong> से <strong>Full Vault (<code>.bhumetricbackup</code>)</strong> या <strong>हल्का डेटा बैकअप</strong> बनाकर सुरक्षित रखें और नए फ़ोन में <strong>Safe Merge</strong> से वापस लाएं।</p>
+        <h2>2. Full Vault बनाम हल्का बैकअप (<code>.bhumetricbackup</code>)</h2>
+        <p>चूँकि BhuMetric कोई डेटा क्लाउड सर्वर पर नहीं भेजता, नया फ़ोन लेने से पहले <strong>Settings &rarr; Backup &amp; Restore Center</strong> उपयोग करें:</p>
+        <ul>
+          <li><strong>Full Vault Backup (<code>.bhumetricbackup</code>):</strong> सभी प्रोजेक्ट्स, गांव के नक्शे, PDF, फोटो और सेटिंग्स को एक फाइल में समेटता है।</li>
+          <li><strong>Lightweight Backup (~50 KB):</strong> केवल प्रोजेक्ट का हिसाब व निर्देशांक छोटी फ़ाइल में सेव करता है जिसे आप रोज़ WhatsApp या Drive पर रख सकते हैं।</li>
+          <li><strong>Safe Merge व Clean Replace:</strong> रीस्टोर करते समय <em>Safe Merge</em> आपके मौजूदा काम को मिटाए बिना नए प्रोजेक्ट जोड़ता है। पुरानी <code>.landproj</code> और <code>.landbackup</code> फ़ाइलें भी चलती हैं।</li>
+        </ul>
       </div>
 
+<!-- @component:cta-strip {"promptKey":"ctaStrips.backupGuide","mode":"store-and-releases"} -->
       <div class="cta-strip">
-        <p>Keep every Naksha survey portable and 100% under your control.</p>
+        <p data-i18n="ctaStrips.backupGuide">Keep every Naksha survey portable and 100% under your control.</p>
         <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-          <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Install on Indus Appstore &nearr;</a>
-          <a class="btn btn-secondary btn-sm" href="releases.html">Release History &rarr;</a>
+          <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="common.installIndusBtn">Install on Indus Appstore ↗</a>
+          <a class="btn btn-secondary btn-sm" href="releases.html" data-i18n="common.releaseHistoryLink">Release History →</a>
         </div>
       </div>
+<!-- @/component:cta-strip -->
     </article>
   </main>
 
+<!-- @component:footer {"isHome":false,"includeLlms":false} -->
   <footer class="site-footer">
     <div class="shell">
       <div class="footer-cols">
         <div>
           <div class="footer-brand-title">
             <img src="assets/favicon.png" alt="BhuMetric Icon" width="30" height="30" />
-            <span>BhuMetric</span>
+            <span data-i18n="brand.name">BhuMetric</span>
           </div>
-          <p class="footer-brand-desc">100% offline CAD land measurement, Naksha PDF scale calibration, Bihar Lagga converter, and Batwara partition suite for Android.</p>
+          <p class="footer-brand-desc" data-i18n="footer.description">100% offline CAD land measurement, Naksha PDF scale calibration, Bihar Lagga converter, and Batwara partition suite for Android.</p>
         </div>
         <div class="footer-col">
-          <h4>Downloads</h4>
+          <h4 data-i18n="footer.downloadsHeading">Downloads</h4>
           <ul>
-            <li><a href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Indus Appstore</a></li>
-            <li><a href="releases.html">Release History</a></li>
-            <li><a href="changelog.html">Changelog</a></li>
+            <li><a href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="footer.indusStore">PhonePe Indus Appstore</a></li>
+            <li><a href="release-v1.0.3.html" data-i18n="footer.releaseV103">v1.0.3 Release Notes</a></li>
+            <li><a href="releases.html" data-i18n="footer.releaseHistory">Release History</a></li>
+            <li><a href="changelog.html" data-i18n="footer.changelog">Changelog</a></li>
+            <li><a href="index.html#calculator" data-i18n="footer.liveCalculator">Live Lagga Calculator</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Guides</h4>
+          <h4 data-i18n="footer.guidesHeading">Guides</h4>
           <ul>
-            <li><a href="guide.html">Quick Field Guide</a></li>
-            <li><a href="bihari-bigha-katha-lagga-calculator.html">Bihar Lagga Calculator</a></li>
-            <li><a href="naksha-scale-16-inch-to-1-mile-guide.html">16&quot; = 1 Mile &amp; Paper Ruler</a></li>
-            <li><a href="najari-naksha-pdf-report-guide.html">Najari Naksha PDF</a></li>
+            <li><a href="guide.html" data-i18n="footer.quickGuide">Quick Field Guide</a></li>
+            <li><a href="bihari-bigha-katha-lagga-calculator.html" data-i18n="footer.laggaGuide">Bihar Lagga Calculator</a></li>
+            <li><a href="naksha-scale-16-inch-to-1-mile-guide.html" data-i18n="footer.scaleGuide">16&quot; = 1 Mile &amp; Paper Ruler</a></li>
+            <li><a href="batwara-land-division-guide.html" data-i18n="footer.batwaraGuide">Batwara Split Guide</a></li>
+            <li><a href="najari-naksha-pdf-report-guide.html" data-i18n="footer.najariGuide">Najari Naksha PDF & CSV</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Trust &amp; Support</h4>
+          <h4 data-i18n="footer.trustHeading">Trust & Support</h4>
           <ul>
-            <li><a href="privacy.html">Privacy Policy</a></li>
-            <li><a href="terms.html">Terms &amp; Disclaimer</a></li>
-            <li><a href="faq.html">FAQ</a></li>
-            <li><a href="contact.html">Support</a></li>
+            <li><a href="privacy.html" data-i18n="footer.privacy">Privacy Policy (Offline)</a></li>
+            <li><a href="terms.html" data-i18n="footer.terms">Terms & Disclaimer</a></li>
+            <li><a href="faq.html" data-i18n="footer.faq">Full FAQ</a></li>
+            <li><a href="contact.html" data-i18n="footer.contact">Support & Lagga Requests</a></li>
+            <li><a href="https://github.com/shriramsingh/bhumetric-community/discussions" target="_blank" rel="noopener" data-i18n="footer.discussions">Community Discussions</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 Shriram Singh &middot; BhuMetric</span>
-        <span>Support: <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a></span>
+        <span data-i18n="footer.copyright">&copy; 2026 Shriram Singh &middot; BhuMetric (All Rights Reserved)</span>
+        <span><span data-i18n="footer.supportLabel">Support:</span> <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a></span>
       </div>
     </div>
   </footer>
-  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top">&uarr;</button>
-  <script src="scripts/site.js?v=3.1"></script>
+<!-- @/component:footer -->
+<!-- @component:mobile-sticky-bar -->
+  <div class="mobile-sticky-bar">
+    <span data-i18n="stickyBar.summary">BhuMetric &middot; ~21 MB &middot; Offline</span>
+    <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="stickyBar.cta">Install on Indus ↗</a>
+  </div>
+<!-- @/component:mobile-sticky-bar -->
+<!-- @component:scripts {"includeBackToTop":true} -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top" data-i18n-attr="aria-label:common.backToTopLabel">&uarr;</button>
+  <script defer src="scripts/constants/config.js?v=3.2"></script>
+  <script defer src="scripts/core/digitUtils.js?v=3.2"></script>
+  <script defer src="scripts/core/laggaMath.js?v=3.2"></script>
+  <script defer src="scripts/locales/en.js?v=3.2"></script>
+  <script defer src="scripts/locales/hi.js?v=3.2"></script>
+  <script defer src="scripts/components/domUtils.js?v=3.2"></script>
+  <script defer src="scripts/components/I18nController.js?v=3.2"></script>
+  <script defer src="scripts/components/LaggaCalculatorWidget.js?v=3.2"></script>
+  <script defer src="scripts/components/WorkflowTourPlayer.js?v=3.2"></script>
+  <script defer src="scripts/components/MediaPreviewModal.js?v=3.2"></script>
+  <script defer src="scripts/components/InteractiveControls.js?v=3.2"></script>
+  <script defer src="scripts/main.js?v=3.2"></script>
+<!-- @/component:scripts -->
 </body>
 </html>

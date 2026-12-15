@@ -29,7 +29,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/favicon.png" />
-  <link rel="stylesheet" href="styles/styles.css?v=3.1" />
+  <link rel="stylesheet" href="styles/styles.css?v=3.2" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -62,138 +62,223 @@
   </script>
 </head>
 <body>
+<!-- @component:header {"isHome":false,"activeNav":"guides"} -->
   <header class="site-header">
     <div class="shell nav-bar">
       <a class="brand" href="index.html">
         <img src="assets/favicon.png" alt="BhuMetric App Icon" width="36" height="36" />
-        <span>BhuMetric<span class="brand-sub">Naksha &amp; Plot Area</span></span>
+        <span>
+          <span data-i18n="brand.name">BhuMetric</span>
+          <span class="brand-sub" data-i18n="brand.subtitle">Naksha & Plot Area</span>
+        </span>
       </a>
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="index.html#calculator">Lagga Calculator</a>
-        <a href="guide.html" class="active">Guides</a>
-        <a href="releases.html">Releases</a>
-        <a href="changelog.html">Changelog</a>
-        <a href="faq.html">FAQ</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="index.html#calculator" data-i18n="nav.calculator">Lagga Calculator</a>
+        <a href="guide.html" class="active" data-i18n="nav.guides">Guides</a>
+        <a href="releases.html" data-i18n="nav.releases">Releases</a>
+        <a href="changelog.html" data-i18n="nav.changelog">Changelog</a>
+        <a href="faq.html" data-i18n="nav.faq">FAQ</a>
       </nav>
       <div class="nav-cta">
-        <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Get App</a>
-        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="hi" aria-pressed="false">&#x0939;&#x093f;</button>
+        </div>
+        <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="nav.getApp">Get App</a>
+        <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" data-i18n-attr="aria-label:nav.toggleMenuLabel">&#9776;</button>
       </div>
     </div>
   </header>
+<!-- @/component:header -->
 
   <main class="doc-shell">
     <article class="doc-card">
-      <nav class="breadcrumbs" aria-label="Breadcrumb">
-        <a href="index.html">Home</a> <span>/</span> <a href="guide.html">Field Guides</a> <span>/</span> <span>Naksha Scale &amp; Photo Fix</span>
-      </nav>
-      <div class="doc-top">
-        <div>
-          <h1>16&quot; = 1 Mile Naksha Scale, Paper Ruler &amp; Photo Fix Guide</h1>
-          <span class="meta-chip">PDF Presets &middot; 2-Point Ruler &middot; Paper Ruler &middot; Magnifying Loupe</span>
+      <div data-lang-block="en">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> <span>/</span> <a href="guide.html">Field Guides</a> <span>/</span> <span>Naksha Scale &amp; Photo Fix</span>
+        </nav>
+        <div class="doc-top">
+          <div>
+            <h1>16&quot; = 1 Mile Naksha Scale, Paper Ruler &amp; Photo Fix Guide</h1>
+            <span class="meta-chip">PDF Presets &middot; 2-Point Ruler &middot; Paper Ruler &middot; Magnifying Loupe</span>
+          </div>
         </div>
+
+        <h2>1. Standard Revenue Naksha Scale Ratios</h2>
+        <p>When you open an original revenue <em>Bhu-Naksha</em> PDF inside BhuMetric, the app reads exact PDF point geometry (<code>72 points = 1 inch</code>) so you can apply standard cadastral scales in one tap:</p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Revenue Preset</th>
+                <th>Scale Ratio</th>
+                <th>1 Inch on Sheet</th>
+                <th>1 cm on Sheet</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>16&quot; = 1 Mile</strong></td><td>1 : 3,960</td><td>330 ft (5 Chains / 100.58 m)</td><td>39.60 m (129.92 ft)</td></tr>
+              <tr><td><strong>32&quot; = 1 Mile</strong></td><td>1 : 1,980</td><td>165 ft (2.5 Chains / 50.29 m)</td><td>19.80 m (64.96 ft)</td></tr>
+              <tr><td><strong>64&quot; = 1 Mile</strong></td><td>1 : 990</td><td>82.5 ft (1.25 Chains / 25.15 m)</td><td>9.90 m (32.48 ft)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><em>Reference:</em> 1 Gunther's Chain (<em>Jarib</em>) = <code>66 feet = 100 Kadi = 20.1168 meters</code>.</p>
+
+        <h2>2. Straightening Paper Photos &amp; Screenshots (No PC Scanner Needed)</h2>
+        <p>Camera photos and phone screenshots vary in zoom and angle, so BhuMetric prepares your image cleanly before measuring:</p>
+        <ul>
+          <li><strong>Rect Crop:</strong> Quickly trim status bars, gallery controls, and white borders from WhatsApp or portal screenshots.</li>
+          <li><strong>4-Corner Perspective Fix:</strong> Drag the four corner handles onto the four corners of a tilted paper map sheet and tap <strong>Flatten &amp; Measure</strong> to warp it into a flat top-down plane.</li>
+        </ul>
+
+        <h2>3. Paper Ruler + Scale &amp; 2-Point Calibration for Photos</h2>
+        <ul>
+          <li><strong>Known Side / Grid Line (2-Point Ruler):</strong> Place Point 1 and Point 2 across a known boundary or scale bar and enter its real ground distance in Feet, Meters, Inches, cm, Kadi, Haath, or Chains.</li>
+          <li><strong>Paper Ruler + Scale (v1.0.2):</strong> Photograph a printed 16&quot;/32&quot;/64&quot; = 1 Mile sheet alongside a physical ruler, mark a measured span in <strong>cm</strong> or <strong>inches</strong>, and BhuMetric computes the exact ground scale with live verification proof.</li>
+          <li><strong>Scale Lock:</strong> Keep the green <em>Scale Calibrated &checkmark;</em> lock enabled while tracing Khesra corners so panning or pinching never changes your ratio.</li>
+        </ul>
+
+        <figure class="inline-shot">
+          <img src="assets/screenshots/02_loupe_snap.webp" alt="BhuMetric Magnifying Loupe snapping onto a Khesra boundary corner" width="720" height="1280" loading="lazy" />
+          <figcaption>Zoomable Magnifier Loupe + magnetic vertex snapping + Vikarn diagonals.</figcaption>
+        </figure>
       </div>
 
-      <h2>1. Standard Revenue Naksha Scale Ratios</h2>
-      <p>When you open an original revenue <em>Bhu-Naksha</em> PDF inside BhuMetric, the app reads exact PDF point geometry (<code>72 points = 1 inch</code>) so you can apply standard cadastral scales in one tap:</p>
-      <div class="table-wrap">
-        <table class="data-table">
-          <thead>
-            <tr>
-              <th>Revenue Preset</th>
-              <th>Scale Ratio</th>
-              <th>1 Inch on Sheet</th>
-              <th>1 cm on Sheet</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td><strong>16&quot; = 1 Mile</strong></td><td>1 : 3,960</td><td>330 ft (5 Chains / 100.58 m)</td><td>39.60 m (129.92 ft)</td></tr>
-            <tr><td><strong>32&quot; = 1 Mile</strong></td><td>1 : 1,980</td><td>165 ft (2.5 Chains / 50.29 m)</td><td>19.80 m (64.96 ft)</td></tr>
-            <tr><td><strong>64&quot; = 1 Mile</strong></td><td>1 : 990</td><td>82.5 ft (1.25 Chains / 25.15 m)</td><td>9.90 m (32.48 ft)</td></tr>
-          </tbody>
-        </table>
+      <div data-lang-block="hi" lang="hi" class="hidden">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="index.html">होम</a> <span>/</span> <a href="guide.html">फील्ड गाइड्स</a> <span>/</span> <span>नक्शा पैमाना व फोटो सुधार</span>
+        </nav>
+        <div class="doc-top">
+          <div>
+            <h1>16&quot; = 1 मील नक्शा पैमाना, पेपर रूलर व फोटो सुधार गाइड</h1>
+            <span class="meta-chip">PDF प्रीसेट्स &middot; 2-बिंदु पैमाना &middot; पेपर रूलर &middot; मैग्निफाइंग लूप</span>
+          </div>
+        </div>
+
+        <h2>1. मानक राजस्व भू-नक्शा पैमाना अनुपात</h2>
+        <p>जब आप BhuMetric में ओरिजिनल <em>भू-नक्शा</em> PDF खोलते हैं, तो ऐप सटीक PDF ज्यामिति (<code>72 पॉइंट्स = 1 इंच</code>) पढ़कर एक टैप में मानक पैमाना लागू करता है:</p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>राजस्व प्रीसेट</th>
+                <th>स्केल अनुपात</th>
+                <th>शीट पर 1 इंच</th>
+                <th>शीट पर 1 सेमी</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>16&quot; = 1 मील</strong></td><td>1 : 3,960</td><td>330 फीट (5 जरीब / 100.58 मी.)</td><td>39.60 मी. (129.92 फीट)</td></tr>
+              <tr><td><strong>32&quot; = 1 मील</strong></td><td>1 : 1,980</td><td>165 फीट (2.5 जरीब / 50.29 मी.)</td><td>19.80 मी. (64.96 फीट)</td></tr>
+              <tr><td><strong>64&quot; = 1 मील</strong></td><td>1 : 990</td><td>82.5 फीट (1.25 जरीब / 25.15 मी.)</td><td>9.90 मी. (32.48 फीट)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><em>संदर्भ:</em> 1 गंटर्स जरीब (Chain) = <code>66 फीट = 100 कड़ी = 20.1168 मीटर</code>।</p>
+
+        <h2>2. कागज़ की टेढ़ी फोटो और स्क्रीनशॉट सीधा करना</h2>
+        <p>कैमरे की फोटो और स्क्रीनशॉट के कोण अलग होते हैं, इसलिए नापने से पहले ऐप छवि को तैयार करता है:</p>
+        <ul>
+          <li><strong>Rect क्रॉप:</strong> WhatsApp या सरकारी पोर्टल स्क्रीनशॉट से स्टेटस बार और खाली किनारों को काटकर साफ़ करें।</li>
+          <li><strong>4-कोने परिप्रेक्ष्य सुधार:</strong> टेढ़ी कागज़ की फोटो के चारों कोनों पर नारंगी बिंदु रखकर <strong>Flatten &amp; Measure</strong> दबाएँ और शीट को समतल करें।</li>
+        </ul>
+
+        <h2>3. फोटो के लिए पेपर रूलर और 2-बिंदु कैलिब्रेशन</h2>
+        <ul>
+          <li><strong>ज्ञात भुजा / ग्रिड (2-बिंदु पैमाना):</strong> नक्शे की किसी ज्ञात मेड़ या स्केल बार पर दो बिंदु रखकर उसकी असली लंबाई फीट, मीटर, इंच, सेमी, कड़ी, हाथ या जरीब में डालें।</li>
+          <li><strong>पेपर रूलर + स्केल (v1.0.2):</strong> प्रिंटेड 16&quot;/32&quot;/64&quot; = 1 मील नक्शे के साथ असली स्केल (सेमी या इंच) की फोटो लें और मापी गई दूरी चुनें—ऐप तुरंत जमीन स्केल लॉक कर देता है।</li>
+          <li><strong>Scale Lock:</strong> खेसरा नापते समय हरा <em>Scale Calibrated ✓</em> लॉक चालू रखें।</li>
+        </ul>
+
+        <figure class="inline-shot">
+          <img src="assets/screenshots/02_loupe_snap.webp" alt="BhuMetric मैग्निफाइंग लूप खेसरा कोने पर स्नैप" width="720" height="1280" loading="lazy" />
+          <figcaption>मैग्निफाइंग लूप + चुंबकीय कोना स्नैप + विकर्ण मापन।</figcaption>
+        </figure>
       </div>
-      <p><em>Reference:</em> 1 Gunther's Chain (<em>Jarib</em>) = <code>66 feet = 100 Kadi = 20.1168 meters</code>.</p>
 
-      <h2>2. Straightening Paper Photos &amp; Screenshots (No PC Scanner Needed)</h2>
-      <p>Camera photos and phone screenshots vary in zoom and angle, so BhuMetric prepares your image cleanly before measuring:</p>
-      <ul>
-        <li><strong>Rect Crop:</strong> Quickly trim status bars, gallery controls, and white borders from WhatsApp or portal screenshots.</li>
-        <li><strong>4-Corner Perspective Fix:</strong> Drag the four corner handles onto the four corners of a tilted paper map sheet and tap <strong>Flatten &amp; Measure</strong> to warp it into a flat top-down plane.</li>
-      </ul>
-
-      <h2>3. Paper Ruler + Scale &amp; 2-Point Calibration for Photos</h2>
-      <ul>
-        <li><strong>Known Side / Grid Line (2-Point Ruler):</strong> Place Point 1 and Point 2 across a known boundary or scale bar and enter its real ground distance in Feet, Meters, Inches, cm, Kadi, Haath, or Chains.</li>
-        <li><strong>Paper Ruler + Scale (v1.0.2):</strong> Photograph a printed 16&quot;/32&quot;/64&quot; = 1 Mile sheet alongside a physical ruler, mark a measured span in <strong>cm</strong> or <strong>inches</strong>, and BhuMetric computes the exact ground scale with live verification proof.</li>
-        <li><strong>Scale Lock:</strong> Keep the green <em>Scale Calibrated &checkmark;</em> lock enabled while tracing Khesra corners so panning or pinching never changes your ratio.</li>
-      </ul>
-
-      <figure class="inline-shot">
-        <img src="assets/screenshots/02_loupe_snap.webp" alt="BhuMetric Magnifying Loupe snapping onto a Khesra boundary corner" width="720" height="1280" loading="lazy" />
-        <figcaption>Zoomable Magnifier Loupe + magnetic vertex snapping + Vikarn diagonals.</figcaption>
-      </figure>
-
-      <h2>हिन्दी सारांश: सरकारी भू-नक्शा PDF व टेढ़ी फोटो को मोबाइल से कैसे नापें?</h2>
-      <div lang="hi">
-        <p>अगर आपके पास <strong>ओरिजिनल राजस्व PDF</strong> है, तो <strong>16&quot; = 1 मील (1:3960)</strong>, <strong>32&quot;</strong> या <strong>64&quot;</strong> प्रीसेट एक टैप में चुनें। यदि आप कागज़ के नक्शे की फ़ोटो ले रहे हैं, तो पहले <strong>4-कोने परिप्रेक्ष्य सुधार</strong> से फ़ोटो सीधी करें और फिर <strong>2-बिंदु पैमाना</strong> या <strong>कागज़ स्केल (सेमी/इंच)</strong> से पैमाना लॉक करें। इसके बाद <strong>मैग्निफाइंग लूप</strong> और <strong>विकर्ण (Vikarn)</strong> से बिल्कुल सटीक माप निकालें।</p>
-      </div>
-
+<!-- @component:cta-strip {"promptKey":"ctaStrips.scaleGuide","mode":"store-and-releases"} -->
       <div class="cta-strip">
-        <p>Measure PDFs &amp; paper map photos sharply offline with Skia High-DPI canvas.</p>
+        <p data-i18n="ctaStrips.scaleGuide">Measure PDFs &amp; paper map photos sharply offline with Skia High-DPI canvas.</p>
         <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-          <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Install on Indus Appstore &nearr;</a>
-          <a class="btn btn-secondary btn-sm" href="releases.html">Release History &rarr;</a>
+          <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="common.installIndusBtn">Install on Indus Appstore ↗</a>
+          <a class="btn btn-secondary btn-sm" href="releases.html" data-i18n="common.releaseHistoryLink">Release History →</a>
         </div>
       </div>
+<!-- @/component:cta-strip -->
     </article>
   </main>
 
+<!-- @component:footer {"isHome":false,"includeLlms":false} -->
   <footer class="site-footer">
     <div class="shell">
       <div class="footer-cols">
         <div>
           <div class="footer-brand-title">
             <img src="assets/favicon.png" alt="BhuMetric Icon" width="30" height="30" />
-            <span>BhuMetric</span>
+            <span data-i18n="brand.name">BhuMetric</span>
           </div>
-          <p class="footer-brand-desc">100% offline CAD land measurement, Naksha PDF scale calibration, Bihar Lagga converter, and Batwara partition suite for Android.</p>
+          <p class="footer-brand-desc" data-i18n="footer.description">100% offline CAD land measurement, Naksha PDF scale calibration, Bihar Lagga converter, and Batwara partition suite for Android.</p>
         </div>
         <div class="footer-col">
-          <h4>Downloads</h4>
+          <h4 data-i18n="footer.downloadsHeading">Downloads</h4>
           <ul>
-            <li><a href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Indus Appstore</a></li>
-            <li><a href="releases.html">Release History</a></li>
-            <li><a href="changelog.html">Changelog</a></li>
+            <li><a href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="footer.indusStore">PhonePe Indus Appstore</a></li>
+            <li><a href="release-v1.0.3.html" data-i18n="footer.releaseV103">v1.0.3 Release Notes</a></li>
+            <li><a href="releases.html" data-i18n="footer.releaseHistory">Release History</a></li>
+            <li><a href="changelog.html" data-i18n="footer.changelog">Changelog</a></li>
+            <li><a href="index.html#calculator" data-i18n="footer.liveCalculator">Live Lagga Calculator</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Guides</h4>
+          <h4 data-i18n="footer.guidesHeading">Guides</h4>
           <ul>
-            <li><a href="guide.html">Quick Field Guide</a></li>
-            <li><a href="bihari-bigha-katha-lagga-calculator.html">Bihar Lagga Calculator</a></li>
-            <li><a href="batwara-land-division-guide.html">Batwara Split Guide</a></li>
-            <li><a href="najari-naksha-pdf-report-guide.html">Najari Naksha PDF</a></li>
+            <li><a href="guide.html" data-i18n="footer.quickGuide">Quick Field Guide</a></li>
+            <li><a href="bihari-bigha-katha-lagga-calculator.html" data-i18n="footer.laggaGuide">Bihar Lagga Calculator</a></li>
+            <li><a href="naksha-scale-16-inch-to-1-mile-guide.html" data-i18n="footer.scaleGuide">16&quot; = 1 Mile &amp; Paper Ruler</a></li>
+            <li><a href="batwara-land-division-guide.html" data-i18n="footer.batwaraGuide">Batwara Split Guide</a></li>
+            <li><a href="najari-naksha-pdf-report-guide.html" data-i18n="footer.najariGuide">Najari Naksha PDF & CSV</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Trust &amp; Support</h4>
+          <h4 data-i18n="footer.trustHeading">Trust & Support</h4>
           <ul>
-            <li><a href="privacy.html">Privacy Policy</a></li>
-            <li><a href="terms.html">Terms &amp; Disclaimer</a></li>
-            <li><a href="faq.html">FAQ</a></li>
-            <li><a href="contact.html">Support</a></li>
+            <li><a href="privacy.html" data-i18n="footer.privacy">Privacy Policy (Offline)</a></li>
+            <li><a href="terms.html" data-i18n="footer.terms">Terms & Disclaimer</a></li>
+            <li><a href="faq.html" data-i18n="footer.faq">Full FAQ</a></li>
+            <li><a href="contact.html" data-i18n="footer.contact">Support & Lagga Requests</a></li>
+            <li><a href="https://github.com/shriramsingh/bhumetric-community/discussions" target="_blank" rel="noopener" data-i18n="footer.discussions">Community Discussions</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 Shriram Singh &middot; BhuMetric</span>
-        <span>Support: <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a></span>
+        <span data-i18n="footer.copyright">&copy; 2026 Shriram Singh &middot; BhuMetric (All Rights Reserved)</span>
+        <span><span data-i18n="footer.supportLabel">Support:</span> <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a></span>
       </div>
     </div>
   </footer>
-  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top">&uarr;</button>
-  <script src="scripts/site.js?v=3.1"></script>
+<!-- @/component:footer -->
+<!-- @component:mobile-sticky-bar -->
+  <div class="mobile-sticky-bar">
+    <span data-i18n="stickyBar.summary">BhuMetric &middot; ~21 MB &middot; Offline</span>
+    <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="stickyBar.cta">Install on Indus ↗</a>
+  </div>
+<!-- @/component:mobile-sticky-bar -->
+<!-- @component:scripts {"includeBackToTop":true} -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top" data-i18n-attr="aria-label:common.backToTopLabel">&uarr;</button>
+  <script defer src="scripts/constants/config.js?v=3.2"></script>
+  <script defer src="scripts/core/digitUtils.js?v=3.2"></script>
+  <script defer src="scripts/core/laggaMath.js?v=3.2"></script>
+  <script defer src="scripts/locales/en.js?v=3.2"></script>
+  <script defer src="scripts/locales/hi.js?v=3.2"></script>
+  <script defer src="scripts/components/domUtils.js?v=3.2"></script>
+  <script defer src="scripts/components/I18nController.js?v=3.2"></script>
+  <script defer src="scripts/components/LaggaCalculatorWidget.js?v=3.2"></script>
+  <script defer src="scripts/components/WorkflowTourPlayer.js?v=3.2"></script>
+  <script defer src="scripts/components/MediaPreviewModal.js?v=3.2"></script>
+  <script defer src="scripts/components/InteractiveControls.js?v=3.2"></script>
+  <script defer src="scripts/main.js?v=3.2"></script>
+<!-- @/component:scripts -->
 </body>
 </html>

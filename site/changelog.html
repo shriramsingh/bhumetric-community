@@ -29,7 +29,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/favicon.png" />
-  <link rel="stylesheet" href="styles/styles.css?v=3.1" />
+  <link rel="stylesheet" href="styles/styles.css?v=3.2" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -42,173 +42,301 @@
   </script>
 </head>
 <body>
+<!-- @component:header {"isHome":false,"activeNav":"changelog"} -->
   <header class="site-header">
     <div class="shell nav-bar">
       <a class="brand" href="index.html">
         <img src="assets/favicon.png" alt="BhuMetric App Icon" width="36" height="36" />
-        <span>BhuMetric<span class="brand-sub">Naksha &amp; Plot Area</span></span>
+        <span>
+          <span data-i18n="brand.name">BhuMetric</span>
+          <span class="brand-sub" data-i18n="brand.subtitle">Naksha & Plot Area</span>
+        </span>
       </a>
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="index.html#workflow-tour">Workflow Tour</a>
-        <a href="index.html#calculator">Lagga Calculator</a>
-        <a href="guide.html">Guides</a>
-        <a href="releases.html">Releases</a>
-        <a href="changelog.html" class="active">Changelog</a>
-        <a href="faq.html">FAQ</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="index.html#calculator" data-i18n="nav.calculator">Lagga Calculator</a>
+        <a href="guide.html" data-i18n="nav.guides">Guides</a>
+        <a href="releases.html" data-i18n="nav.releases">Releases</a>
+        <a href="changelog.html" class="active" data-i18n="nav.changelog">Changelog</a>
+        <a href="faq.html" data-i18n="nav.faq">FAQ</a>
       </nav>
       <div class="nav-cta">
-        <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Get App</a>
-        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="hi" aria-pressed="false">&#x0939;&#x093f;</button>
+        </div>
+        <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="nav.getApp">Get App</a>
+        <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" data-i18n-attr="aria-label:nav.toggleMenuLabel">&#9776;</button>
       </div>
     </div>
   </header>
+<!-- @/component:header -->
 
   <main class="doc-shell" style="max-width: 980px;">
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="index.html">Home</a> <span>/</span> <span>Changelog</span>
-    </nav>
-    <div class="section-header">
-      <span class="eyebrow">Release History</span>
-      <h1 class="section-title">BhuMetric Well-Managed Changelog</h1>
-      <p class="section-sub">Filter updates by workflow area or open dedicated release pages with store distribution details.</p>
+    <div data-lang-block="en">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span>Changelog</span>
+      </nav>
+      <div class="section-header">
+        <span class="eyebrow">Release History</span>
+        <h1 class="section-title">BhuMetric Well-Managed Changelog</h1>
+        <p class="section-sub">Filter updates by workflow area or open dedicated release pages with store distribution details.</p>
+      </div>
+    </div>
+
+    <div data-lang-block="hi" lang="hi" class="hidden">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <a href="index.html">होम</a> <span>/</span> <span>बदलाव सूची</span>
+      </nav>
+      <div class="section-header">
+        <span class="eyebrow">संस्करण इतिहास</span>
+        <h1 class="section-title">BhuMetric संपूर्ण बदलाव सूची (Changelog)</h1>
+        <p class="section-sub">कार्यप्रणाली श्रेणी के अनुसार अपडेट फ़िल्टर करें या किसी भी संस्करण के विस्तृत नोट्स पढ़ें।</p>
+      </div>
     </div>
 
     <div class="filter-pills" role="group" aria-label="Filter changelog by category">
-      <button type="button" class="filter-pill active" data-filter-cat="all">All Updates</button>
-      <button type="button" class="filter-pill" data-filter-cat="map">Map &amp; Photos</button>
-      <button type="button" class="filter-pill" data-filter-cat="scale">Scale &amp; Units</button>
-      <button type="button" class="filter-pill" data-filter-cat="share">Sharing &amp; Vault</button>
-      <button type="button" class="filter-pill" data-filter-cat="fix">Fixes &amp; Privacy</button>
+      <button type="button" class="filter-pill active" data-filter-cat="all" data-i18n="pages.changelogFilterAll">All Updates</button>
+      <button type="button" class="filter-pill" data-filter-cat="map" data-i18n="pages.changelogFilterMap">Map &amp; Photos</button>
+      <button type="button" class="filter-pill" data-filter-cat="scale" data-i18n="pages.changelogFilterScale">Scale &amp; Units</button>
+      <button type="button" class="filter-pill" data-filter-cat="share" data-i18n="pages.changelogFilterShare">Sharing &amp; Vault</button>
+      <button type="button" class="filter-pill" data-filter-cat="fix" data-i18n="pages.changelogFilterFix">Fixes &amp; Privacy</button>
     </div>
 
-    <article class="release-card latest">
-      <div class="release-head">
-        <div class="release-title">
-          <h2>Version 1.0.3 (vc4)</h2>
-          <span class="status-tag live">Latest Release</span>
+    <section data-lang-block="en">
+      <article class="release-card latest">
+        <div class="release-head">
+          <div class="release-title">
+            <h2>Version 1.0.3 (vc4)</h2>
+            <span class="status-tag live">Latest Release</span>
+          </div>
+          <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+            <span class="meta-chip">December 15, 2026</span>
+            <a class="btn btn-secondary btn-sm" href="release-v1.0.3.html">v1.0.3 Release Notes &rarr;</a>
+          </div>
         </div>
-        <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
-          <span class="meta-chip">December 15, 2026</span>
-          <a class="btn btn-secondary btn-sm" href="release-v1.0.3.html">v1.0.3 Release Notes &rarr;</a>
-        </div>
-      </div>
-      <ul style="padding-left: 20px;">
-        <li data-entry-cat="map fix"><span class="tag-badge tag-fixed">Fixed</span> <strong>Verified Photo &amp; PDF Sandbox Copy:</strong> Awaits async file copy with size verification and legacy fallback, eliminating zero-byte blank-screen imports.</li>
-        <li data-entry-cat="map"><span class="tag-badge tag-new">New</span> <strong>Single-Tap <code>+ / &minus;</code> Canvas Zoom:</strong> Smooth 1.5&times; focal-clamped zoom controls on PDF and photo measurement canvases.</li>
-        <li data-entry-cat="scale map"><span class="tag-badge tag-improved">Improved</span> <strong>Curved-Plot <code>Vikarn</code> Corner Detection:</strong> Uses structural corner indices and staggered <code>V:</code> diagonal labels on multi-vertex curved plots, paired with outward-wound side pills.</li>
-        <li data-entry-cat="map"><span class="tag-badge tag-improved">Improved</span> <strong>Sunlight Contrast Ink Clarity:</strong> Sharpened color matrix darkens faint hairline numerals on scanned/faded sheets without washing out white background.</li>
-        <li data-entry-cat="fix"><span class="tag-badge tag-fixed">Fixed</span> <strong>1080p Modal &amp; Badge Polish:</strong> Compacts 4-Corner header bar so <strong>Before</strong> fits cleanly, removes Skia Snap tofu emoji, and adds safe-area insets to the layer manager.</li>
-      </ul>
-    </article>
+        <ul style="padding-left: 20px;">
+          <li data-entry-cat="map fix"><span class="tag-badge tag-fixed">Fixed</span> <strong>Verified Photo &amp; PDF Sandbox Copy:</strong> Awaits async file copy with size verification and legacy fallback, eliminating zero-byte blank-screen imports.</li>
+          <li data-entry-cat="map"><span class="tag-badge tag-new">New</span> <strong>Single-Tap <code>+ / &minus;</code> Canvas Zoom:</strong> Smooth 1.5&times; focal-clamped zoom controls on PDF and photo measurement canvases.</li>
+          <li data-entry-cat="scale map"><span class="tag-badge tag-improved">Improved</span> <strong>Curved-Plot <code>Vikarn</code> Corner Detection:</strong> Uses structural corner indices and staggered <code>V:</code> diagonal labels on multi-vertex curved plots, paired with outward-wound side pills.</li>
+          <li data-entry-cat="map"><span class="tag-badge tag-improved">Improved</span> <strong>Sunlight Contrast Ink Clarity:</strong> Sharpened color matrix darkens faint hairline numerals on scanned/faded sheets without washing out white background.</li>
+          <li data-entry-cat="fix"><span class="tag-badge tag-fixed">Fixed</span> <strong>1080p Modal &amp; Badge Polish:</strong> Compacts 4-Corner header bar so <strong>Before</strong> fits cleanly, removes Skia Snap tofu emoji, and adds safe-area insets to the layer manager.</li>
+        </ul>
+      </article>
 
-    <article class="release-card">
-      <div class="release-head">
-        <div class="release-title">
-          <h2>Version 1.0.2 (vc3)</h2>
-          <span class="status-tag live">Universal APK</span>
+      <article class="release-card">
+        <div class="release-head">
+          <div class="release-title">
+            <h2>Version 1.0.2 (vc3)</h2>
+            <span class="status-tag live">Store Release</span>
+          </div>
+          <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+            <span class="meta-chip">December 14, 2026</span>
+            <a class="btn btn-secondary btn-sm" href="release-v1.0.2.html">v1.0.2 Release Notes &rarr;</a>
+          </div>
         </div>
-        <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
-          <span class="meta-chip">December 14, 2026</span>
-          <a class="btn btn-secondary btn-sm" href="release-v1.0.2.html">v1.0.2 Release Notes &rarr;</a>
-        </div>
-      </div>
-      <ul style="padding-left: 20px;">
-        <li data-entry-cat="map"><span class="tag-badge tag-new">New</span> <strong>Rect Crop &amp; Re-Crop Guardrails:</strong> Rectangular photo/screenshot crop alongside 4-corner perspective flattening with safe state reset warnings.</li>
-        <li data-entry-cat="scale"><span class="tag-badge tag-new">New</span> <strong>Paper Ruler + Scale Calibration:</strong> Calibrate physical printed map photos using cm or inches against <code>16&quot; / 32&quot; / 64&quot; = 1 Mile</code> ratios with live ground proof.</li>
-        <li data-entry-cat="map"><span class="tag-badge tag-new">New</span> <strong>Guided Photo Capture Tips:</strong> Interactive photo capture guide modal preventing skewed/cropped mobile captures.</li>
-        <li data-entry-cat="scale fix"><span class="tag-badge tag-improved">Improved</span> <strong>Strict MediaBox Scale Guard:</strong> Disables PDF-only ratio presets on unverified raster photos to enforce zero-fabrication scale accuracy.</li>
-        <li data-entry-cat="fix"><span class="tag-badge tag-security">Privacy</span> <strong>Hardened Android Permissions:</strong> Explicitly blocks <code>READ_MEDIA_IMAGES</code>/<code>VIDEO</code> broad scans in favor of system picker + optional offline camera capture.</li>
-        <li data-entry-cat="share fix"><span class="tag-badge tag-fixed">Fixed</span> <strong>Image Compass Exports &amp; CPU Fallback:</strong> Preserves North headings in CSV/GeoJSON exports for photo sheets and ensures reliable JPEG/PNG warp encoding.</li>
-      </ul>
-    </article>
+        <ul style="padding-left: 20px;">
+          <li data-entry-cat="map"><span class="tag-badge tag-new">New</span> <strong>Rect Crop &amp; Re-Crop Guardrails:</strong> Rectangular photo/screenshot crop alongside 4-corner perspective flattening with safe state reset warnings.</li>
+          <li data-entry-cat="scale"><span class="tag-badge tag-new">New</span> <strong>Paper Ruler + Scale Calibration:</strong> Calibrate physical printed map photos using cm or inches against <code>16&quot; / 32&quot; / 64&quot; = 1 Mile</code> ratios with live ground proof.</li>
+          <li data-entry-cat="map"><span class="tag-badge tag-new">New</span> <strong>Guided Photo Capture Tips:</strong> Interactive photo capture guide modal preventing skewed/cropped mobile captures.</li>
+          <li data-entry-cat="scale fix"><span class="tag-badge tag-improved">Improved</span> <strong>Strict MediaBox Scale Guard:</strong> Disables PDF-only ratio presets on unverified raster photos to enforce zero-fabrication scale accuracy.</li>
+          <li data-entry-cat="fix"><span class="tag-badge tag-security">Privacy</span> <strong>Hardened Android Permissions:</strong> Explicitly blocks <code>READ_MEDIA_IMAGES</code>/<code>VIDEO</code> broad scans in favor of system picker + optional offline camera capture.</li>
+          <li data-entry-cat="share fix"><span class="tag-badge tag-fixed">Fixed</span> <strong>Image Compass Exports &amp; CPU Fallback:</strong> Preserves North headings in CSV/GeoJSON exports for photo sheets and ensures reliable JPEG/PNG warp encoding.</li>
+        </ul>
+      </article>
 
-    <article class="release-card">
-      <div class="release-head">
-        <div class="release-title">
-          <h2>Version 1.0.1 (vc2)</h2>
-          <span class="status-tag github">Universal APK</span>
+      <article class="release-card">
+        <div class="release-head">
+          <div class="release-title">
+            <h2>Version 1.0.1 (vc2)</h2>
+            <span class="status-tag github">Release Archive</span>
+          </div>
+          <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+            <span class="meta-chip">December 8, 2026</span>
+            <a class="btn btn-secondary btn-sm" href="release-v1.0.1.html">v1.0.1 Release Notes &rarr;</a>
+          </div>
         </div>
-        <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
-          <span class="meta-chip">December 8, 2026</span>
-          <a class="btn btn-secondary btn-sm" href="release-v1.0.1.html">v1.0.1 Release Notes &rarr;</a>
-        </div>
-      </div>
-      <ul style="padding-left: 20px;">
-        <li data-entry-cat="share"><span class="tag-badge tag-new">New</span> <strong>Branded <code>.bhumetric</code> &amp; WhatsApp Share:</strong> Share and open self-contained projects directly via WhatsApp, Files, and Gmail (legacy <code>.landproj</code> supported).</li>
-        <li data-entry-cat="share"><span class="tag-badge tag-new">New</span> <strong>Backup &amp; Restore Center:</strong> Full Vault (<code>.bhumetricbackup</code>) and Lightweight Data Backup with <em>Safe Merge</em> and <em>Clean Replace</em> modes.</li>
-        <li data-entry-cat="scale"><span class="tag-badge tag-improved">Improved</span> <strong>Per-Project Lagga Protection:</strong> Cross-Lagga modal lets recipients keep the survey's Lagga or switch to their local preset safely.</li>
-        <li data-entry-cat="share"><span class="tag-badge tag-new">New</span> <strong>CSV, GeoJSON &amp; Downloads Exports:</strong> Export Excel spreadsheets (<code>.csv</code>), CAD coordinates (<code>.geojson</code>), PNGs, and Najari Naksha PDFs.</li>
-        <li data-entry-cat="fix"><span class="tag-badge tag-fixed">Fixed</span> <strong>Session Isolation &amp; MIUI Clipping:</strong> Resets scale/dirty state cleanly across sheets and resolves text clipping on Redmi/Xiaomi devices.</li>
-      </ul>
-    </article>
+        <ul style="padding-left: 20px;">
+          <li data-entry-cat="share"><span class="tag-badge tag-new">New</span> <strong>Branded <code>.bhumetric</code> &amp; WhatsApp Share:</strong> Share and open self-contained projects directly via WhatsApp, Files, and Gmail (legacy <code>.landproj</code> supported).</li>
+          <li data-entry-cat="share"><span class="tag-badge tag-new">New</span> <strong>Backup &amp; Restore Center:</strong> Full Vault (<code>.bhumetricbackup</code>) and Lightweight Data Backup with <em>Safe Merge</em> and <em>Clean Replace</em> modes.</li>
+          <li data-entry-cat="scale"><span class="tag-badge tag-improved">Improved</span> <strong>Per-Project Lagga Protection:</strong> Cross-Lagga modal lets recipients keep the survey's Lagga or switch to their local preset safely.</li>
+          <li data-entry-cat="share"><span class="tag-badge tag-new">New</span> <strong>CSV, GeoJSON &amp; Downloads Exports:</strong> Export Excel spreadsheets (<code>.csv</code>), CAD coordinates (<code>.geojson</code>), PNGs, and Najari Naksha PDFs.</li>
+          <li data-entry-cat="fix"><span class="tag-badge tag-fixed">Fixed</span> <strong>Session Isolation &amp; MIUI Clipping:</strong> Resets scale/dirty state cleanly across sheets and resolves text clipping on Redmi/Xiaomi devices.</li>
+        </ul>
+      </article>
 
-    <article class="release-card">
-      <div class="release-head">
-        <div class="release-title">
-          <h2>Version 1.0.0 (vc1)</h2>
-          <span class="status-tag live">Indus Store Launch</span>
+      <article class="release-card">
+        <div class="release-head">
+          <div class="release-title">
+            <h2>Version 1.0.0 (vc1)</h2>
+            <span class="status-tag live">Indus Store Launch</span>
+          </div>
+          <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+            <span class="meta-chip">December 5, 2026</span>
+            <a class="btn btn-secondary btn-sm" href="release-v1.0.0.html">v1.0.0 Release Notes &rarr;</a>
+          </div>
         </div>
-        <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
-          <span class="meta-chip">December 5, 2026</span>
-          <a class="btn btn-secondary btn-sm" href="release-v1.0.0.html">v1.0.0 Release Notes &rarr;</a>
+        <ul style="padding-left: 20px;">
+          <li data-entry-cat="map"><span class="tag-badge tag-new">New</span> <strong>High-DPI Naksha Canvas:</strong> Dual Skia GPU &amp; Universal SVG fallback engine, sunlight contrast boost, 90&deg; rotation, and 4-corner perspective fix.</li>
+          <li data-entry-cat="map"><span class="tag-badge tag-new">New</span> <strong>Precision Loupe &amp; Vikarn:</strong> 2.5&times; zoom loupe, magnetic corner snap, midpoint insertion, and live cross-diagonals.</li>
+          <li data-entry-cat="scale"><span class="tag-badge tag-new">New</span> <strong>Revenue Scales &amp; Batwara:</strong> 16&quot;/32&quot;/64&quot; = 1 Mile presets, Scale Lock, Equal/Ratio/Custom Area/Road Frontage Batwara, and Bihar Lagga (4.0–9.0 Haath) tools.</li>
+          <li data-entry-cat="share"><span class="tag-badge tag-new">New</span> <strong>Offline SQLite, Reports &amp; Hindi UI:</strong> Multi-plot organizer, Najari Naksha PDF reports, and instant English / Hindi switcher.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section data-lang-block="hi" lang="hi" class="hidden">
+      <article class="release-card latest">
+        <div class="release-head">
+          <div class="release-title">
+            <h2>संस्करण 1.0.3 (vc4)</h2>
+            <span class="status-tag live">नवीनतम रिलीज़</span>
+          </div>
+          <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+            <span class="meta-chip">15 दिसंबर 2026</span>
+            <a class="btn btn-secondary btn-sm" href="release-v1.0.3.html">v1.0.3 पूरे नोट्स &rarr;</a>
+          </div>
         </div>
-      </div>
-      <ul style="padding-left: 20px;">
-        <li data-entry-cat="map"><span class="tag-badge tag-new">New</span> <strong>High-DPI Naksha Canvas:</strong> Dual Skia GPU &amp; Universal SVG fallback engine, sunlight contrast boost, 90&deg; rotation, and 4-corner perspective fix.</li>
-        <li data-entry-cat="map"><span class="tag-badge tag-new">New</span> <strong>Precision Loupe &amp; Vikarn:</strong> 2.5&times; zoom loupe, magnetic corner snap, midpoint insertion, and live cross-diagonals.</li>
-        <li data-entry-cat="scale"><span class="tag-badge tag-new">New</span> <strong>Revenue Scales &amp; Batwara:</strong> 16&quot;/32&quot;/64&quot; = 1 Mile presets, Scale Lock, Equal/Ratio/Custom Area/Road Frontage Batwara, and Bihar Lagga (4.0–9.0 Haath) tools.</li>
-        <li data-entry-cat="share"><span class="tag-badge tag-new">New</span> <strong>Offline SQLite, Reports &amp; Hindi UI:</strong> Multi-plot organizer, Najari Naksha PDF reports, and instant English / Hindi switcher.</li>
-      </ul>
-    </article>
+        <ul style="padding-left: 20px;">
+          <li data-entry-cat="map fix"><span class="tag-badge tag-fixed">सुधार</span> <strong>फोटो व PDF इम्पोर्ट सैंडबॉक्स कॉपी सत्यापन:</strong> फाइल कॉपी साइज चेक व सुरक्षित फॉलबैक जोड़ा गया ताकि स्क्रीनशॉट कभी खाली न खुलें।</li>
+          <li data-entry-cat="map"><span class="tag-badge tag-new">नया</span> <strong>1-टैप <code>+ / &minus;</code> कैनवास ज़ूम बटन:</strong> PDF और फोटो दोनों पर 1.5&times; स्टेप्ड ज़ूम नियंत्रण।</li>
+          <li data-entry-cat="scale map"><span class="tag-badge tag-improved">उन्नत</span> <strong>घुमावदार प्लॉट पर सटीक <code>Vikarn</code> व बाहरी लेबल:</strong> मुड़ी हुई मेड़ों पर मुख्य कोनों के बीच साफ विकर्ण व बाहर की ओर भुजा पिल।</li>
+          <li data-entry-cat="map"><span class="tag-badge tag-improved">उन्नत</span> <strong>सनलाइट कॉन्ट्रास्ट स्याही स्पष्टता:</strong> हल्के व पुराने स्कैन नक्शे की रेखाएँ व नंबर धूप में और गहरे दिखते हैं।</li>
+          <li data-entry-cat="fix"><span class="tag-badge tag-fixed">सुधार</span> <strong>1080p मोडल व बैज पॉलिश:</strong> 4-कोने मोडल में <strong>Before</strong> बटन फिट किया गया, Snap बैज का इमोजी बॉक्स हटा और लेयर मैनेजर में सेफ-एरिया जोड़ा गया।</li>
+        </ul>
+      </article>
+
+      <article class="release-card">
+        <div class="release-head">
+          <div class="release-title">
+            <h2>संस्करण 1.0.2 (vc3)</h2>
+            <span class="status-tag live">स्टोर रिलीज़</span>
+          </div>
+          <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+            <span class="meta-chip">14 दिसंबर 2026</span>
+            <a class="btn btn-secondary btn-sm" href="release-v1.0.2.html">v1.0.2 पूरे नोट्स &rarr;</a>
+          </div>
+        </div>
+        <ul style="padding-left: 20px;">
+          <li data-entry-cat="map"><span class="tag-badge tag-new">नया</span> <strong>Rect क्रॉप व री-क्रॉप सुरक्षा:</strong> 4-कोने सुधार के साथ आयताकार क्रॉपिंग व री-क्रॉप रीसेट चेतावनी।</li>
+          <li data-entry-cat="scale"><span class="tag-badge tag-new">नया</span> <strong>पेपर रूलर + स्केल कैलिब्रेशन:</strong> असली स्केल (सेमी या इंच) से <code>16&quot;/32&quot;/64&quot; = 1 मील</code> नक्शे की फोटो पर लाइव पैमाना सेट करें।</li>
+          <li data-entry-cat="map"><span class="tag-badge tag-new">नया</span> <strong>फोटो कैप्चर गाइड:</strong> टेढ़ी या अधूरी फोटो रोकने के लिए इन-ऐप फोटो गाइड टिप्स।</li>
+          <li data-entry-cat="scale fix"><span class="tag-badge tag-improved">उन्नत</span> <strong>सख्त PDF स्केल सुरक्षा:</strong> बिना सत्यापन के फोटो पर PDF अनुपात अनुमान पूरी तरह बंद।</li>
+          <li data-entry-cat="fix"><span class="tag-badge tag-security">गोपनीयता</span> <strong>न्यूनतम Android अनुमतियाँ:</strong> अनावश्यक गैलरी स्कैन अनुमतियाँ ब्लॉक करके केवल सुरक्षित सिस्टम पिकर लागू।</li>
+          <li data-entry-cat="share fix"><span class="tag-badge tag-fixed">सुधार</span> <strong>इमेज कम्पास एक्सपोर्ट व CPU फॉलबैक:</strong> फोटो शीट्स में भी CSV/GeoJSON के साथ उत्तर दिशा सुरक्षित।</li>
+        </ul>
+      </article>
+
+      <article class="release-card">
+        <div class="release-head">
+          <div class="release-title">
+            <h2>संस्करण 1.0.1 (vc2)</h2>
+            <span class="status-tag github">पुराना संस्करण</span>
+          </div>
+          <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+            <span class="meta-chip">8 दिसंबर 2026</span>
+            <a class="btn btn-secondary btn-sm" href="release-v1.0.1.html">v1.0.1 पूरे नोट्स &rarr;</a>
+          </div>
+        </div>
+        <ul style="padding-left: 20px;">
+          <li data-entry-cat="share"><span class="tag-badge tag-new">नया</span> <strong><code>.bhumetric</code> व WhatsApp शेयरिंग:</strong> WhatsApp और Files से सीधे संपादन योग्य प्रोजेक्ट शेयर करें।</li>
+          <li data-entry-cat="share"><span class="tag-badge tag-new">नया</span> <strong>बैकअप व रीस्टोर केंद्र:</strong> <em>Safe Merge</em> व <em>Clean Replace</em> के साथ Full Vault (<code>.bhumetricbackup</code>) और हल्का बैकअप।</li>
+          <li data-entry-cat="scale"><span class="tag-badge tag-improved">उन्नत</span> <strong>प्रोजेक्ट लग्गी सुरक्षा:</strong> दूसरी लग्गी वाले क्षेत्र से फ़ाइल खोलने पर सुरक्षित विकल्प।</li>
+          <li data-entry-cat="share"><span class="tag-badge tag-new">नया</span> <strong>CSV, GeoJSON व Downloads एक्सपोर्ट:</strong> Excel, CAD व नजरी PDF सीधे Downloads में सेव करें।</li>
+          <li data-entry-cat="fix"><span class="tag-badge tag-fixed">सुधार</span> <strong>सेशन आइसोलेशन व MIUI सुधार:</strong> नई शीट पर स्केल रीसेट और Xiaomi/Redmi टेक्स्ट कट सुधार।</li>
+        </ul>
+      </article>
+
+      <article class="release-card">
+        <div class="release-head">
+          <div class="release-title">
+            <h2>संस्करण 1.0.0 (vc1)</h2>
+            <span class="status-tag live">Indus Store लॉन्च</span>
+          </div>
+          <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+            <span class="meta-chip">5 दिसंबर 2026</span>
+            <a class="btn btn-secondary btn-sm" href="release-v1.0.0.html">v1.0.0 पूरे नोट्स &rarr;</a>
+          </div>
+        </div>
+        <ul style="padding-left: 20px;">
+          <li data-entry-cat="map"><span class="tag-badge tag-new">नया</span> <strong>हाई-DPI नक्शा कैनवास:</strong> Skia GPU व SVG इंजन, धूप कॉन्ट्रास्ट, 90&deg; रोटेशन व 4-कोने सुधार।</li>
+          <li data-entry-cat="map"><span class="tag-badge tag-new">नया</span> <strong>सटीक लूप व विकर्ण:</strong> 2.5&times; ज़ूम लूप, चुंबकीय स्नैप और लाइव विकर्ण।</li>
+          <li data-entry-cat="scale"><span class="tag-badge tag-new">नया</span> <strong>राजस्व पैमाने व बँटवारा:</strong> 16&quot;/32&quot;/64&quot; प्रीसेट्स, स्केल लॉक, बराबर/हिस्सा/कस्टम/सड़क फ्रंटेज बँटवारा व बिहार लग्गी (4.0–9.0 हाथ)।</li>
+          <li data-entry-cat="share"><span class="tag-badge tag-new">नया</span> <strong>ऑफलाइन SQLite, PDF व हिन्दी UI:</strong> नजरी नक्शा PDF रिपोर्ट और English / हिन्दी स्विच।</li>
+        </ul>
+      </article>
+    </section>
   </main>
 
+<!-- @component:footer {"isHome":false,"includeLlms":false} -->
   <footer class="site-footer">
     <div class="shell">
       <div class="footer-cols">
         <div>
           <div class="footer-brand-title">
             <img src="assets/favicon.png" alt="BhuMetric Icon" width="30" height="30" />
-            <span>BhuMetric</span>
+            <span data-i18n="brand.name">BhuMetric</span>
           </div>
-          <p class="footer-brand-desc">100% offline CAD land measurement, Naksha PDF scale calibration, Bihar Lagga converter, and Batwara partition suite for Android.</p>
+          <p class="footer-brand-desc" data-i18n="footer.description">100% offline CAD land measurement, Naksha PDF scale calibration, Bihar Lagga converter, and Batwara partition suite for Android.</p>
         </div>
         <div class="footer-col">
-          <h4>Releases</h4>
+          <h4 data-i18n="footer.downloadsHeading">Downloads</h4>
           <ul>
-            <li><a href="releases.html">Official Release Channels</a></li>
-            <li><a href="release-v1.0.3.html">v1.0.3 Release Notes</a></li>
-            <li><a href="release-v1.0.2.html">v1.0.2 Release Notes</a></li>
-            <li><a href="release-v1.0.1.html">v1.0.1 Release Notes</a></li>
-            <li><a href="release-v1.0.0.html">v1.0.0 Release Notes</a></li>
+            <li><a href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="footer.indusStore">PhonePe Indus Appstore</a></li>
+            <li><a href="release-v1.0.3.html" data-i18n="footer.releaseV103">v1.0.3 Release Notes</a></li>
+            <li><a href="releases.html" data-i18n="footer.releaseHistory">Release History</a></li>
+            <li><a href="changelog.html" data-i18n="footer.changelog">Changelog</a></li>
+            <li><a href="index.html#calculator" data-i18n="footer.liveCalculator">Live Lagga Calculator</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Guides</h4>
+          <h4 data-i18n="footer.guidesHeading">Guides</h4>
           <ul>
-            <li><a href="guide.html">Quick Field Guide</a></li>
-            <li><a href="bihari-bigha-katha-lagga-calculator.html">Bihar Lagga Calculator</a></li>
-            <li><a href="naksha-scale-16-inch-to-1-mile-guide.html">16&quot; = 1 Mile &amp; Paper Ruler</a></li>
-            <li><a href="batwara-land-division-guide.html">Batwara Split Guide</a></li>
+            <li><a href="guide.html" data-i18n="footer.quickGuide">Quick Field Guide</a></li>
+            <li><a href="bihari-bigha-katha-lagga-calculator.html" data-i18n="footer.laggaGuide">Bihar Lagga Calculator</a></li>
+            <li><a href="naksha-scale-16-inch-to-1-mile-guide.html" data-i18n="footer.scaleGuide">16&quot; = 1 Mile &amp; Paper Ruler</a></li>
+            <li><a href="batwara-land-division-guide.html" data-i18n="footer.batwaraGuide">Batwara Split Guide</a></li>
+            <li><a href="najari-naksha-pdf-report-guide.html" data-i18n="footer.najariGuide">Najari Naksha PDF & CSV</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Trust &amp; Support</h4>
+          <h4 data-i18n="footer.trustHeading">Trust & Support</h4>
           <ul>
-            <li><a href="privacy.html">Privacy Policy</a></li>
-            <li><a href="terms.html">Terms &amp; Disclaimer</a></li>
-            <li><a href="faq.html">FAQ</a></li>
-            <li><a href="contact.html">Support</a></li>
+            <li><a href="privacy.html" data-i18n="footer.privacy">Privacy Policy (Offline)</a></li>
+            <li><a href="terms.html" data-i18n="footer.terms">Terms & Disclaimer</a></li>
+            <li><a href="faq.html" data-i18n="footer.faq">Full FAQ</a></li>
+            <li><a href="contact.html" data-i18n="footer.contact">Support & Lagga Requests</a></li>
+            <li><a href="https://github.com/shriramsingh/bhumetric-community/discussions" target="_blank" rel="noopener" data-i18n="footer.discussions">Community Discussions</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 Shriram Singh &middot; BhuMetric</span>
-        <span>Support: <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a></span>
+        <span data-i18n="footer.copyright">&copy; 2026 Shriram Singh &middot; BhuMetric (All Rights Reserved)</span>
+        <span><span data-i18n="footer.supportLabel">Support:</span> <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a></span>
       </div>
     </div>
   </footer>
-  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top">&uarr;</button>
-  <script src="scripts/site.js?v=3.1"></script>
+<!-- @/component:footer -->
+<!-- @component:mobile-sticky-bar -->
+  <div class="mobile-sticky-bar">
+    <span data-i18n="stickyBar.summary">BhuMetric &middot; ~21 MB &middot; Offline</span>
+    <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="stickyBar.cta">Install on Indus ↗</a>
+  </div>
+<!-- @/component:mobile-sticky-bar -->
+<!-- @component:scripts {"includeBackToTop":true} -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top" data-i18n-attr="aria-label:common.backToTopLabel">&uarr;</button>
+  <script defer src="scripts/constants/config.js?v=3.2"></script>
+  <script defer src="scripts/core/digitUtils.js?v=3.2"></script>
+  <script defer src="scripts/core/laggaMath.js?v=3.2"></script>
+  <script defer src="scripts/locales/en.js?v=3.2"></script>
+  <script defer src="scripts/locales/hi.js?v=3.2"></script>
+  <script defer src="scripts/components/domUtils.js?v=3.2"></script>
+  <script defer src="scripts/components/I18nController.js?v=3.2"></script>
+  <script defer src="scripts/components/LaggaCalculatorWidget.js?v=3.2"></script>
+  <script defer src="scripts/components/WorkflowTourPlayer.js?v=3.2"></script>
+  <script defer src="scripts/components/MediaPreviewModal.js?v=3.2"></script>
+  <script defer src="scripts/components/InteractiveControls.js?v=3.2"></script>
+  <script defer src="scripts/main.js?v=3.2"></script>
+<!-- @/component:scripts -->
 </body>
 </html>

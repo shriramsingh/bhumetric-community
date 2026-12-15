@@ -36,7 +36,7 @@
 
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/favicon.png" />
-  <link rel="stylesheet" href="styles/styles.css?v=3.1" />
+  <link rel="stylesheet" href="styles/styles.css?v=3.2" />
 
   <script type="application/ld+json">
   {
@@ -102,34 +102,36 @@
   </script>
 </head>
 <body>
+<!-- @component:header {"isHome":true,"activeNav":""} -->
   <header class="site-header">
     <div class="shell nav-bar">
       <a class="brand" href="index.html">
         <img src="assets/favicon.png" alt="BhuMetric App Icon" width="36" height="36" />
         <span>
-          BhuMetric
-          <span class="brand-sub">Naksha &amp; Plot Area</span>
+          <span data-i18n="brand.name">BhuMetric</span>
+          <span class="brand-sub" data-i18n="brand.subtitle">Naksha & Plot Area</span>
         </span>
       </a>
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="#workflow-tour">Workflow Tour</a>
-        <a href="#capabilities">Capabilities</a>
-        <a href="#calculator">Lagga Calculator</a>
-        <a href="guide.html">Guides</a>
-        <a href="releases.html">Releases</a>
-        <a href="changelog.html">Changelog</a>
-        <a href="#faq">FAQ</a>
+        <a href="#workflow-tour" data-i18n="nav.workflowTour">Workflow Tour</a>
+        <a href="#capabilities" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="#calculator" data-i18n="nav.calculator">Lagga Calculator</a>
+        <a href="guide.html" data-i18n="nav.guides">Guides</a>
+        <a href="releases.html" data-i18n="nav.releases">Releases</a>
+        <a href="changelog.html" data-i18n="nav.changelog">Changelog</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
       </nav>
       <div class="nav-cta">
         <div class="lang-switch" role="group" aria-label="Language switch">
-          <button type="button" class="lang-btn active" data-lang-btn="en">EN</button>
-          <button type="button" class="lang-btn" data-lang-btn="hi">हि</button>
+          <button type="button" class="lang-btn active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="hi" aria-pressed="false">&#x0939;&#x093f;</button>
         </div>
-        <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Get App</a>
-        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+        <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="nav.getApp">Get App</a>
+        <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" data-i18n-attr="aria-label:nav.toggleMenuLabel">&#9776;</button>
       </div>
     </div>
   </header>
+<!-- @/component:header -->
 
   <main>
     <!-- 2-COLUMN SPLIT CAD HERO -->
@@ -139,15 +141,15 @@
           <div class="hero-left">
             <div class="pill-badge">
               <span class="pulse-dot"></span>
-              <span data-i18n="heroBadge">v1.0.3 Live &middot; PhonePe Indus Appstore (~21 MB) &middot; 100% Offline</span>
+              <span data-i18n="home.heroBadge">v1.0.3 Live &middot; PhonePe Indus Appstore (~21 MB) &middot; 100% Offline</span>
             </div>
-            <h1 data-i18n="heroTitle">Precision <span class="accent-word">Naksha &amp; Plot Area</span> Measurement in Your Pocket.</h1>
-            <p class="hero-lead" data-i18n="heroLead">
+            <h1 data-i18n="home.heroTitle">Precision <span class="accent-word">Naksha &amp; Plot Area</span> Measurement in Your Pocket.</h1>
+            <p class="hero-lead" data-i18n="home.heroLead">
               Built for Amins, surveyors, landowners, and civil engineers. Inspect high-DPI village Naksha PDFs, crop &amp; flatten crooked map photos, set 16&quot;/32&quot;/64&quot; = 1 Mile or paper-ruler scales, trace boundaries with a Magnifying Loupe, split via Batwara, and export Najari Naksha PDFs — 100% offline.
             </p>
             <div class="hero-cta-row">
-              <a class="btn btn-indus" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="ctaIndus">Install Free on Indus Appstore &nearr;</a>
-              <a class="btn btn-secondary" href="#workflow-tour" data-i18n="ctaTour">Watch 7-Step Field Tour &rarr;</a>
+              <a class="btn btn-indus" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="common.installIndusHero">Install Free on Indus Appstore &nearr;</a>
+              <a class="btn btn-secondary" href="#workflow-tour" data-i18n="common.watchTourBtn">Watch 7-Step Field Tour &rarr;</a>
             </div>
 
             <div class="qr-pill" id="qrZoomPill" title="Hover or click to enlarge QR code">
@@ -155,16 +157,16 @@
                 <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&amp;margin=2&amp;data=https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details%26id=com.bhumetric.app" alt="Scan QR code to install BhuMetric on PhonePe Indus Appstore" width="64" height="64" />
               </div>
               <div class="qr-pill-text">
-                <strong>Scan to Install on Android</strong>
-                <span>Verified on PhonePe Indus Appstore</span>
-                <span class="qr-hint">Hover / tap to zoom QR &nearr;</span>
+                <strong data-i18n="home.qrHeading">Scan to Install on Android</strong>
+                <span data-i18n="home.qrSub">Verified on PhonePe Indus Appstore</span>
+                <span class="qr-hint" data-i18n="home.qrHint">Hover / tap to zoom QR &nearr;</span>
               </div>
             </div>
 
             <div class="trust-row">
-              <span>&#10003; Android 7.0+ (Free &middot; ₹0)</span>
-              <span>&#10003; Fast ~21 MB Auto-Updated Install</span>
-              <span>&#10003; Google Play &middot; Coming Soon</span>
+              <span data-i18n="home.trustFree">&#10003; Android 7.0+ (Free &middot; ₹0)</span>
+              <span data-i18n="home.trustFast">&#10003; Fast ~21 MB Auto-Updated Install</span>
+              <span data-i18n="home.trustPlay">&#10003; Google Play &middot; Coming Soon</span>
             </div>
           </div>
 
@@ -172,14 +174,14 @@
             <div class="phone-bezel">
               <div class="phone-camera"></div>
               <div class="phone-viewport">
-                <img id="heroPhoneImg" src="assets/screenshots/01_canvas_measure_raw.webp" alt="BhuMetric High-DPI Naksha canvas with live plot area and scale lock" width="720" height="1600" />
+                <img id="heroPhoneImg" src="assets/screenshots/01_canvas_measure_raw.webp" alt="BhuMetric High-DPI Naksha canvas with live plot area and scale lock" width="720" height="1600" data-i18n-attr="alt:home.phoneTab1Alt" />
               </div>
             </div>
             <div class="phone-tabs" role="tablist" aria-label="Preview BhuMetric Screens">
-              <button type="button" class="phone-tab active" role="tab" aria-selected="true" data-phone-src="assets/screenshots/01_canvas_measure_raw.webp" data-phone-alt="BhuMetric High-DPI Naksha canvas measuring a Khesra plot">1. Naksha Canvas</button>
-              <button type="button" class="phone-tab" role="tab" aria-selected="false" data-phone-src="assets/screenshots/02_loupe_snap_raw.webp" data-phone-alt="BhuMetric 2.5x Magnifier Loupe snapping to boundary corner">2. Loupe Snap</button>
-              <button type="button" class="phone-tab" role="tab" aria-selected="false" data-phone-src="assets/screenshots/03_batwara_split_raw.webp" data-phone-alt="BhuMetric Batwara plot division along road frontage">3. Batwara Split</button>
-              <button type="button" class="phone-tab" role="tab" aria-selected="false" data-phone-src="assets/screenshots/04_lagga_units_raw.webp" data-phone-alt="BhuMetric Bihar Lagga Bigha Katha Dhur unit converter">4. Lagga Units</button>
+              <button type="button" class="phone-tab active" role="tab" aria-selected="true" data-phone-src="assets/screenshots/01_canvas_measure_raw.webp" data-phone-alt="BhuMetric High-DPI Naksha canvas measuring a Khesra plot" data-i18n="home.phoneTab1" data-i18n-attr="data-phone-alt:home.phoneTab1Alt">1. Naksha Canvas</button>
+              <button type="button" class="phone-tab" role="tab" aria-selected="false" data-phone-src="assets/screenshots/02_loupe_snap_raw.webp" data-phone-alt="BhuMetric 2.5x Magnifier Loupe snapping to boundary corner" data-i18n="home.phoneTab2" data-i18n-attr="data-phone-alt:home.phoneTab2Alt">2. Loupe Snap</button>
+              <button type="button" class="phone-tab" role="tab" aria-selected="false" data-phone-src="assets/screenshots/03_batwara_split_raw.webp" data-phone-alt="BhuMetric Batwara plot division along road frontage" data-i18n="home.phoneTab3" data-i18n-attr="data-phone-alt:home.phoneTab3Alt">3. Batwara Split</button>
+              <button type="button" class="phone-tab" role="tab" aria-selected="false" data-phone-src="assets/screenshots/04_lagga_units_raw.webp" data-phone-alt="BhuMetric Bihar Lagga Bigha Katha Dhur unit converter" data-i18n="home.phoneTab4" data-i18n-attr="data-phone-alt:home.phoneTab4Alt">4. Lagga Units</button>
             </div>
           </div>
         </div>
@@ -187,27 +189,27 @@
         <!-- Engineering Specification Strip -->
         <div class="spec-strip tabular">
           <div class="spec-item">
-            <div class="spec-val">64-Bit</div>
-            <div class="spec-lbl">Shoelace &amp; Heron Math</div>
+            <div class="spec-val" data-i18n="home.spec1Val">64-Bit</div>
+            <div class="spec-lbl" data-i18n="home.spec1Lbl">Shoelace &amp; Heron Math</div>
           </div>
           <div class="spec-item">
-            <div class="spec-val">16&quot; / 32&quot; / 64&quot;</div>
-            <div class="spec-lbl">= 1 Mile + Paper Ruler</div>
+            <div class="spec-val" data-i18n="home.spec2Val">16&quot; / 32&quot; / 64&quot;</div>
+            <div class="spec-lbl" data-i18n="home.spec2Lbl">= 1 Mile + Paper Ruler</div>
           </div>
           <div class="spec-item">
-            <div class="spec-val">4.0 – 9.0 Haath</div>
-            <div class="spec-lbl">Bihar &amp; Custom Lagga</div>
+            <div class="spec-val" data-i18n="home.spec3Val">4.0 – 9.0 Haath</div>
+            <div class="spec-lbl" data-i18n="home.spec3Lbl">Bihar &amp; Custom Lagga</div>
           </div>
           <div class="spec-item">
-            <div class="spec-val">100% Offline</div>
-            <div class="spec-lbl">Zero Ads &middot; Zero Trackers</div>
+            <div class="spec-val" data-i18n="home.spec4Val">100% Offline</div>
+            <div class="spec-lbl" data-i18n="home.spec4Lbl">Zero Ads &middot; Zero Trackers</div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ALWAYS-CRAWLABLE HINDI SUMMARY FOR SEARCH ENGINES -->
-    <section class="section shell" id="hindi-overview" lang="hi" style="padding-bottom: 12px;">
+    <section class="section shell" id="hindi-overview" lang="hi" data-lang-block="en" style="padding-bottom: 12px;">
       <div class="callout">
         <p><strong>हिन्दी में BhuMetric:</strong> सरकारी भू-नक्शा PDF (<code>16&quot;=1 मील</code>, <code>32&quot;</code>, <code>64&quot;</code>) या कागज़ की टेढ़ी फोटो को सीधा करके नापें। अपनी सही <strong>लग्गी (4.0–9.0 हाथ)</strong> से <strong>बीघा, कट्ठा, धुर, धुरकी, डिसमिल व वर्ग फीट</strong> निकालें, सड़क फ्रंटेज से <strong>बँटवारा (Batwara)</strong> करें और <strong>नजरी नक्शा PDF</strong> WhatsApp पर भेजें — बिना इंटरनेट, 100% ऑफलाइन।</p>
       </div>
@@ -216,45 +218,46 @@
     <!-- INTERACTIVE BIHAR LAGGA & AREA CONVERTER -->
     <section class="section shell" id="calculator">
       <div class="section-header centered">
-        <span class="eyebrow" data-i18n="calcEyebrow">Live 64-Bit Converter</span>
-        <h2 class="section-title" data-i18n="calcTitle">Interactive Bihar Lagga &amp; Land Area Calculator</h2>
-        <p class="section-sub" data-i18n="calcSub">Uses the exact offline math built into BhuMetric (1 Haath = 1.5 ft, 1 Dhur = Lagga&sup2;, 20 Dhur = 1 Katha, 20 Katha = 1 Bigha).</p>
+        <span class="eyebrow" data-i18n="calc.eyebrow">Live 64-Bit Converter</span>
+        <h2 class="section-title" data-i18n="calc.title">Interactive Bihar Lagga &amp; Land Area Calculator</h2>
+        <p class="section-sub" data-i18n="calc.sub">Uses the exact offline math built into BhuMetric (1 Haath = 1.5 ft, 1 Dhur = Lagga&sup2;, 20 Dhur = 1 Katha, 20 Katha = 1 Bigha).</p>
       </div>
 
       <div class="calc-widget">
         <div class="calc-controls">
           <div class="field-group">
-            <label for="laggaPreset">District / Lagga Preset (लग्गी चुनें)</label>
+            <label for="laggaPreset" data-i18n="calc.presetLabel">District / Lagga Preset</label>
             <select id="laggaPreset" class="field-control">
-              <option value="4.0">4.0 Haath — Darbhanga / Mithila</option>
-              <option value="4.5">4.5 Haath — Kosi / Saharsa</option>
-              <option value="5.0">5.0 Haath — Bhagalpur / Banka</option>
-              <option value="5.5" selected>5.5 Haath — Standard / Saran / Patna</option>
-              <option value="6.0">6.0 Haath — Vaishali / Muzaffarpur</option>
-              <option value="6.5">6.5 Haath — Champaran / Siwan</option>
-              <option value="7.0">7.0 Haath — Gaya / Magadh</option>
-              <option value="7.5">7.5 Haath — Rohtas / Bhojpur</option>
-              <option value="8.0">8.0 Haath — Custom 8-Haath Region</option>
-              <option value="custom">Custom Lagga (4.0 – 9.0 Haath)</option>
+              <option value="4.0" data-i18n="calc.presets.h4_0">4.0 Haath — Darbhanga / Mithila</option>
+              <option value="4.5" data-i18n="calc.presets.h4_5">4.5 Haath — Kosi / Saharsa</option>
+              <option value="5.0" data-i18n="calc.presets.h5_0">5.0 Haath — Bhagalpur / Banka</option>
+              <option value="5.5" selected data-i18n="calc.presets.h5_5">5.5 Haath — Standard / Saran / Patna</option>
+              <option value="6.0" data-i18n="calc.presets.h6_0">6.0 Haath — Vaishali / Muzaffarpur</option>
+              <option value="6.5" data-i18n="calc.presets.h6_5">6.5 Haath — Champaran / Siwan</option>
+              <option value="7.0" data-i18n="calc.presets.h7_0">7.0 Haath — Gaya / Magadh</option>
+              <option value="7.5" data-i18n="calc.presets.h7_5">7.5 Haath — Rohtas / Bhojpur</option>
+              <option value="8.0" data-i18n="calc.presets.h8_0">8.0 Haath — Custom 8-Haath Region</option>
+              <option value="custom" data-i18n="calc.presets.custom">Custom Lagga (4.0 – 9.0 Haath)</option>
             </select>
           </div>
           <div class="field-group">
-            <label for="laggaCustom">Lagga in Haath (4.0 – 9.0)</label>
-            <input id="laggaCustom" class="field-control tabular" type="number" min="4.0" max="9.0" step="0.25" value="5.5" />
+            <label for="laggaCustom" data-i18n="calc.customLabel">Lagga in Haath (4.0 – 9.0)</label>
+            <input id="laggaCustom" class="field-control tabular" type="text" inputmode="decimal" value="5.5" />
           </div>
           <div class="field-group">
-            <label for="areaValueInput">Plot Area &amp; Unit (क्षेत्रफल डालें)</label>
+            <label for="areaValueInput" data-i18n="calc.areaLabel">Plot Area &amp; Unit</label>
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
-              <input id="areaValueInput" class="field-control tabular" type="number" min="0" step="any" value="1" />
+              <input id="areaValueInput" class="field-control tabular" type="text" inputmode="decimal" value="1" />
               <select id="areaUnitInput" class="field-control">
-                <option value="katha" selected>Katha (कट्ठा)</option>
-                <option value="dhur">Dhur (धुर)</option>
-                <option value="bigha">Bigha (बीघा)</option>
-                <option value="decimal">Decimal (डिसमिल)</option>
-                <option value="sqFt">Sq. Ft (वर्ग फीट)</option>
-                <option value="sqM">Sq. M (वर्ग मीटर)</option>
-                <option value="acre">Acre (एकड़)</option>
-                <option value="hectare">Hectare (हेक्टेयर)</option>
+                <option value="katha" selected data-i18n="calc.units.katha">Katha</option>
+                <option value="dhur" data-i18n="calc.units.dhur">Dhur</option>
+                <option value="dhurki" data-i18n="calc.units.dhurki">Dhurki</option>
+                <option value="bigha" data-i18n="calc.units.bigha">Bigha</option>
+                <option value="decimal" data-i18n="calc.units.decimal">Decimal</option>
+                <option value="sqFt" data-i18n="calc.units.sqFt">Sq. Ft</option>
+                <option value="sqM" data-i18n="calc.units.sqM">Sq. M</option>
+                <option value="acre" data-i18n="calc.units.acre">Acre</option>
+                <option value="hectare" data-i18n="calc.units.hectare">Hectare</option>
               </select>
             </div>
           </div>
@@ -266,70 +269,72 @@
 
         <div class="calc-results-grid tabular">
           <div class="calc-tile primary">
-            <div class="calc-tile-label">Regional Breakdown (Bigha &middot; Katha &middot; Dhur)</div>
+            <div class="calc-tile-label" data-i18n="calc.tiles.regional">Regional Breakdown (Bigha &middot; Katha &middot; Dhur)</div>
             <div class="calc-tile-val" id="resComposite">0 Bigha &middot; 1 Katha &middot; 0 Dhur &middot; 0.0 Dk</div>
           </div>
           <div class="calc-tile">
-            <div class="calc-tile-label">Decimal (डिसमिल)</div>
+            <div class="calc-tile-label" data-i18n="calc.tiles.decimal">Decimal</div>
             <div class="calc-tile-val" id="resDecimal">3.125 Dec</div>
           </div>
           <div class="calc-tile">
-            <div class="calc-tile-label">Square Feet</div>
+            <div class="calc-tile-label" data-i18n="calc.tiles.sqFt">Square Feet</div>
             <div class="calc-tile-val" id="resSqFt">1,361 sq.ft</div>
           </div>
           <div class="calc-tile">
-            <div class="calc-tile-label">Total Katha</div>
+            <div class="calc-tile-label" data-i18n="calc.tiles.totalKatha">Total Katha</div>
             <div class="calc-tile-val" id="resKathaTotal">1.000 Katha</div>
           </div>
           <div class="calc-tile">
-            <div class="calc-tile-label">Total Dhur</div>
+            <div class="calc-tile-label" data-i18n="calc.tiles.totalDhur">Total Dhur</div>
             <div class="calc-tile-val" id="resDhurTotal">20.00 Dhur</div>
           </div>
           <div class="calc-tile">
-            <div class="calc-tile-label">Square Meters</div>
+            <div class="calc-tile-label" data-i18n="calc.tiles.sqM">Square Meters</div>
             <div class="calc-tile-val" id="resSqM">126.46 m&sup2;</div>
           </div>
           <div class="calc-tile">
-            <div class="calc-tile-label">Acre / Hectare</div>
+            <div class="calc-tile-label" data-i18n="calc.tiles.acreHectare">Acre / Hectare</div>
             <div class="calc-tile-val" style="font-size: 1rem;"><span id="resAcre">0.0313 Ac</span> &middot; <span id="resHectare">0.0126 Ha</span></div>
           </div>
         </div>
 
+<!-- @component:cta-strip {"promptKey":"calc.ctaText","mode":"store-only","marginTop":"20px"} -->
         <div class="cta-strip" style="margin-top: 20px;">
-          <p>Need to calculate directly on a Naksha PDF, crooked photo, or Batwara split?</p>
-          <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Install Free on Indus Appstore &nearr;</a>
+          <p data-i18n="calc.ctaText">Need to calculate directly on a Naksha PDF, crooked photo, or Batwara split?</p>
+          <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="common.installIndusHero">Install Free on Indus Appstore ↗</a>
         </div>
+<!-- @/component:cta-strip -->
       </div>
     </section>
 
     <!-- FIELD PROBLEMS VS BHUMETRIC PRECISION -->
     <section class="section shell" id="comparison">
       <div class="section-header centered">
-        <span class="eyebrow" data-i18n="compareEyebrow">Why Surveyors Switch</span>
-        <h2 class="section-title" data-i18n="compareTitle">Common Field Frustrations vs. BhuMetric Precision</h2>
-        <p class="section-sub">Engineered directly around real complaints surveyors face on generic map apps.</p>
+        <span class="eyebrow" data-i18n="home.compareEyebrow">Why Surveyors Switch</span>
+        <h2 class="section-title" data-i18n="home.compareTitle">Common Field Frustrations vs. BhuMetric Precision</h2>
+        <p class="section-sub" data-i18n="home.compareSub">Engineered directly around real complaints surveyors face on generic map apps.</p>
       </div>
       <div class="compare-grid">
         <div class="compare-card problem">
-          <div class="compare-pill problem">&#x2717; Generic Map &amp; GPS Apps</div>
-          <h3>What Goes Wrong in the Field</h3>
+          <div class="compare-pill problem" data-i18n="home.compareBadPill">&#x2717; Generic Map &amp; GPS Apps</div>
+          <h3 data-i18n="home.compareBadTitle">What Goes Wrong in the Field</h3>
           <ul class="compare-list">
-            <li><span class="bad">&#x2717;</span><span>Blurry, pixelated Khesra lines when zooming deep into government <em>Bhu-Naksha</em> PDFs.</span></li>
-            <li><span class="bad">&#x2717;</span><span>Camera photos taken at an angle distort plot areas unless rescanned on a desktop PC.</span></li>
-            <li><span class="bad">&#x2717;</span><span>Fingertips cover thin plot corners, or missing presets force guesswork on 16&quot; = 1 Mile sheets.</span></li>
-            <li><span class="bad">&#x2717;</span><span>Sharing files across districts with different <em>Lagga</em> lengths silently corrupts Katha/Dhur totals.</span></li>
-            <li><span class="bad">&#x2717;</span><span>Requires login, uploads private land documents, shows intrusive ads, or drops data on updates.</span></li>
+            <li><span class="bad">&#x2717;</span><span data-i18n="home.compareBad1">Blurry, pixelated Khesra lines when zooming deep into government <em>Bhu-Naksha</em> PDFs.</span></li>
+            <li><span class="bad">&#x2717;</span><span data-i18n="home.compareBad2">Camera photos taken at an angle distort plot areas unless rescanned on a desktop PC.</span></li>
+            <li><span class="bad">&#x2717;</span><span data-i18n="home.compareBad3">Fingertips cover thin plot corners, or missing presets force guesswork on 16&quot; = 1 Mile sheets.</span></li>
+            <li><span class="bad">&#x2717;</span><span data-i18n="home.compareBad4">Sharing files across districts with different <em>Lagga</em> lengths silently corrupts Katha/Dhur totals.</span></li>
+            <li><span class="bad">&#x2717;</span><span data-i18n="home.compareBad5">Requires login, uploads private land documents, shows intrusive ads, or drops data on updates.</span></li>
           </ul>
         </div>
         <div class="compare-card solution">
-          <div class="compare-pill solution">&#x2713; With BhuMetric</div>
-          <h3>Built for Survey-Grade Reliability</h3>
+          <div class="compare-pill solution" data-i18n="home.compareGoodPill">&#x2713; With BhuMetric</div>
+          <h3 data-i18n="home.compareGoodTitle">Built for Survey-Grade Reliability</h3>
           <ul class="compare-list">
-            <li><span class="good">&#x2713;</span><span><strong>Skia GPU High-DPI Canvas:</strong> Razor-sharp tiled PDF rendering + Sunlight Ink Contrast boost outdoors.</span></li>
-            <li><span class="good">&#x2713;</span><span><strong>4-Corner Perspective Fix + Rect Crop:</strong> Straighten tilted paper photos offline in seconds.</span></li>
-            <li><span class="good">&#x2713;</span><span><strong>2.5&times; Magnifying Loupe + Scale Lock:</strong> Magnetic corner snap plus 16&quot;/32&quot;/64&quot; &amp; Paper Ruler scale.</span></li>
-            <li><span class="good">&#x2713;</span><span><strong>Per-Project Lagga Guard:</strong> <code>.bhumetric</code> WhatsApp bundles ask before mixing 5.5H vs 6.5H villages.</span></li>
-            <li><span class="good">&#x2713;</span><span><strong>100% Offline SQLite &amp; Backup Vault:</strong> Zero telemetry, zero ads, and 1-tap <code>.bhumetricbackup</code> archives.</span></li>
+            <li><span class="good">&#x2713;</span><span data-i18n="home.compareGood1"><strong>Skia GPU High-DPI Canvas:</strong> Razor-sharp tiled PDF rendering + Sunlight Ink Contrast boost outdoors.</span></li>
+            <li><span class="good">&#x2713;</span><span data-i18n="home.compareGood2"><strong>4-Corner Perspective Fix + Rect Crop:</strong> Straighten tilted paper photos offline in seconds.</span></li>
+            <li><span class="good">&#x2713;</span><span data-i18n="home.compareGood3"><strong>2.5&times; Magnifying Loupe + Scale Lock:</strong> Magnetic corner snap plus 16&quot;/32&quot;/64&quot; &amp; Paper Ruler scale.</span></li>
+            <li><span class="good">&#x2713;</span><span data-i18n="home.compareGood4"><strong>Per-Project Lagga Guard:</strong> <code>.bhumetric</code> WhatsApp bundles ask before mixing 5.5H vs 6.5H villages.</span></li>
+            <li><span class="good">&#x2713;</span><span data-i18n="home.compareGood5"><strong>100% Offline SQLite &amp; Backup Vault:</strong> Zero telemetry, zero ads, and 1-tap <code>.bhumetricbackup</code> archives.</span></li>
           </ul>
         </div>
       </div>
@@ -339,13 +344,13 @@
     <section class="section shell" id="perspective-demo">
       <div class="ba-box">
         <div class="section-header" style="margin-bottom: 16px;">
-          <span class="eyebrow">4-Corner Homography Demo</span>
-          <h2 class="section-title">Tilted Paper Photo &rarr; Flat Calibrated Sheet (Offline)</h2>
-          <p class="section-sub">Actual <code>v1.0.3</code> capture using a tilted simulation of <em>Sample Naksha (Saran, Bihar)</em>: drag the slider to compare 4-Corner pin alignment before flattening vs. the orthogonal calibrated sheet.</p>
+          <span class="eyebrow" data-i18n="home.demoEyebrow">4-Corner Homography Demo</span>
+          <h2 class="section-title" data-i18n="home.demoTitle">Tilted Paper Photo &rarr; Flat Calibrated Sheet (Offline)</h2>
+          <p class="section-sub" data-i18n="home.demoSub">Actual <code>v1.0.3</code> capture using a tilted simulation of <em>Sample Naksha (Saran, Bihar)</em>: drag the slider to compare 4-Corner pin alignment before flattening vs. the orthogonal calibrated sheet.</p>
         </div>
         <div class="ba-stage">
-          <span class="ba-label left">Before: 4-Corner Pins</span>
-          <span class="ba-label right">After: Orthogonal Sheet</span>
+          <span class="ba-label left" data-i18n="home.demoBeforeLbl">Before: 4-Corner Pins</span>
+          <span class="ba-label right" data-i18n="home.demoAfterLbl">After: Orthogonal Sheet</span>
           <div class="ba-layer ba-after">
             <img src="assets/perspective/ba_after_flattened.webp" alt="BhuMetric flattened orthogonal Naksha sheet ready for scale calibration" width="720" height="978" loading="lazy" />
           </div>
@@ -361,9 +366,9 @@
     <!-- 7-STEP INTERACTIVE START-TO-END FIELD WORKFLOW TOUR -->
     <section class="section shell" id="workflow-tour">
       <div class="section-header centered">
-        <span class="eyebrow">Start-to-End Field Tour</span>
-        <h2 class="section-title">From Raw Naksha PDF or Crooked Photo to Signed Report</h2>
-        <p class="section-sub">Recorded directly on BhuMetric v1.0.3 (Android Release). Tap any step below to watch the live phone workflow clip.</p>
+        <span class="eyebrow" data-i18n="tour.eyebrow">Start-to-End Field Tour</span>
+        <h2 class="section-title" data-i18n="tour.title">From Raw Naksha PDF or Crooked Photo to Signed Report</h2>
+        <p class="section-sub" data-i18n="tour.sub">Recorded directly on BhuMetric v1.0.3 (Android Release). Tap any step below to watch the live phone workflow clip.</p>
       </div>
       <div class="workflow-shell">
         <div class="workflow-grid">
@@ -371,11 +376,12 @@
             <button type="button" class="wf-step active" role="tab" aria-selected="true"
               data-wf-video="assets/workflows/step1_pdf_contrast.mp4"
               data-wf-poster="assets/workflows/step1_pdf_contrast.webp"
-              data-wf-label="Step 1 / 7 &middot; Open Naksha PDF &amp; Boost Sunlight Contrast">
+              data-wf-label="Step 1 / 7 &middot; Open Naksha PDF &amp; Boost Sunlight Contrast"
+              data-i18n-attr="data-wf-label:tour.step1Caption">
               <span class="wf-num">01</span>
               <span>
-                <span class="wf-title">Open Naksha PDF &amp; Sunlight Contrast</span>
-                <span class="wf-desc">Load Saran sample or revenue PDFs offline, zoom via + / &minus;, and toggle sunlight ink boost outdoors.</span>
+                <span class="wf-title" data-i18n="tour.step1Title">Open Naksha PDF &amp; Sunlight Contrast</span>
+                <span class="wf-desc" data-i18n="tour.step1Desc">Load Saran sample or revenue PDFs offline, zoom via + / &minus;, and toggle sunlight ink boost outdoors.</span>
               </span>
               <span class="wf-time">0:00</span>
             </button>
@@ -383,11 +389,12 @@
             <button type="button" class="wf-step" role="tab" aria-selected="false"
               data-wf-video="assets/workflows/step2_photo_fix.mp4"
               data-wf-poster="assets/workflows/step2_photo_fix.webp"
-              data-wf-label="Step 2 / 7 &middot; Rect Photo Crop &amp; 4-Corner Perspective Fix">
+              data-wf-label="Step 2 / 7 &middot; Rect Photo Crop &amp; 4-Corner Perspective Fix"
+              data-i18n-attr="data-wf-label:tour.step2Caption">
               <span class="wf-num">02</span>
               <span>
-                <span class="wf-title">Rect Photo Crop &amp; 4-Corner Fix</span>
-                <span class="wf-desc">Trim screenshot bars with Rect Crop or flatten tilted sheets by dragging 4 corner handles offline.</span>
+                <span class="wf-title" data-i18n="tour.step2Title">Rect Photo Crop &amp; 4-Corner Fix</span>
+                <span class="wf-desc" data-i18n="tour.step2Desc">Trim screenshot bars with Rect Crop or flatten tilted sheets by dragging 4 corner handles offline.</span>
               </span>
               <span class="wf-time">0:45</span>
             </button>
@@ -395,11 +402,12 @@
             <button type="button" class="wf-step" role="tab" aria-selected="false"
               data-wf-video="assets/workflows/step3_scale_lock.mp4"
               data-wf-poster="assets/workflows/step3_scale_lock.webp"
-              data-wf-label="Step 3 / 7 &middot; 16&quot; = 1 Mile Calibration &amp; Scale Lock">
+              data-wf-label="Step 3 / 7 &middot; 16&quot; = 1 Mile Calibration &amp; Scale Lock"
+              data-i18n-attr="data-wf-label:tour.step3Caption">
               <span class="wf-num">03</span>
               <span>
-                <span class="wf-title">Scale Presets, Paper Ruler &amp; Lock</span>
-                <span class="wf-desc">Select 16&quot;/32&quot;/64&quot; = 1 Mile or Paper Ruler (cm/in), verify the green Scale Calibrated badge, and lock.</span>
+                <span class="wf-title" data-i18n="tour.step3Title">Scale Presets, Paper Ruler &amp; Lock</span>
+                <span class="wf-desc" data-i18n="tour.step3Desc">Select 16&quot;/32&quot;/64&quot; = 1 Mile or Paper Ruler (cm/in), verify the green Scale Calibrated badge, and lock.</span>
               </span>
               <span class="wf-time">1:30</span>
             </button>
@@ -407,11 +415,12 @@
             <button type="button" class="wf-step" role="tab" aria-selected="false"
               data-wf-video="assets/workflows/step4_loupe_vikarn.mp4"
               data-wf-poster="assets/workflows/step4_loupe_vikarn.webp"
-              data-wf-label="Step 4 / 7 &middot; Deep Zoom Khesra 2255, Snap &amp; Vikarn">
+              data-wf-label="Step 4 / 7 &middot; Deep Zoom Khesra 2255, Snap &amp; Vikarn"
+              data-i18n-attr="data-wf-label:tour.step4Caption">
               <span class="wf-num">04</span>
               <span>
-                <span class="wf-title">Precision Loupe, Snap &amp; Vikarn</span>
-                <span class="wf-desc">Trace curved corners on Khesra 2255 with magnetic Snap closure, corner diagonals (Vikarn), and Katha/Dhur HUD.</span>
+                <span class="wf-title" data-i18n="tour.step4Title">Precision Loupe, Snap &amp; Vikarn</span>
+                <span class="wf-desc" data-i18n="tour.step4Desc">Trace curved corners on Khesra 2255 with magnetic Snap closure, corner diagonals (Vikarn), and Katha/Dhur HUD.</span>
               </span>
               <span class="wf-time">2:15</span>
             </button>
@@ -419,11 +428,12 @@
             <button type="button" class="wf-step" role="tab" aria-selected="false"
               data-wf-video="assets/workflows/step5_batwara_split.mp4"
               data-wf-poster="assets/workflows/step5_batwara_split.webp"
-              data-wf-label="Step 5 / 7 &middot; Batwara Equal, Hissa &amp; Road Frontage">
+              data-wf-label="Step 5 / 7 &middot; Batwara Equal, Hissa &amp; Road Frontage"
+              data-i18n-attr="data-wf-label:tour.step5Caption">
               <span class="wf-num">05</span>
               <span>
-                <span class="wf-title">Batwara &amp; Road Frontage Split</span>
-                <span class="wf-desc">Partition plots into Equal shares, Ratio (Hissa), or Custom areas along Road Frontage with &plusmn;5&deg; tilt control.</span>
+                <span class="wf-title" data-i18n="tour.step5Title">Batwara &amp; Road Frontage Split</span>
+                <span class="wf-desc" data-i18n="tour.step5Desc">Partition plots into Equal shares, Ratio (Hissa), or Custom areas along Road Frontage with &plusmn;5&deg; tilt control.</span>
               </span>
               <span class="wf-time">2:55</span>
             </button>
@@ -431,11 +441,12 @@
             <button type="button" class="wf-step" role="tab" aria-selected="false"
               data-wf-video="assets/workflows/step6_lagga_calc.mp4"
               data-wf-poster="assets/workflows/step6_lagga_calc.webp"
-              data-wf-label="Step 6 / 7 &middot; Regional Lagga (4–9 Haath) &amp; Amin Calculators">
+              data-wf-label="Step 6 / 7 &middot; Regional Lagga (4–9 Haath) &amp; Amin Calculators"
+              data-i18n-attr="data-wf-label:tour.step6Caption">
               <span class="wf-num">06</span>
               <span>
-                <span class="wf-title">Regional Lagga &amp; Amin Calculators</span>
-                <span class="wf-desc">Switch district Lagga (4.0–9.0 Haath), convert Bigha/Katha/Dhur/Decimal live, and use Heron / Rectangle tools.</span>
+                <span class="wf-title" data-i18n="tour.step6Title">Regional Lagga &amp; Amin Calculators</span>
+                <span class="wf-desc" data-i18n="tour.step6Desc">Switch district Lagga (4.0–9.0 Haath), convert Bigha/Katha/Dhur/Decimal live, and use Heron / Rectangle tools.</span>
               </span>
               <span class="wf-time">3:35</span>
             </button>
@@ -443,11 +454,12 @@
             <button type="button" class="wf-step" role="tab" aria-selected="false"
               data-wf-video="assets/workflows/step7_export_vault.mp4"
               data-wf-poster="assets/workflows/step7_export_vault.webp"
-              data-wf-label="Step 7 / 7 &middot; Najari Naksha PDF, .bhumetric &amp; Vault Backup">
+              data-wf-label="Step 7 / 7 &middot; Najari Naksha PDF, .bhumetric &amp; Vault Backup"
+              data-i18n-attr="data-wf-label:tour.step7Caption">
               <span class="wf-num">07</span>
               <span>
-                <span class="wf-title">Najari Naksha PDF &amp; Backup Vault</span>
-                <span class="wf-desc">Export Najari PDFs, CSV/GeoJSON, WhatsApp .bhumetric bundles, and Full/Lightweight .bhumetricbackup files.</span>
+                <span class="wf-title" data-i18n="tour.step7Title">Najari Naksha PDF &amp; Backup Vault</span>
+                <span class="wf-desc" data-i18n="tour.step7Desc">Export Najari PDFs, CSV/GeoJSON, WhatsApp .bhumetric bundles, and Full/Lightweight .bhumetricbackup files.</span>
               </span>
               <span class="wf-time">4:05</span>
             </button>
@@ -461,11 +473,11 @@
                 </video>
               </div>
             </div>
-            <strong id="tourStepLabel" style="font-size: 0.88rem; color: var(--indigo); text-align: center;">Step 1 / 7 &middot; Open Naksha PDF &amp; Boost Sunlight Contrast</strong>
+            <strong id="tourStepLabel" style="font-size: 0.88rem; color: var(--indigo); text-align: center;" data-i18n="tour.step1Caption">Step 1 / 7 &middot; Open Naksha PDF &amp; Boost Sunlight Contrast</strong>
             <div class="wf-controls">
-              <button type="button" class="wf-pill-btn" id="tourPlayToggle">Pause</button>
-              <button type="button" class="wf-pill-btn" id="tourNextStep">Next Step &rarr;</button>
-              <a class="wf-pill-btn" href="https://www.youtube.com/@BhuMetric" target="_blank" rel="noopener">Watch Full Walkthrough on YouTube &nearr;</a>
+              <button type="button" class="wf-pill-btn" id="tourPlayToggle" data-i18n="tour.pauseBtn">Pause</button>
+              <button type="button" class="wf-pill-btn" id="tourNextStep" data-i18n="tour.nextBtn">Next Step &rarr;</button>
+              <a class="wf-pill-btn" href="https://www.youtube.com/@BhuMetric" target="_blank" rel="noopener" data-i18n="tour.youtubeBtn">Watch Full Walkthrough on YouTube &nearr;</a>
             </div>
           </div>
         </div>
@@ -475,35 +487,35 @@
     <!-- CORE CAPABILITIES BENTO GRID -->
     <section class="section shell" id="capabilities">
       <div class="section-header">
-        <span class="eyebrow">Core Capabilities</span>
-        <h2 class="section-title">Everything Needed for Field &amp; Desk Land Calculations</h2>
-        <p class="section-sub">Precision geometry, multi-plot layers, and zero mobile network dependency.</p>
+        <span class="eyebrow" data-i18n="home.capEyebrow">Core Capabilities</span>
+        <h2 class="section-title" data-i18n="home.capTitle">Everything Needed for Field &amp; Desk Land Calculations</h2>
+        <p class="section-sub" data-i18n="home.capSub">Precision geometry, multi-plot layers, and zero mobile network dependency.</p>
       </div>
       <div class="bento-grid">
         <div class="card bento-wide">
           <div class="card-icon">&#9635;</div>
-          <h3>High-DPI Skia PDF Viewer, Rect Crop &amp; 4-Corner Perspective Fix</h3>
-          <p>Smooth 60fps zoom and pan on heavy village revenue PDFs via native Kotlin/Swift tiling with an automatic SVG fallback. Enable <strong>Sunlight Contrast</strong> outdoors, rotate sheets 90&deg;, trim status bars via <strong>Rect Crop</strong>, or flatten tilted paper photos cleanly with <strong>4-Corner Perspective Fix</strong>.</p>
+          <h3 data-i18n="home.cap1Title">High-DPI Skia PDF Viewer, Rect Crop &amp; 4-Corner Perspective Fix</h3>
+          <p data-i18n="home.cap1Desc">Smooth 60fps zoom and pan on heavy village revenue PDFs via native Kotlin/Swift tiling with an automatic SVG fallback. Enable <strong>Sunlight Contrast</strong> outdoors, rotate sheets 90&deg;, trim status bars via <strong>Rect Crop</strong>, or flatten tilted paper photos cleanly with <strong>4-Corner Perspective Fix</strong>.</p>
         </div>
         <div class="card">
           <div class="card-icon emerald">&#8853;</div>
-          <h3>Magnifying Loupe &amp; Vikarn</h3>
-          <p>2&times;/3&times;/4&times; zoom loupe with magnetic corner snapping, midpoint editing, and live cross-diagonals (<em>Vikarn</em>) so fingertips never obscure plot lines.</p>
+          <h3 data-i18n="home.cap2Title">Magnifying Loupe &amp; Vikarn</h3>
+          <p data-i18n="home.cap2Desc">2&times;/3&times;/4&times; zoom loupe with magnetic corner snapping, midpoint editing, and live cross-diagonals (<em>Vikarn</em>) so fingertips never obscure plot lines.</p>
         </div>
         <div class="card">
           <div class="card-icon brass">&#9878;</div>
-          <h3>16&quot;/32&quot;/64&quot; &amp; Paper Ruler Scale</h3>
-          <p>1-tap revenue presets on original PDFs, manual 2-point ground ruler, or physical <strong>Paper Ruler (cm/in)</strong> calibration protected by Scale Lock.</p>
+          <h3 data-i18n="home.cap3Title">16&quot;/32&quot;/64&quot; &amp; Paper Ruler Scale</h3>
+          <p data-i18n="home.cap3Desc">1-tap revenue presets on original PDFs, manual 2-point ground ruler, or physical <strong>Paper Ruler (cm/in)</strong> calibration protected by Scale Lock.</p>
         </div>
         <div class="card">
           <div class="card-icon">&#9707;</div>
-          <h3>Batwara (Plot Partition)</h3>
-          <p>Split irregular polygons into Equal shares, Hissa ratios, or exact Custom target areas along East-West, North-South, tilt angle, or Road Frontage edges.</p>
+          <h3 data-i18n="home.cap4Title">Batwara (Plot Partition)</h3>
+          <p data-i18n="home.cap4Desc">Split irregular polygons into Equal shares, Hissa ratios, or exact Custom target areas along East-West, North-South, tilt angle, or Road Frontage edges.</p>
         </div>
         <div class="card">
           <div class="card-icon emerald">&#9993;</div>
-          <h3>Najari Naksha PDF, CSV &amp; .bhumetric Vault</h3>
-          <p>Export client-ready Najari Naksha &amp; Batwara PDFs, Excel CSV, CAD GeoJSON, WhatsApp <code>.bhumetric</code> projects, and Full Vault <code>.bhumetricbackup</code> archives.</p>
+          <h3 data-i18n="home.cap5Title">Najari Naksha PDF, CSV &amp; .bhumetric Vault</h3>
+          <p data-i18n="home.cap5Desc">Export client-ready Najari Naksha &amp; Batwara PDFs, Excel CSV, CAD GeoJSON, WhatsApp <code>.bhumetric</code> projects, and Full Vault <code>.bhumetricbackup</code> archives.</p>
         </div>
       </div>
     </section>
@@ -511,24 +523,24 @@
     <!-- BUILT FOR 3 PERSONAS -->
     <section class="section shell">
       <div class="section-header centered">
-        <span class="eyebrow" data-i18n="personaEyebrow">Built For The Field</span>
-        <h2 class="section-title" data-i18n="personaTitle">Who Uses BhuMetric Every Day?</h2>
+        <span class="eyebrow" data-i18n="home.personaEyebrow">Built For The Field</span>
+        <h2 class="section-title" data-i18n="home.personaTitle">Who Uses BhuMetric Every Day?</h2>
       </div>
       <div class="grid-3">
         <div class="card">
           <div class="card-icon emerald">&#9998;</div>
-          <h3>Village Amins &amp; Patwaris</h3>
-          <p>Check <em>Vikarn</em> cross-diagonals, carve road-frontage <em>Batwara</em> partitions, switch edge units between <em>Kadi</em>, <em>Chain</em>, <em>Haath</em> &amp; <em>Feet</em>, and print branded <em>Najari Naksha</em> PDFs.</p>
+          <h3 data-i18n="home.persona1Title">Village Amins &amp; Patwaris</h3>
+          <p data-i18n="home.persona1Desc">Check <em>Vikarn</em> cross-diagonals, carve road-frontage <em>Batwara</em> partitions, switch edge units between <em>Kadi</em>, <em>Chain</em>, <em>Haath</em> &amp; <em>Feet</em>, and print branded <em>Najari Naksha</em> PDFs.</p>
         </div>
         <div class="card">
           <div class="card-icon brass">&#9733;</div>
-          <h3>Farmers &amp; Landowners</h3>
-          <p>Verify boundary splits in native <strong>हिन्दी (Hindi)</strong> using your exact village <em>Lagga</em> (4.0–9.0 Haath) without paying subscriptions or sharing private Khata-Khesra records online.</p>
+          <h3 data-i18n="home.persona2Title">Farmers &amp; Landowners</h3>
+          <p data-i18n="home.persona2Desc">Verify boundary splits in native <strong>हिन्दी (Hindi)</strong> using your exact village <em>Lagga</em> (4.0–9.0 Haath) without paying subscriptions or sharing private Khata-Khesra records online.</p>
         </div>
         <div class="card">
           <div class="card-icon">&#9670;</div>
-          <h3>Civil Engineers &amp; Brokers</h3>
-          <p>Calibrate scanned site layouts via Paper Ruler, manage multi-plot layers with instant <em>Locate</em> zoom, and export scaled plot geometries directly to <code>.csv</code> or <code>.geojson</code>.</p>
+          <h3 data-i18n="home.persona3Title">Civil Engineers &amp; Brokers</h3>
+          <p data-i18n="home.persona3Desc">Calibrate scanned site layouts via Paper Ruler, manage multi-plot layers with instant <em>Locate</em> zoom, and export scaled plot geometries directly to <code>.csv</code> or <code>.geojson</code>.</p>
         </div>
       </div>
     </section>
@@ -536,51 +548,51 @@
     <!-- 6-SCREEN GALLERY WITH LIGHTBOX -->
     <section class="section shell" id="screenshots">
       <div class="section-header">
-        <span class="eyebrow">Inside BhuMetric</span>
-        <h2 class="section-title">Real App Screens Running 100% Offline</h2>
-        <p class="section-sub">Click any screenshot to inspect full screen.</p>
+        <span class="eyebrow" data-i18n="home.shotsEyebrow">Inside BhuMetric</span>
+        <h2 class="section-title" data-i18n="home.shotsTitle">Real App Screens Running 100% Offline</h2>
+        <p class="section-sub" data-i18n="home.shotsSub">Click any screenshot to inspect full screen.</p>
       </div>
       <div class="showcase-grid">
-        <figure class="shot-card" data-lightbox-src="assets/screenshots/01_canvas_measure.webp" data-lightbox-title="High-DPI Naksha Canvas">
+        <figure class="shot-card" data-lightbox-src="assets/screenshots/01_canvas_measure.webp" data-lightbox-title="High-DPI Naksha Canvas" data-i18n-attr="data-lightbox-title:home.shot1Title">
           <img src="assets/screenshots/01_canvas_measure.webp" alt="BhuMetric High-DPI Naksha plot measurement with side lengths and Katha area" width="720" height="1280" loading="lazy" />
           <figcaption class="shot-caption">
-            <h3>High-DPI Naksha Canvas</h3>
-            <p>Crisp plot sides, area HUD, and tamper-proof Scale Lock.</p>
+            <h3 data-i18n="home.shot1Title">High-DPI Naksha Canvas</h3>
+            <p data-i18n="home.shot1Desc">Crisp plot sides, area HUD, and tamper-proof Scale Lock.</p>
           </figcaption>
         </figure>
-        <figure class="shot-card" data-lightbox-src="assets/screenshots/02_loupe_snap.webp" data-lightbox-title="Magnifying Loupe Snap">
+        <figure class="shot-card" data-lightbox-src="assets/screenshots/02_loupe_snap.webp" data-lightbox-title="Magnifying Loupe Snap" data-i18n-attr="data-lightbox-title:home.shot2Title">
           <img src="assets/screenshots/02_loupe_snap.webp" alt="BhuMetric Magnifying Loupe crosshair over plot boundary corner" width="720" height="1280" loading="lazy" />
           <figcaption class="shot-caption">
-            <h3>Magnifying Loupe Snap</h3>
-            <p>Zoomed crosshair placement never blocked by your finger.</p>
+            <h3 data-i18n="home.shot2Title">Magnifying Loupe Snap</h3>
+            <p data-i18n="home.shot2Desc">Zoomed crosshair placement never blocked by your finger.</p>
           </figcaption>
         </figure>
-        <figure class="shot-card" data-lightbox-src="assets/screenshots/03_batwara_split.webp" data-lightbox-title="Batwara Plot Split">
+        <figure class="shot-card" data-lightbox-src="assets/screenshots/03_batwara_split.webp" data-lightbox-title="Batwara Plot Split" data-i18n-attr="data-lightbox-title:home.shot3Title">
           <img src="assets/screenshots/03_batwara_split.webp" alt="BhuMetric Batwara plot partition diagram showing Share 1 and Share 2" width="720" height="1280" loading="lazy" />
           <figcaption class="shot-caption">
-            <h3>Batwara Plot Split</h3>
-            <p>Equal, ratio (Hissa), or target-area cuts along road frontage.</p>
+            <h3 data-i18n="home.shot3Title">Batwara Plot Split</h3>
+            <p data-i18n="home.shot3Desc">Equal, ratio (Hissa), or target-area cuts along road frontage.</p>
           </figcaption>
         </figure>
-        <figure class="shot-card" data-lightbox-src="assets/screenshots/04_lagga_units.webp" data-lightbox-title="Regional Lagga Converter">
+        <figure class="shot-card" data-lightbox-src="assets/screenshots/04_lagga_units.webp" data-lightbox-title="Regional Lagga Converter" data-i18n-attr="data-lightbox-title:home.shot4Title">
           <img src="assets/screenshots/04_lagga_units.webp" alt="BhuMetric regional Bihar Lagga Bigha Katha Dhur converter" width="720" height="1280" loading="lazy" />
           <figcaption class="shot-caption">
-            <h3>Regional Lagga Converter</h3>
-            <p>Accurate Bigha, Katha, Dhur, Decimal, Acre, and Sq. Ft math.</p>
+            <h3 data-i18n="home.shot4Title">Regional Lagga Converter</h3>
+            <p data-i18n="home.shot4Desc">Accurate Bigha, Katha, Dhur, Decimal, Acre, and Sq. Ft math.</p>
           </figcaption>
         </figure>
-        <figure class="shot-card" data-lightbox-src="assets/screenshots/05_scale_lock.webp" data-lightbox-title="Standard Revenue Scales">
+        <figure class="shot-card" data-lightbox-src="assets/screenshots/05_scale_lock.webp" data-lightbox-title="Standard Revenue Scales" data-i18n-attr="data-lightbox-title:home.shot5Title">
           <img src="assets/screenshots/05_scale_lock.webp" alt="BhuMetric 16, 32, and 64 inch to 1 Mile scale calibration modal" width="720" height="1280" loading="lazy" />
           <figcaption class="shot-caption">
-            <h3>Standard Revenue Scales</h3>
-            <p>16&quot;, 32&quot;, and 64&quot; = 1 Mile presets, paper ruler, &amp; 2-point check.</p>
+            <h3 data-i18n="home.shot5Title">Standard Revenue Scales</h3>
+            <p data-i18n="home.shot5Desc">16&quot;, 32&quot;, and 64&quot; = 1 Mile presets, paper ruler, &amp; 2-point check.</p>
           </figcaption>
         </figure>
-        <figure class="shot-card" data-lightbox-src="assets/screenshots/06_hindi_report.webp" data-lightbox-title="English &amp; हिन्दी Native UI">
+        <figure class="shot-card" data-lightbox-src="assets/screenshots/06_hindi_report.webp" data-lightbox-title="English &amp; हिन्दी Native UI" data-i18n-attr="data-lightbox-title:home.shot6Title">
           <img src="assets/screenshots/06_hindi_report.webp" alt="BhuMetric Hindi interface displaying projects in Bigha and Katha" width="720" height="1280" loading="lazy" />
           <figcaption class="shot-caption">
-            <h3>English &amp; हिन्दी Native UI</h3>
-            <p>Instant language switch across dashboards, tools, and calculators.</p>
+            <h3 data-i18n="home.shot6Title">English &amp; हिन्दी Native UI</h3>
+            <p data-i18n="home.shot6Desc">Instant language switch across dashboards, tools, and calculators.</p>
           </figcaption>
         </figure>
       </div>
@@ -591,22 +603,22 @@
       <div class="release-card latest">
         <div class="release-head">
           <div class="release-title">
-            <h2>Latest Release &amp; Version History</h2>
-            <span class="status-tag live">Official Release &middot; v1.0.3 (vc4)</span>
-            <span class="status-tag github">PhonePe Indus Appstore</span>
+            <h2 data-i18n="home.releaseTitle">Latest Release &amp; Version History</h2>
+            <span class="status-tag live" data-i18n="home.releaseBadge">Official Release &middot; v1.0.3 (vc4)</span>
+            <span class="status-tag github" data-i18n="home.releaseStoreBadge">PhonePe Indus Appstore</span>
           </div>
           <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-            <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Install on Indus Appstore &nearr;</a>
-            <a class="btn btn-secondary btn-sm" href="release-v1.0.3.html">v1.0.3 Release Notes</a>
-            <a class="btn btn-secondary btn-sm" href="changelog.html">Changelog</a>
+            <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="common.installIndusBtn">Install on Indus Appstore &nearr;</a>
+            <a class="btn btn-secondary btn-sm" href="release-v1.0.3.html" data-i18n="common.releaseNotesBtn">v1.0.3 Release Notes</a>
+            <a class="btn btn-secondary btn-sm" href="changelog.html" data-i18n="common.changelogBtn">Changelog</a>
           </div>
         </div>
-        <p style="color: var(--text-muted); font-size: 0.94rem;">
+        <p style="color: var(--text-muted); font-size: 0.94rem;" data-i18n="home.releaseDesc">
           Install BhuMetric directly via the <strong>PhonePe Indus Appstore</strong> for compact <strong>~21 MB</strong> CPU-split downloads, security verification, and seamless auto-updates preserving all local SQLite projects. Transparent release notes, checksum audits, and offline enterprise installers are maintained in our <a href="releases.html">Release History</a>.
         </p>
         <div class="sha-box">
           <span class="sha-text"><strong>App Package:</strong> com.bhumetric.app &middot; <strong>V2/V3 Cert:</strong> b417f28df2d960942a2f5bc35f5081a09d094a28c7d10be6554a1e82cbc4538f</span>
-          <a class="copy-btn" href="releases.html">Release Channels &rarr;</a>
+          <a class="copy-btn" href="releases.html" data-i18n="home.releaseChannelsBtn">Release Channels &rarr;</a>
         </div>
       </div>
     </section>
@@ -616,30 +628,30 @@
       <div class="video-hub-banner">
         <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
           <div>
-            <span class="eyebrow" style="color: #6ee7b7; background: rgba(255,255,255,0.1); border: 1px solid rgba(110,231,183,0.35);">Official Video Academy &middot; @BhuMetric</span>
-            <h2 class="section-title" style="margin-top: 8px; margin-bottom: 6px;">Hindi Field Tutorials &amp; Complete App Walkthroughs</h2>
-            <p style="color: #d1fae5; max-width: 720px; font-size: 0.94rem;">Step-by-step demonstrations in Hindi &amp; Hinglish covering 16&quot; = 1 Mile Bhu-Naksha measurement, tilted paper photo straightening, road-frontage Batwara, Bihar Lagga units, and `.bhumetricbackup` safety.</p>
+            <span class="eyebrow" style="color: #6ee7b7; background: rgba(255,255,255,0.1); border: 1px solid rgba(110,231,183,0.35);" data-i18n="home.videoEyebrow">Official Video Academy &middot; @BhuMetric</span>
+            <h2 class="section-title" style="margin-top: 8px; margin-bottom: 6px;" data-i18n="home.videoTitle">Hindi Field Tutorials &amp; Complete App Walkthroughs</h2>
+            <p style="color: #d1fae5; max-width: 720px; font-size: 0.94rem;" data-i18n="home.videoSub">Step-by-step demonstrations in Hindi &amp; Hinglish covering 16&quot; = 1 Mile Bhu-Naksha measurement, tilted paper photo straightening, road-frontage Batwara, Bihar Lagga units, and `.bhumetricbackup` safety.</p>
           </div>
-          <a class="btn btn-indus" href="https://www.youtube.com/@BhuMetric" target="_blank" rel="noopener">Open @BhuMetric on YouTube &nearr;</a>
+          <a class="btn btn-indus" href="https://www.youtube.com/@BhuMetric" target="_blank" rel="noopener" data-i18n="home.videoCta">Open @BhuMetric on YouTube &nearr;</a>
         </div>
         <div class="video-cards-grid">
           <div class="video-pillar-card">
-            <span class="vtag">Walkthrough I &middot; Naksha PDF</span>
-            <h3>10-Second Bhu-Naksha Measure</h3>
-            <p>PDF open, Sunlight Contrast outdoors, 16&quot;=1 Mile lock, Loupe corner snap &amp; Vikarn check.</p>
-            <button type="button" class="wf-pill-btn" style="margin-top: 10px;" data-jump-step="2">Preview Scale Step &uarr;</button>
+            <span class="vtag" data-i18n="home.videoCard1Tag">Walkthrough I &middot; Naksha PDF</span>
+            <h3 data-i18n="home.videoCard1Title">10-Second Bhu-Naksha Measure</h3>
+            <p data-i18n="home.videoCard1Desc">PDF open, Sunlight Contrast outdoors, 16&quot;=1 Mile lock, Loupe corner snap &amp; Vikarn check.</p>
+            <button type="button" class="wf-pill-btn" style="margin-top: 10px;" data-jump-step="2" data-i18n="home.videoCard1Btn">Preview Scale Step &uarr;</button>
           </div>
           <div class="video-pillar-card">
-            <span class="vtag">Walkthrough II &middot; Photo + Batwara</span>
-            <h3>Crooked Photo &amp; Road Frontage Split</h3>
-            <p>Rect Crop, 4-Corner flattening, Paper Ruler calibration, Bihar Lagga &amp; Najari Naksha PDFs.</p>
-            <button type="button" class="wf-pill-btn" style="margin-top: 10px;" data-jump-step="4">Preview Batwara Step &uarr;</button>
+            <span class="vtag" data-i18n="home.videoCard2Tag">Walkthrough II &middot; Photo + Batwara</span>
+            <h3 data-i18n="home.videoCard2Title">Crooked Photo &amp; Road Frontage Split</h3>
+            <p data-i18n="home.videoCard2Desc">Rect Crop, 4-Corner flattening, Paper Ruler calibration, Bihar Lagga &amp; Najari Naksha PDFs.</p>
+            <button type="button" class="wf-pill-btn" style="margin-top: 10px;" data-jump-step="4" data-i18n="home.videoCard2Btn">Preview Batwara Step &uarr;</button>
           </div>
           <div class="video-pillar-card">
-            <span class="vtag">Walkthrough III &middot; Collaboration</span>
-            <h3>WhatsApp .bhumetric &amp; Backup Vault</h3>
-            <p>Cross-Lagga safety modal on import plus 1-tap Full Vault &amp; ~50 KB lightweight backups.</p>
-            <button type="button" class="wf-pill-btn" style="margin-top: 10px;" data-jump-step="6">Preview Backup Step &uarr;</button>
+            <span class="vtag" data-i18n="home.videoCard3Tag">Walkthrough III &middot; Collaboration</span>
+            <h3 data-i18n="home.videoCard3Title">WhatsApp .bhumetric &amp; Backup Vault</h3>
+            <p data-i18n="home.videoCard3Desc">Cross-Lagga safety modal on import plus 1-tap Full Vault &amp; ~50 KB lightweight backups.</p>
+            <button type="button" class="wf-pill-btn" style="margin-top: 10px;" data-jump-step="6" data-i18n="home.videoCard3Btn">Preview Backup Step &uarr;</button>
           </div>
         </div>
       </div>
@@ -648,46 +660,46 @@
     <!-- 5 TOPIC-SPLIT FIELD GUIDES HUB -->
     <section class="section shell" id="guides">
       <div class="section-header">
-        <span class="eyebrow" data-i18n="guidesEyebrow">Step-by-Step Tutorials</span>
-        <h2 class="section-title" data-i18n="guidesTitle">Surveying, Lagga &amp; Batwara Field Guides</h2>
-        <p class="section-sub">Deep-dive bilingual tutorials and reference tables for field surveyors and landowners.</p>
+        <span class="eyebrow" data-i18n="home.guidesEyebrow">Step-by-Step Tutorials</span>
+        <h2 class="section-title" data-i18n="home.guidesTitle">Surveying, Lagga &amp; Batwara Field Guides</h2>
+        <p class="section-sub" data-i18n="home.guidesSub">Deep-dive bilingual tutorials and reference tables for field surveyors and landowners.</p>
       </div>
       <div class="grid-3">
         <a class="guide-link-card" href="bihari-bigha-katha-lagga-calculator.html">
-          <span class="eyebrow">Units &amp; Lagga</span>
-          <h3>Bihar Lagga Bigha, Katha &amp; Dhur Calculator Guide</h3>
-          <p>Exact 4.0 to 9.0 Haath Lagga table (5.5, 6.0, 6.5 Haath sq.ft values), Decimal conversion, and district presets.</p>
-          <span class="guide-link-meta">Read Lagga Formula Guide &rarr;</span>
+          <span class="eyebrow" data-i18n="home.guide1Eyebrow">Units &amp; Lagga</span>
+          <h3 data-i18n="home.guide1Title">Bihar Lagga Bigha, Katha &amp; Dhur Calculator Guide</h3>
+          <p data-i18n="home.guide1Desc">Exact 4.0 to 9.0 Haath Lagga table (5.5, 6.0, 6.5 Haath sq.ft values), Decimal conversion, and district presets.</p>
+          <span class="guide-link-meta" data-i18n="home.guide1Meta">Read Lagga Formula Guide &rarr;</span>
         </a>
         <a class="guide-link-card" href="naksha-scale-16-inch-to-1-mile-guide.html">
-          <span class="eyebrow">Scale &amp; Photos</span>
-          <h3>16&quot; = 1 Mile Naksha Scale, Paper Ruler &amp; Photo Fix</h3>
-          <p>Measure Bhu-Naksha PDFs, crop screenshots, flatten tilted photos, and check scale with a physical cm/inch ruler.</p>
-          <span class="guide-link-meta">Read Scale Calibration Guide &rarr;</span>
+          <span class="eyebrow" data-i18n="home.guide2Eyebrow">Scale &amp; Photos</span>
+          <h3 data-i18n="home.guide2Title">16&quot; = 1 Mile Naksha Scale, Paper Ruler &amp; Photo Fix</h3>
+          <p data-i18n="home.guide2Desc">Measure Bhu-Naksha PDFs, crop screenshots, flatten tilted photos, and check scale with a physical cm/inch ruler.</p>
+          <span class="guide-link-meta" data-i18n="home.guide2Meta">Read Scale Calibration Guide &rarr;</span>
         </a>
         <a class="guide-link-card" href="batwara-land-division-guide.html">
-          <span class="eyebrow">Plot Partition</span>
-          <h3>Batwara Land Division &amp; Road Frontage Split Guide</h3>
-          <p>Divide irregular plots equally, by Hissa ratio, or by custom area with road frontage priority and tilt control.</p>
-          <span class="guide-link-meta">Read Batwara Guide &rarr;</span>
+          <span class="eyebrow" data-i18n="home.guide3Eyebrow">Plot Partition</span>
+          <h3 data-i18n="home.guide3Title">Batwara Land Division &amp; Road Frontage Split Guide</h3>
+          <p data-i18n="home.guide3Desc">Divide irregular plots equally, by Hissa ratio, or by custom area with road frontage priority and tilt control.</p>
+          <span class="guide-link-meta" data-i18n="home.guide3Meta">Read Batwara Guide &rarr;</span>
         </a>
         <a class="guide-link-card" href="bhumetric-file-whatsapp-backup-guide.html">
-          <span class="eyebrow">Share &amp; Vault</span>
-          <h3>WhatsApp .bhumetric Sharing &amp; Full Backup Vault</h3>
-          <p>Send editable surveys via WhatsApp safely across different Lagga regions and back up projects before switching phones.</p>
-          <span class="guide-link-meta">Read Sharing &amp; Backup Guide &rarr;</span>
+          <span class="eyebrow" data-i18n="home.guide4Eyebrow">Share &amp; Vault</span>
+          <h3 data-i18n="home.guide4Title">WhatsApp .bhumetric Sharing &amp; Full Backup Vault</h3>
+          <p data-i18n="home.guide4Desc">Send editable surveys via WhatsApp safely across different Lagga regions and back up projects before switching phones.</p>
+          <span class="guide-link-meta" data-i18n="home.guide4Meta">Read Sharing &amp; Backup Guide &rarr;</span>
         </a>
         <a class="guide-link-card" href="najari-naksha-pdf-report-guide.html">
-          <span class="eyebrow">Reports &amp; CAD</span>
-          <h3>Najari Naksha PDF, CSV &amp; GeoJSON Export Guide</h3>
-          <p>Generate client-ready Najari Naksha and Batwara PDF reports with Khata/Khesra metadata, Vikarn diagonals, and spreadsheets.</p>
-          <span class="guide-link-meta">Read Report Export Guide &rarr;</span>
+          <span class="eyebrow" data-i18n="home.guide5Eyebrow">Reports &amp; CAD</span>
+          <h3 data-i18n="home.guide5Title">Najari Naksha PDF, CSV &amp; GeoJSON Export Guide</h3>
+          <p data-i18n="home.guide5Desc">Generate client-ready Najari Naksha and Batwara PDF reports with Khata/Khesra metadata, Vikarn diagonals, and spreadsheets.</p>
+          <span class="guide-link-meta" data-i18n="home.guide5Meta">Read Report Export Guide &rarr;</span>
         </a>
         <a class="guide-link-card" href="releases.html">
-          <span class="eyebrow">Versions &amp; Updates</span>
-          <h3>Release Notes &amp; Changelog Hub</h3>
-          <p>Review v1.0.3, v1.0.2, v1.0.1 &amp; v1.0.0 improvements, official store channels, and cryptographic signing verification.</p>
-          <span class="guide-link-meta">View Version History &rarr;</span>
+          <span class="eyebrow" data-i18n="home.guide6Eyebrow">Versions &amp; Updates</span>
+          <h3 data-i18n="home.guide6Title">Release Notes &amp; Changelog Hub</h3>
+          <p data-i18n="home.guide6Desc">Review v1.0.3, v1.0.2, v1.0.1 &amp; v1.0.0 improvements, official store channels, and cryptographic signing verification.</p>
+          <span class="guide-link-meta" data-i18n="home.guide6Meta">View Version History &rarr;</span>
         </a>
       </div>
     </section>
@@ -695,45 +707,45 @@
     <!-- INTERACTIVE FAQ ACCORDION -->
     <section class="section shell" id="faq">
       <div class="section-header centered">
-        <span class="eyebrow" data-i18n="faqEyebrow">Common Questions</span>
-        <h2 class="section-title" data-i18n="faqTitle">Offline Privacy, Scale Calibration &amp; Backup FAQ</h2>
-        <p class="section-sub">Quick answers for Amins, landowners, and field surveyors. <a href="faq.html">View full FAQ page &rarr;</a></p>
+        <span class="eyebrow" data-i18n="home.faqEyebrow">Common Questions</span>
+        <h2 class="section-title" data-i18n="home.faqTitle">Offline Privacy, Scale Calibration &amp; Backup FAQ</h2>
+        <p class="section-sub" data-i18n="home.faqSub">Quick answers for Amins, landowners, and field surveyors. <a href="faq.html">View full FAQ page &rarr;</a></p>
       </div>
       <div class="faq-list">
         <div class="faq-item active">
           <button type="button" class="faq-question">
-            <span>Does BhuMetric require internet, login, or GPS location?</span>
+            <span data-i18n="home.faq1Q">Does BhuMetric require internet, login, or GPS location?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>No. Rendering Naksha PDFs, cropping and flattening photos, calibrating scales, splitting plots via Batwara, generating PDF reports, and backing up <code>.bhumetricbackup</code> vaults work 100% offline with zero login and zero GPS/analytics tracking.</p>
+            <p data-i18n="home.faq1A">No. Rendering Naksha PDFs, cropping and flattening photos, calibrating scales, splitting plots via Batwara, generating PDF reports, and backing up <code>.bhumetricbackup</code> vaults work 100% offline with zero login and zero GPS/analytics tracking.</p>
           </div>
         </div>
         <div class="faq-item">
           <button type="button" class="faq-question">
-            <span>Can I measure tilted mobile photos or WhatsApp screenshots of a map?</span>
+            <span data-i18n="home.faq2Q">Can I measure tilted mobile photos or WhatsApp screenshots of a map?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Yes. Use <strong>Rect Crop</strong> to trim phone bars or <strong>4-Corner Perspective Fix</strong> to flatten tilted paper photos, then calibrate using <strong>2-Point Ruler Calibration</strong> or <strong>Paper Ruler + Scale (cm/inches)</strong>.</p>
+            <p data-i18n="home.faq2A">Yes. Use <strong>Rect Crop</strong> to trim phone bars or <strong>4-Corner Perspective Fix</strong> to flatten tilted paper photos, then calibrate using <strong>2-Point Ruler Calibration</strong> or <strong>Paper Ruler + Scale (cm/inches)</strong>.</p>
           </div>
         </div>
         <div class="faq-item">
           <button type="button" class="faq-question">
-            <span>Is BhuMetric compact on mobile data and free to update?</span>
+            <span data-i18n="home.faq3Q">Is BhuMetric compact on mobile data and free to update?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Yes. Installing via <strong>PhonePe Indus Appstore</strong> downloads only your phone&apos;s CPU architecture slice (~21 MB), updates automatically as new releases ship, and preserves all saved local SQLite surveys under certificate SHA-256 <code>b417f28d...4538f</code>.</p>
+            <p data-i18n="home.faq3A">Yes. Installing via <strong>PhonePe Indus Appstore</strong> downloads only your phone&apos;s CPU architecture slice (~21 MB), updates automatically as new releases ship, and preserves all saved local SQLite surveys under certificate SHA-256 <code>b417f28d...4538f</code>.</p>
           </div>
         </div>
         <div class="faq-item">
           <button type="button" class="faq-question">
-            <span>What happens when someone in another district opens my .bhumetric file?</span>
+            <span data-i18n="home.faq4Q">What happens when someone in another district opens my .bhumetric file?</span>
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-answer">
-            <p>Each <code>.bhumetric</code> file stores the survey Lagga inside the bundle. On import, BhuMetric prompts the receiver to either <strong>Keep Project Lagga</strong> or <strong>Switch to Their Local Lagga</strong> so Katha and Dhur numbers never silently break.</p>
+            <p data-i18n="home.faq4A">Each <code>.bhumetric</code> file stores the survey Lagga inside the bundle. On import, BhuMetric prompts the receiver to either <strong>Keep Project Lagga</strong> or <strong>Switch to Their Local Lagga</strong> so Katha and Dhur numbers never silently break.</p>
           </div>
         </div>
       </div>
@@ -741,65 +753,67 @@
 
     <section class="section shell" style="padding-top: 10px;">
       <div class="callout callout-warn">
-        <p><strong>Disclaimer:</strong> BhuMetric is an independent calculation utility and is NOT affiliated with Bihar Bhumi, Bhu-Naksha, Bhulekh, or any government department. Calculated dimensions are estimation aids; official revenue records and authorized physical surveys always prevail.</p>
+        <p data-i18n="home.disclaimer"><strong>Disclaimer:</strong> BhuMetric is an independent calculation utility and is NOT affiliated with Bihar Bhumi, Bhu-Naksha, Bhulekh, or any government department. Calculated dimensions are estimation aids; official revenue records and authorized physical surveys always prevail.</p>
       </div>
     </section>
   </main>
 
-  <!-- 4-COLUMN PRODUCTION FOOTER -->
+<!-- @component:footer {"isHome":true,"includeLlms":true} -->
   <footer class="site-footer">
     <div class="shell">
       <div class="footer-cols">
         <div>
           <div class="footer-brand-title">
             <img src="assets/favicon.png" alt="BhuMetric Icon" width="30" height="30" />
-            <span>BhuMetric</span>
+            <span data-i18n="brand.name">BhuMetric</span>
           </div>
-          <p class="footer-brand-desc">100% offline CAD land measurement, Naksha PDF scale calibration, Bihar Lagga converter, and Batwara partition suite for Android (<code>com.bhumetric.app</code>).</p>
+          <p class="footer-brand-desc" data-i18n="footer.description">100% offline CAD land measurement, Naksha PDF scale calibration, Bihar Lagga converter, and Batwara partition suite for Android.</p>
         </div>
         <div class="footer-col">
-          <h4>Product &amp; Releases</h4>
+          <h4 data-i18n="footer.downloadsHeading">Downloads</h4>
           <ul>
-            <li><a href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">PhonePe Indus Appstore</a></li>
-            <li><a href="release-v1.0.3.html">v1.0.3 Release Notes</a></li>
-            <li><a href="releases.html">Official Releases &amp; Verify</a></li>
-            <li><a href="changelog.html">Filterable Changelog</a></li>
-            <li><a href="#calculator">Live Lagga Calculator</a></li>
+            <li><a href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="footer.indusStore">PhonePe Indus Appstore</a></li>
+            <li><a href="release-v1.0.3.html" data-i18n="footer.releaseV103">v1.0.3 Release Notes</a></li>
+            <li><a href="releases.html" data-i18n="footer.releaseHistory">Release History</a></li>
+            <li><a href="changelog.html" data-i18n="footer.changelog">Changelog</a></li>
+            <li><a href="#calculator" data-i18n="footer.liveCalculator">Live Lagga Calculator</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Surveying Guides</h4>
+          <h4 data-i18n="footer.guidesHeading">Guides</h4>
           <ul>
-            <li><a href="guide.html">5-Step Quick Field Guide</a></li>
-            <li><a href="bihari-bigha-katha-lagga-calculator.html">Bihar Lagga Formula Table</a></li>
-            <li><a href="naksha-scale-16-inch-to-1-mile-guide.html">16&quot; = 1 Mile &amp; Paper Ruler</a></li>
-            <li><a href="batwara-land-division-guide.html">Batwara &amp; Road Frontage</a></li>
-            <li><a href="najari-naksha-pdf-report-guide.html">Najari Naksha PDF &amp; CSV</a></li>
+            <li><a href="guide.html" data-i18n="footer.quickGuide">Quick Field Guide</a></li>
+            <li><a href="bihari-bigha-katha-lagga-calculator.html" data-i18n="footer.laggaGuide">Bihar Lagga Calculator</a></li>
+            <li><a href="naksha-scale-16-inch-to-1-mile-guide.html" data-i18n="footer.scaleGuide">16&quot; = 1 Mile &amp; Paper Ruler</a></li>
+            <li><a href="batwara-land-division-guide.html" data-i18n="footer.batwaraGuide">Batwara Split Guide</a></li>
+            <li><a href="najari-naksha-pdf-report-guide.html" data-i18n="footer.najariGuide">Najari Naksha PDF & CSV</a></li>
           </ul>
         </div>
         <div class="footer-col">
-          <h4>Trust &amp; Support</h4>
+          <h4 data-i18n="footer.trustHeading">Trust & Support</h4>
           <ul>
-            <li><a href="privacy.html">Privacy Policy (Offline)</a></li>
-            <li><a href="terms.html">Terms &amp; Disclaimer</a></li>
-            <li><a href="faq.html">Full FAQ</a></li>
-            <li><a href="contact.html">Support &amp; Lagga Requests</a></li>
-            <li><a href="https://github.com/shriramsingh/bhumetric-community/discussions" target="_blank" rel="noopener">Community Discussions</a></li>
+            <li><a href="privacy.html" data-i18n="footer.privacy">Privacy Policy (Offline)</a></li>
+            <li><a href="terms.html" data-i18n="footer.terms">Terms & Disclaimer</a></li>
+            <li><a href="faq.html" data-i18n="footer.faq">Full FAQ</a></li>
+            <li><a href="contact.html" data-i18n="footer.contact">Support & Lagga Requests</a></li>
+            <li><a href="https://github.com/shriramsingh/bhumetric-community/discussions" target="_blank" rel="noopener" data-i18n="footer.discussions">Community Discussions</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2026 Shriram Singh &middot; BhuMetric (All Rights Reserved)</span>
-        <span>Support: <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a> &middot; <a href="llms.txt">llms.txt</a></span>
+        <span data-i18n="footer.copyright">&copy; 2026 Shriram Singh &middot; BhuMetric (All Rights Reserved)</span>
+        <span><span data-i18n="footer.supportLabel">Support:</span> <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a> &middot; <a href="llms.txt">llms.txt</a></span>
       </div>
     </div>
   </footer>
+<!-- @/component:footer -->
 
-  <!-- Sticky Mobile Bottom Install Bar -->
+<!-- @component:mobile-sticky-bar -->
   <div class="mobile-sticky-bar">
-    <span>BhuMetric &middot; ~21 MB &middot; Offline</span>
-    <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener">Install on Indus &nearr;</a>
+    <span data-i18n="stickyBar.summary">BhuMetric &middot; ~21 MB &middot; Offline</span>
+    <a class="btn btn-indus btn-sm" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="stickyBar.cta">Install on Indus ↗</a>
   </div>
+<!-- @/component:mobile-sticky-bar -->
 
   <!-- Screenshot Lightbox Modal -->
   <div class="lightbox" id="shotLightbox" role="dialog" aria-modal="true" aria-label="Screenshot Preview">
@@ -807,13 +821,25 @@
       <img id="lightboxImg" src="assets/screenshots/01_canvas_measure.webp" alt="BhuMetric Screen Preview" width="720" height="1280" />
       <div class="lightbox-bar">
         <strong id="lightboxTitle">BhuMetric Preview</strong>
-        <button type="button" class="lightbox-close" id="lightboxClose">Close &times;</button>
+        <button type="button" class="lightbox-close" id="lightboxClose" data-i18n="common.closeBtn">Close &times;</button>
       </div>
     </div>
   </div>
 
-  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top">&uarr;</button>
-
-  <script src="scripts/site.js?v=3.1"></script>
+<!-- @component:scripts {"includeBackToTop":true} -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to Top" data-i18n-attr="aria-label:common.backToTopLabel">&uarr;</button>
+  <script defer src="scripts/constants/config.js?v=3.2"></script>
+  <script defer src="scripts/core/digitUtils.js?v=3.2"></script>
+  <script defer src="scripts/core/laggaMath.js?v=3.2"></script>
+  <script defer src="scripts/locales/en.js?v=3.2"></script>
+  <script defer src="scripts/locales/hi.js?v=3.2"></script>
+  <script defer src="scripts/components/domUtils.js?v=3.2"></script>
+  <script defer src="scripts/components/I18nController.js?v=3.2"></script>
+  <script defer src="scripts/components/LaggaCalculatorWidget.js?v=3.2"></script>
+  <script defer src="scripts/components/WorkflowTourPlayer.js?v=3.2"></script>
+  <script defer src="scripts/components/MediaPreviewModal.js?v=3.2"></script>
+  <script defer src="scripts/components/InteractiveControls.js?v=3.2"></script>
+  <script defer src="scripts/main.js?v=3.2"></script>
+<!-- @/component:scripts -->
 </body>
 </html>
