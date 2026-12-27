@@ -1,0 +1,18 @@
+{
+  "name": "bhumetric-community",
+  "version": "1.0.3",
+  "private": true,
+  "description": "BhuMetric official product website, bilingual calculator, field guides, and release portal",
+  "scripts": {
+    "sync:components": "node scripts/sync-components.js",
+    "check:components": "node scripts/sync-components.js --check",
+    "typecheck": "tsc -p tsconfig.core.json --noEmit && tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "verify": "npm run check:components && npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
