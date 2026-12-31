@@ -19,6 +19,8 @@
    *     YOUTUBE_CHANNEL: string;
    *     GITHUB_ISSUES: string;
    *     GITHUB_DISCUSSIONS: string;
+   *     TOUCHPROOF_SITE: string;
+   *     AUTHOR_PORTFOLIO: string;
    *   }>;
    *   STORAGE_KEYS: Readonly<{ SITE_LANG: string }>;
    *   LANGUAGE_CODES: Readonly<{ EN: 'en'; HI: 'hi' }>;
@@ -51,6 +53,8 @@
         YOUTUBE_CHANNEL: 'https://www.youtube.com/@BhuMetric',
         GITHUB_ISSUES: 'https://github.com/shriramsingh/bhumetric-community/issues/new/choose',
         GITHUB_DISCUSSIONS: 'https://github.com/shriramsingh/bhumetric-community/discussions',
+        TOUCHPROOF_SITE: 'https://shriramsingh.github.io/touchproof-community/',
+        AUTHOR_PORTFOLIO: 'https://shriramsingh-devvercel.vercel.app/projects/bhumetric',
       }),
       STORAGE_KEYS: Object.freeze({
         SITE_LANG: 'bhumetric_site_lang',

@@ -75,6 +75,8 @@
       faq: 'Full FAQ',
       contact: 'Support & Lagga Requests',
       discussions: 'Community Discussions',
+      touchproofLink: 'TouchProof (Pocket Guard App) ↗',
+      portfolioLink: 'Engineer Portfolio',
       copyright: '&copy; 2026 Shriram Singh &middot; BhuMetric (All Rights Reserved)',
       supportLabel: 'Support:',
     },

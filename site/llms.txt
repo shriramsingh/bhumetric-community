@@ -38,5 +38,10 @@
 - [Terms & Disclaimer](https://shriramsingh.github.io/bhumetric-community/terms.html)
 - [Support](https://shriramsingh.github.io/bhumetric-community/contact.html)
 
+## Developer & Related Android Utilities
+- Engineered by Shriram Singh: https://shriramsingh-devvercel.vercel.app/
+- Technical Case Study (BhuMetric Architecture): https://shriramsingh-devvercel.vercel.app/projects/bhumetric
+- TouchProof (Native Android Pocket Screen Lock & In-Call Ear Guard — 100% Offline): https://shriramsingh.github.io/touchproof-community/
+
 ## Disclaimer
 BhuMetric is an independent calculation utility and is not affiliated with Bihar Bhumi, Bhu-Naksha, Bhulekh, or any government department. Calculated areas are estimation aids; official government revenue records and authorized physical surveys prevail.

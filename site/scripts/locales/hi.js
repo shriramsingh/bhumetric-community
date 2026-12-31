@@ -75,6 +75,8 @@
       faq: 'संपूर्ण FAQ',
       contact: 'सहायता व लग्गी अनुरोध',
       discussions: 'समुदाय चर्चा',
+      touchproofLink: 'TouchProof (पॉकेट टच गार्ड ऐप) ↗',
+      portfolioLink: 'डेवलपर पोर्टफोलियो',
       copyright: '&copy; 2026 Shriram Singh &middot; BhuMetric (सर्वाधिकार सुरक्षित)',
       supportLabel: 'सहायता:',
     },

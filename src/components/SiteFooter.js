@@ -13,9 +13,11 @@ function renderSiteFooter(props) {
   const calcHref = opts.isHome ? '#calculator' : 'index.html#calculator';
   const storeHref = config.STORE_URLS.INDUS_APPSTORE.replace(/&/g, '&amp;');
   const discussHref = config.STORE_URLS.GITHUB_DISCUSSIONS;
+  const touchProofHref = config.STORE_URLS.TOUCHPROOF_SITE;
+  const portfolioHref = config.STORE_URLS.AUTHOR_PORTFOLIO;
   const supportTail = opts.includeLlms
-    ? `<span data-i18n="footer.supportLabel">${enLocale.footer.supportLabel}</span> <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a> &middot; <a href="llms.txt">llms.txt</a>`
-    : `<span data-i18n="footer.supportLabel">${enLocale.footer.supportLabel}</span> <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a>`;
+    ? `<span data-i18n="footer.supportLabel">${enLocale.footer.supportLabel}</span> <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a> &middot; <a href="${portfolioHref}" target="_blank" rel="noopener" data-i18n="footer.portfolioLink">${enLocale.footer.portfolioLink}</a> &middot; <a href="llms.txt">llms.txt</a>`
+    : `<span data-i18n="footer.supportLabel">${enLocale.footer.supportLabel}</span> <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a> &middot; <a href="${portfolioHref}" target="_blank" rel="noopener" data-i18n="footer.portfolioLink">${enLocale.footer.portfolioLink}</a>`;
 
   return [
     '  <footer class="site-footer">',
@@ -56,6 +58,7 @@ function renderSiteFooter(props) {
     `            <li><a href="faq.html" data-i18n="footer.faq">${enLocale.footer.faq}</a></li>`,
     `            <li><a href="contact.html" data-i18n="footer.contact">${enLocale.footer.contact}</a></li>`,
     `            <li><a href="${discussHref}" target="_blank" rel="noopener" data-i18n="footer.discussions">${enLocale.footer.discussions}</a></li>`,
+    `            <li><a href="${touchProofHref}" target="_blank" rel="noopener" data-i18n="footer.touchproofLink">${enLocale.footer.touchproofLink}</a></li>`,
     '          </ul>',
     '        </div>',
     '      </div>',
