@@ -22,6 +22,12 @@
    *     TOUCHPROOF_SITE: string;
    *     AUTHOR_PORTFOLIO: string;
    *   }>;
+   *   YOUTUBE_VIDEOS: Readonly<{
+   *     NAKSHA_DEMO_EN: string;
+   *     NAKSHA_DEMO_HI: string;
+   *     NAKSHA_SHORT_EN: string;
+   *     NAKSHA_SHORT_HI: string;
+   *   }>;
    *   STORAGE_KEYS: Readonly<{ SITE_LANG: string }>;
    *   LANGUAGE_CODES: Readonly<{ EN: 'en'; HI: 'hi' }>;
    *   LAGGA_LIMITS: Readonly<{
@@ -55,6 +61,12 @@
         GITHUB_DISCUSSIONS: 'https://github.com/shriramsingh/bhumetric-community/discussions',
         TOUCHPROOF_SITE: 'https://shriramsingh.github.io/touchproof-community/',
         AUTHOR_PORTFOLIO: 'https://shriramsingh-devvercel.vercel.app/projects/bhumetric',
+      }),
+      YOUTUBE_VIDEOS: Object.freeze({
+        NAKSHA_DEMO_EN: 'https://www.youtube.com/watch?v=pUseTAbxJGg',
+        NAKSHA_DEMO_HI: 'https://www.youtube.com/watch?v=hDUW1EfVShE',
+        NAKSHA_SHORT_EN: 'https://youtube.com/shorts/rThwcMHxhVU',
+        NAKSHA_SHORT_HI: 'https://youtube.com/shorts/KMt_58j2cfc',
       }),
       STORAGE_KEYS: Object.freeze({
         SITE_LANG: 'bhumetric_site_lang',

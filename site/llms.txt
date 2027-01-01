@@ -8,6 +8,8 @@
 - GitHub Community & Issues: https://github.com/shriramsingh/bhumetric-community
 - Languages: English, Hindi (हिन्दी)
 - YouTube Walkthroughs & Tutorials (@BhuMetric): https://www.youtube.com/@BhuMetric
+  - English Naksha PDF Demo (1:20): https://www.youtube.com/watch?v=pUseTAbxJGg
+  - Hindi Naksha PDF Demo (1:20): https://www.youtube.com/watch?v=hDUW1EfVShE
 - Support: dev.shriramsingh@gmail.com
 
 ## Core Capabilities (v1.0.0 – v1.0.3)

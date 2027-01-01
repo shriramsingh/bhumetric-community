@@ -15,6 +15,7 @@ function renderSiteFooter(props) {
   const discussHref = config.STORE_URLS.GITHUB_DISCUSSIONS;
   const touchProofHref = config.STORE_URLS.TOUCHPROOF_SITE;
   const portfolioHref = config.STORE_URLS.AUTHOR_PORTFOLIO;
+  const youtubeChannelHref = config.STORE_URLS.YOUTUBE_CHANNEL;
   const supportTail = opts.includeLlms
     ? `<span data-i18n="footer.supportLabel">${enLocale.footer.supportLabel}</span> <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a> &middot; <a href="${portfolioHref}" target="_blank" rel="noopener" data-i18n="footer.portfolioLink">${enLocale.footer.portfolioLink}</a> &middot; <a href="llms.txt">llms.txt</a>`
     : `<span data-i18n="footer.supportLabel">${enLocale.footer.supportLabel}</span> <a href="mailto:dev.shriramsingh@gmail.com">dev.shriramsingh@gmail.com</a> &middot; <a href="${portfolioHref}" target="_blank" rel="noopener" data-i18n="footer.portfolioLink">${enLocale.footer.portfolioLink}</a>`;
@@ -47,7 +48,8 @@ function renderSiteFooter(props) {
     `            <li><a href="bihari-bigha-katha-lagga-calculator.html" data-i18n="footer.laggaGuide">${enLocale.footer.laggaGuide}</a></li>`,
     `            <li><a href="naksha-scale-16-inch-to-1-mile-guide.html" data-i18n="footer.scaleGuide">16&quot; = 1 Mile &amp; Paper Ruler</a></li>`,
     `            <li><a href="batwara-land-division-guide.html" data-i18n="footer.batwaraGuide">${enLocale.footer.batwaraGuide}</a></li>`,
-    `            <li><a href="najari-naksha-pdf-report-guide.html" data-i18n="footer.najariGuide">${enLocale.footer.najariGuide}</a></li>`,
+    `            <li><a href="najari-naksha-pdf-report-guide.html" data-i18n="footer.najariGuide">${enLocale.footer.najariGuide}</a></li>
+            <li><a href="${youtubeChannelHref}" target="_blank" rel="noopener" data-i18n="footer.youtubeVideos">${enLocale.footer.youtubeVideos}</a></li>`,
     '          </ul>',
     '        </div>',
     '        <div class="footer-col">',

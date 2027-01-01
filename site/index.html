@@ -120,6 +120,7 @@
       </a>
       <nav class="nav-links" aria-label="Main navigation">
         <a href="#workflow-tour" data-i18n="nav.workflowTour">Workflow Tour</a>
+        <a href="#video-hub" data-i18n="nav.videos">Videos</a>
         <a href="#capabilities" data-i18n="nav.capabilities">Capabilities</a>
         <a href="#calculator" data-i18n="nav.calculator">Lagga Calculator</a>
         <a href="guide.html" data-i18n="nav.guides">Guides</a>
@@ -155,6 +156,7 @@
             </p>
             <div class="hero-cta-row">
               <a class="btn btn-indus" href="https://www.phonepeappstore.com/apps/tools/bhumetric/com.bhumetric.app/?page=details&amp;id=com.bhumetric.app" target="_blank" rel="noopener" data-i18n="common.installIndusHero">Install Free on Indus Appstore &nearr;</a>
+              <a class="btn btn-secondary" href="https://www.youtube.com/watch?v=pUseTAbxJGg" target="_blank" rel="noopener" data-i18n="common.watchYoutubeHero" data-i18n-attr="href:tour.youtubeHref">YouTube Demo (1:20) &nearr;</a>
               <a class="btn btn-secondary" href="#workflow-tour" data-i18n="common.watchTourBtn">Watch 7-Step Field Tour &rarr;</a>
             </div>
 
@@ -483,7 +485,7 @@
             <div class="wf-controls">
               <button type="button" class="wf-pill-btn" id="tourPlayToggle" data-i18n="tour.pauseBtn">Pause</button>
               <button type="button" class="wf-pill-btn" id="tourNextStep" data-i18n="tour.nextBtn">Next Step &rarr;</button>
-              <a class="wf-pill-btn" href="https://www.youtube.com/@BhuMetric" target="_blank" rel="noopener" data-i18n="tour.youtubeBtn">Watch Full Walkthrough on YouTube &nearr;</a>
+              <a class="wf-pill-btn" href="https://www.youtube.com/watch?v=pUseTAbxJGg" target="_blank" rel="noopener" data-i18n="tour.youtubeBtn" data-i18n-attr="href:tour.youtubeHref">Watch Full Walkthrough on YouTube &nearr;</a>
             </div>
           </div>
         </div>
@@ -635,29 +637,40 @@
         <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
           <div>
             <span class="eyebrow" style="color: #6ee7b7; background: rgba(255,255,255,0.1); border: 1px solid rgba(110,231,183,0.35);" data-i18n="home.videoEyebrow">Official Video Academy &middot; @BhuMetric</span>
-            <h2 class="section-title" style="margin-top: 8px; margin-bottom: 6px;" data-i18n="home.videoTitle">Hindi Field Tutorials &amp; Complete App Walkthroughs</h2>
-            <p style="color: #d1fae5; max-width: 720px; font-size: 0.94rem;" data-i18n="home.videoSub">Step-by-step demonstrations in Hindi &amp; Hinglish covering 16&quot; = 1 Mile Bhu-Naksha measurement, tilted paper photo straightening, road-frontage Batwara, Bihar Lagga units, and `.bhumetricbackup` safety.</p>
+            <h2 class="section-title" style="margin-top: 8px; margin-bottom: 6px;" data-i18n="home.videoTitle">English &amp; Hindi Field Walkthroughs &amp; Quick Shorts</h2>
+            <p style="color: #d1fae5; max-width: 720px; font-size: 0.94rem;" data-i18n="home.videoSub">Live BhuMetric v1.0.3 demos on @BhuMetric (Naksha PDF 16&quot; = 1 Mile, Loupe &amp; Katha/Dhur), alongside interactive previews and bilingual guides for Photo Fix, Batwara &amp; Backups.</p>
           </div>
           <a class="btn btn-indus" href="https://www.youtube.com/@BhuMetric" target="_blank" rel="noopener" data-i18n="home.videoCta">Open @BhuMetric on YouTube &nearr;</a>
         </div>
         <div class="video-cards-grid">
           <div class="video-pillar-card">
-            <span class="vtag" data-i18n="home.videoCard1Tag">Walkthrough I &middot; Naksha PDF</span>
-            <h3 data-i18n="home.videoCard1Title">10-Second Bhu-Naksha Measure</h3>
-            <p data-i18n="home.videoCard1Desc">PDF open, Sunlight Contrast outdoors, 16&quot;=1 Mile lock, Loupe corner snap &amp; Vikarn check.</p>
-            <button type="button" class="wf-pill-btn" style="margin-top: 10px;" data-jump-step="2" data-i18n="home.videoCard1Btn">Preview Scale Step &uarr;</button>
+            <span class="vtag" data-i18n="home.videoCard1Tag">Live on @BhuMetric &middot; Naksha PDF (1:20)</span>
+            <h3 data-i18n="home.videoCard1Title">Measure Naksha PDF Offline (16&quot; = 1 Mile)</h3>
+            <p data-i18n="home.videoCard1Desc">Open a Naksha PDF, lock 16&quot;=1 Mile scale, deep-zoom Khesra 2255, snap with the Loupe &amp; get Katha/Dhur.</p>
+            <div class="video-card-actions">
+              <a class="wf-pill-btn" href="https://www.youtube.com/watch?v=pUseTAbxJGg" target="_blank" rel="noopener" data-i18n="home.videoCard1EnBtn">English (1:20) &nearr;</a>
+              <a class="wf-pill-btn" href="https://www.youtube.com/watch?v=hDUW1EfVShE" target="_blank" rel="noopener" data-i18n="home.videoCard1HiBtn">Hindi (1:20) &nearr;</a>
+              <a class="wf-pill-btn wf-pill-ghost" href="https://youtube.com/shorts/rThwcMHxhVU" target="_blank" rel="noopener" data-i18n="home.videoCard1ShortEnBtn">EN Short (0:49) &nearr;</a>
+              <a class="wf-pill-btn wf-pill-ghost" href="https://youtube.com/shorts/KMt_58j2cfc" target="_blank" rel="noopener" data-i18n="home.videoCard1ShortHiBtn">HI Short (0:49) &nearr;</a>
+            </div>
           </div>
           <div class="video-pillar-card">
-            <span class="vtag" data-i18n="home.videoCard2Tag">Walkthrough II &middot; Photo + Batwara</span>
+            <span class="vtag" data-i18n="home.videoCard2Tag">Interactive Clip &amp; Guide &middot; Photo + Batwara</span>
             <h3 data-i18n="home.videoCard2Title">Crooked Photo &amp; Road Frontage Split</h3>
             <p data-i18n="home.videoCard2Desc">Rect Crop, 4-Corner flattening, Paper Ruler calibration, Bihar Lagga &amp; Najari Naksha PDFs.</p>
-            <button type="button" class="wf-pill-btn" style="margin-top: 10px;" data-jump-step="4" data-i18n="home.videoCard2Btn">Preview Batwara Step &uarr;</button>
+            <div class="video-card-actions">
+              <button type="button" class="wf-pill-btn" data-jump-step="4" data-i18n="home.videoCard2Btn">Preview Batwara Step &uarr;</button>
+              <a class="wf-pill-btn wf-pill-ghost" href="batwara-land-division-guide.html" data-i18n="home.videoCard2GuideBtn">Batwara Guide &rarr;</a>
+            </div>
           </div>
           <div class="video-pillar-card">
-            <span class="vtag" data-i18n="home.videoCard3Tag">Walkthrough III &middot; Collaboration</span>
+            <span class="vtag" data-i18n="home.videoCard3Tag">Interactive Clip &amp; Guide &middot; Collaboration</span>
             <h3 data-i18n="home.videoCard3Title">WhatsApp .bhumetric &amp; Backup Vault</h3>
             <p data-i18n="home.videoCard3Desc">Cross-Lagga safety modal on import plus 1-tap Full Vault &amp; ~50 KB lightweight backups.</p>
-            <button type="button" class="wf-pill-btn" style="margin-top: 10px;" data-jump-step="6" data-i18n="home.videoCard3Btn">Preview Backup Step &uarr;</button>
+            <div class="video-card-actions">
+              <button type="button" class="wf-pill-btn" data-jump-step="6" data-i18n="home.videoCard3Btn">Preview Backup Step &uarr;</button>
+              <a class="wf-pill-btn wf-pill-ghost" href="bhumetric-file-whatsapp-backup-guide.html" data-i18n="home.videoCard3GuideBtn">Backup Guide &rarr;</a>
+            </div>
           </div>
         </div>
       </div>
@@ -793,6 +806,7 @@
             <li><a href="naksha-scale-16-inch-to-1-mile-guide.html" data-i18n="footer.scaleGuide">16&quot; = 1 Mile &amp; Paper Ruler</a></li>
             <li><a href="batwara-land-division-guide.html" data-i18n="footer.batwaraGuide">Batwara Split Guide</a></li>
             <li><a href="najari-naksha-pdf-report-guide.html" data-i18n="footer.najariGuide">Najari Naksha PDF & CSV</a></li>
+            <li><a href="https://www.youtube.com/@BhuMetric" target="_blank" rel="noopener" data-i18n="footer.youtubeVideos">YouTube Demos (@BhuMetric) ↗</a></li>
           </ul>
         </div>
         <div class="footer-col">

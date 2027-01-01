@@ -24,6 +24,7 @@ function renderSiteHeader(props) {
   const navItems = isHome
     ? [
         `<a href="#workflow-tour" data-i18n="nav.workflowTour">${enLocale.nav.workflowTour}</a>`,
+        `<a href="#video-hub" data-i18n="nav.videos">${enLocale.nav.videos}</a>`,
         `<a href="#capabilities" data-i18n="nav.capabilities">${enLocale.nav.capabilities}</a>`,
         `<a href="#calculator" data-i18n="nav.calculator">${enLocale.nav.calculator}</a>`,
         `<a href="guide.html"${activeAttr('guides')} data-i18n="nav.guides">${enLocale.nav.guides}</a>`,
@@ -33,6 +34,7 @@ function renderSiteHeader(props) {
       ]
     : [
         `<a href="index.html"${activeAttr('home')} data-i18n="nav.home">${enLocale.nav.home}</a>`,
+        `<a href="index.html#video-hub" data-i18n="nav.videos">${enLocale.nav.videos}</a>`,
         `<a href="index.html#calculator" data-i18n="nav.calculator">${enLocale.nav.calculator}</a>`,
         `<a href="guide.html"${activeAttr('guides')} data-i18n="nav.guides">${enLocale.nav.guides}</a>`,
         `<a href="releases.html"${activeAttr('releases')} data-i18n="nav.releases">${enLocale.nav.releases}</a>`,
