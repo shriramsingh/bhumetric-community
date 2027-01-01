@@ -73,11 +73,14 @@ function runSync(checkOnly) {
     if (!original.includes('<!-- @component:header')) {
       filesWithoutHeader.push(filename);
     }
-    const { updated } = transformHtmlWithComponents(original);
-    if (updated !== original) {
+    const normalizedOriginal = original.replace(/\r\n/g, '\n');
+    const { updated } = transformHtmlWithComponents(normalizedOriginal);
+    if (updated !== normalizedOriginal) {
       filesUpdated.push(filename);
       if (!checkOnly) {
-        fs.writeFileSync(filePath, updated, 'utf8');
+        const eol = original.includes('\r\n') ? '\r\n' : '\n';
+        const output = eol === '\r\n' ? updated.replace(/\n/g, '\r\n') : updated;
+        fs.writeFileSync(filePath, output, 'utf8');
       }
     }
   }
